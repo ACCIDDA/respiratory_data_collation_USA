@@ -4,7 +4,8 @@ The aim of this repository is the routine (weekly) collection, collation and tra
 
 ## Data sources
 
-+ Influenza & COVID-19 weekly hospitalisation data are provided by NHSN. Shaun T has code (Python) from Lucie to pull these data from the server. #TODO: Sent thru Slack add to this repository.
++ Influenza & COVID-19 weekly hospitalisation data are provided by NHSN. Shaun T has code (Python) from Lucie to pull these data from the server. #TODO: Code sent thru Slack add to this repository.
++ FluSight provides the weekly Influenza data directly on the following repository: https://github.com/cdcepi/FluSight-forecast-hub/blob/main/target-data/target-hospital-admissions.csv
 + The weekly RSV hospitalisation data is automatically pulled from RSVNet by using `extract_rsv.py` using a GitHub action (live in the .github/workflows folder) on the `HopkinsIDD/rsv-forecast-hub_data` repository. Link to the Github action script: https://github.com/HopkinsIDD/rsv-forecast-hub_data/blob/main/.github/workflows/update-rsv-data.yaml; Link to the data collation script: https://github.com/HopkinsIDD/rsv-forecast-hub_data/blob/main/auxiliary-data/rsv/extract_rsv.py 
 + Bonus points for drawing in the national wastewater surveillance data: https://www.cdc.gov/nwss/wastewater-surveillance.html
 
