@@ -1,0 +1,5 @@
+# Mac folder files
+.DS_Store
+
+# R Studio
+.Rhistory

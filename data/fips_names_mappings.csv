@@ -1,0 +1,3223 @@
+fips_state,fips_county,abbreviation_state,name_state,name_county,region_name,region_mapping,state_mapping
+01,001,AL,alabama,autauga county,East South Central,5,0
+01,003,AL,alabama,baldwin county,East South Central,5,0
+01,005,AL,alabama,barbour county,East South Central,5,0
+01,007,AL,alabama,bibb county,East South Central,5,0
+01,009,AL,alabama,blount county,East South Central,5,0
+01,011,AL,alabama,bullock county,East South Central,5,0
+01,013,AL,alabama,butler county,East South Central,5,0
+01,015,AL,alabama,calhoun county,East South Central,5,0
+01,017,AL,alabama,chambers county,East South Central,5,0
+01,019,AL,alabama,cherokee county,East South Central,5,0
+01,021,AL,alabama,chilton county,East South Central,5,0
+01,023,AL,alabama,choctaw county,East South Central,5,0
+01,025,AL,alabama,clarke county,East South Central,5,0
+01,027,AL,alabama,clay county,East South Central,5,0
+01,029,AL,alabama,cleburne county,East South Central,5,0
+01,031,AL,alabama,coffee county,East South Central,5,0
+01,033,AL,alabama,colbert county,East South Central,5,0
+01,035,AL,alabama,conecuh county,East South Central,5,0
+01,037,AL,alabama,coosa county,East South Central,5,0
+01,039,AL,alabama,covington county,East South Central,5,0
+01,041,AL,alabama,crenshaw county,East South Central,5,0
+01,043,AL,alabama,cullman county,East South Central,5,0
+01,045,AL,alabama,dale county,East South Central,5,0
+01,047,AL,alabama,dallas county,East South Central,5,0
+01,049,AL,alabama,dekalb county,East South Central,5,0
+01,051,AL,alabama,elmore county,East South Central,5,0
+01,053,AL,alabama,escambia county,East South Central,5,0
+01,055,AL,alabama,etowah county,East South Central,5,0
+01,057,AL,alabama,fayette county,East South Central,5,0
+01,059,AL,alabama,franklin county,East South Central,5,0
+01,061,AL,alabama,geneva county,East South Central,5,0
+01,063,AL,alabama,greene county,East South Central,5,0
+01,065,AL,alabama,hale county,East South Central,5,0
+01,067,AL,alabama,henry county,East South Central,5,0
+01,069,AL,alabama,houston county,East South Central,5,0
+01,071,AL,alabama,jackson county,East South Central,5,0
+01,073,AL,alabama,jefferson county,East South Central,5,0
+01,075,AL,alabama,lamar county,East South Central,5,0
+01,077,AL,alabama,lauderdale county,East South Central,5,0
+01,079,AL,alabama,lawrence county,East South Central,5,0
+01,081,AL,alabama,lee county,East South Central,5,0
+01,083,AL,alabama,limestone county,East South Central,5,0
+01,085,AL,alabama,lowndes county,East South Central,5,0
+01,087,AL,alabama,macon county,East South Central,5,0
+01,089,AL,alabama,madison county,East South Central,5,0
+01,091,AL,alabama,marengo county,East South Central,5,0
+01,093,AL,alabama,marion county,East South Central,5,0
+01,095,AL,alabama,marshall county,East South Central,5,0
+01,097,AL,alabama,mobile county,East South Central,5,0
+01,099,AL,alabama,monroe county,East South Central,5,0
+01,101,AL,alabama,montgomery county,East South Central,5,0
+01,103,AL,alabama,morgan county,East South Central,5,0
+01,105,AL,alabama,perry county,East South Central,5,0
+01,107,AL,alabama,pickens county,East South Central,5,0
+01,109,AL,alabama,pike county,East South Central,5,0
+01,111,AL,alabama,randolph county,East South Central,5,0
+01,113,AL,alabama,russell county,East South Central,5,0
+01,115,AL,alabama,st. clair county,East South Central,5,0
+01,117,AL,alabama,shelby county,East South Central,5,0
+01,119,AL,alabama,sumter county,East South Central,5,0
+01,121,AL,alabama,talladega county,East South Central,5,0
+01,123,AL,alabama,tallapoosa county,East South Central,5,0
+01,125,AL,alabama,tuscaloosa county,East South Central,5,0
+01,127,AL,alabama,walker county,East South Central,5,0
+01,129,AL,alabama,washington county,East South Central,5,0
+01,131,AL,alabama,wilcox county,East South Central,5,0
+01,133,AL,alabama,winston county,East South Central,5,0
+02,013,AK,alaska,aleutians east borough,Pacific,8,1
+02,016,AK,alaska,aleutians west census area,Pacific,8,1
+02,020,AK,alaska,anchorage municipality,Pacific,8,1
+02,050,AK,alaska,bethel census area,Pacific,8,1
+02,060,AK,alaska,bristol bay borough,Pacific,8,1
+02,063,AK,alaska,chugach census area,Pacific,8,1
+02,066,AK,alaska,copper river census area,Pacific,8,1
+02,068,AK,alaska,denali borough,Pacific,8,1
+02,070,AK,alaska,dillingham census area,Pacific,8,1
+02,090,AK,alaska,fairbanks north star borough,Pacific,8,1
+02,100,AK,alaska,haines borough,Pacific,8,1
+02,105,AK,alaska,hoonah-angoon census area,Pacific,8,1
+02,110,AK,alaska,juneau city and borough,Pacific,8,1
+02,122,AK,alaska,kenai peninsula borough,Pacific,8,1
+02,130,AK,alaska,ketchikan gateway borough,Pacific,8,1
+02,150,AK,alaska,kodiak island borough,Pacific,8,1
+02,158,AK,alaska,kusilvak census area,Pacific,8,1
+02,164,AK,alaska,lake and peninsula borough,Pacific,8,1
+02,170,AK,alaska,matanuska-susitna borough,Pacific,8,1
+02,180,AK,alaska,nome census area,Pacific,8,1
+02,185,AK,alaska,north slope borough,Pacific,8,1
+02,188,AK,alaska,northwest arctic borough,Pacific,8,1
+02,195,AK,alaska,petersburg borough,Pacific,8,1
+02,198,AK,alaska,prince of wales-hyder census area,Pacific,8,1
+02,220,AK,alaska,sitka city and borough,Pacific,8,1
+02,230,AK,alaska,skagway municipality,Pacific,8,1
+02,240,AK,alaska,southeast fairbanks census area,Pacific,8,1
+02,275,AK,alaska,wrangell city and borough,Pacific,8,1
+02,282,AK,alaska,yakutat city and borough,Pacific,8,1
+02,290,AK,alaska,yukon-koyukuk census area,Pacific,8,1
+04,001,AZ,arizona,apache county,Mountain,7,2
+04,003,AZ,arizona,cochise county,Mountain,7,2
+04,005,AZ,arizona,coconino county,Mountain,7,2
+04,007,AZ,arizona,gila county,Mountain,7,2
+04,009,AZ,arizona,graham county,Mountain,7,2
+04,011,AZ,arizona,greenlee county,Mountain,7,2
+04,012,AZ,arizona,la paz county,Mountain,7,2
+04,013,AZ,arizona,maricopa county,Mountain,7,2
+04,015,AZ,arizona,mohave county,Mountain,7,2
+04,017,AZ,arizona,navajo county,Mountain,7,2
+04,019,AZ,arizona,pima county,Mountain,7,2
+04,021,AZ,arizona,pinal county,Mountain,7,2
+04,023,AZ,arizona,santa cruz county,Mountain,7,2
+04,025,AZ,arizona,yavapai county,Mountain,7,2
+04,027,AZ,arizona,yuma county,Mountain,7,2
+05,001,AR,arkansas,arkansas county,West South Central,6,3
+05,003,AR,arkansas,ashley county,West South Central,6,3
+05,005,AR,arkansas,baxter county,West South Central,6,3
+05,007,AR,arkansas,benton county,West South Central,6,3
+05,009,AR,arkansas,boone county,West South Central,6,3
+05,011,AR,arkansas,bradley county,West South Central,6,3
+05,013,AR,arkansas,calhoun county,West South Central,6,3
+05,015,AR,arkansas,carroll county,West South Central,6,3
+05,017,AR,arkansas,chicot county,West South Central,6,3
+05,019,AR,arkansas,clark county,West South Central,6,3
+05,021,AR,arkansas,clay county,West South Central,6,3
+05,023,AR,arkansas,cleburne county,West South Central,6,3
+05,025,AR,arkansas,cleveland county,West South Central,6,3
+05,027,AR,arkansas,columbia county,West South Central,6,3
+05,029,AR,arkansas,conway county,West South Central,6,3
+05,031,AR,arkansas,craighead county,West South Central,6,3
+05,033,AR,arkansas,crawford county,West South Central,6,3
+05,035,AR,arkansas,crittenden county,West South Central,6,3
+05,037,AR,arkansas,cross county,West South Central,6,3
+05,039,AR,arkansas,dallas county,West South Central,6,3
+05,041,AR,arkansas,desha county,West South Central,6,3
+05,043,AR,arkansas,drew county,West South Central,6,3
+05,045,AR,arkansas,faulkner county,West South Central,6,3
+05,047,AR,arkansas,franklin county,West South Central,6,3
+05,049,AR,arkansas,fulton county,West South Central,6,3
+05,051,AR,arkansas,garland county,West South Central,6,3
+05,053,AR,arkansas,grant county,West South Central,6,3
+05,055,AR,arkansas,greene county,West South Central,6,3
+05,057,AR,arkansas,hempstead county,West South Central,6,3
+05,059,AR,arkansas,hot spring county,West South Central,6,3
+05,061,AR,arkansas,howard county,West South Central,6,3
+05,063,AR,arkansas,independence county,West South Central,6,3
+05,065,AR,arkansas,izard county,West South Central,6,3
+05,067,AR,arkansas,jackson county,West South Central,6,3
+05,069,AR,arkansas,jefferson county,West South Central,6,3
+05,071,AR,arkansas,johnson county,West South Central,6,3
+05,073,AR,arkansas,lafayette county,West South Central,6,3
+05,075,AR,arkansas,lawrence county,West South Central,6,3
+05,077,AR,arkansas,lee county,West South Central,6,3
+05,079,AR,arkansas,lincoln county,West South Central,6,3
+05,081,AR,arkansas,little river county,West South Central,6,3
+05,083,AR,arkansas,logan county,West South Central,6,3
+05,085,AR,arkansas,lonoke county,West South Central,6,3
+05,087,AR,arkansas,madison county,West South Central,6,3
+05,089,AR,arkansas,marion county,West South Central,6,3
+05,091,AR,arkansas,miller county,West South Central,6,3
+05,093,AR,arkansas,mississippi county,West South Central,6,3
+05,095,AR,arkansas,monroe county,West South Central,6,3
+05,097,AR,arkansas,montgomery county,West South Central,6,3
+05,099,AR,arkansas,nevada county,West South Central,6,3
+05,101,AR,arkansas,newton county,West South Central,6,3
+05,103,AR,arkansas,ouachita county,West South Central,6,3
+05,105,AR,arkansas,perry county,West South Central,6,3
+05,107,AR,arkansas,phillips county,West South Central,6,3
+05,109,AR,arkansas,pike county,West South Central,6,3
+05,111,AR,arkansas,poinsett county,West South Central,6,3
+05,113,AR,arkansas,polk county,West South Central,6,3
+05,115,AR,arkansas,pope county,West South Central,6,3
+05,117,AR,arkansas,prairie county,West South Central,6,3
+05,119,AR,arkansas,pulaski county,West South Central,6,3
+05,121,AR,arkansas,randolph county,West South Central,6,3
+05,123,AR,arkansas,st. francis county,West South Central,6,3
+05,125,AR,arkansas,saline county,West South Central,6,3
+05,127,AR,arkansas,scott county,West South Central,6,3
+05,129,AR,arkansas,searcy county,West South Central,6,3
+05,131,AR,arkansas,sebastian county,West South Central,6,3
+05,133,AR,arkansas,sevier county,West South Central,6,3
+05,135,AR,arkansas,sharp county,West South Central,6,3
+05,137,AR,arkansas,stone county,West South Central,6,3
+05,139,AR,arkansas,union county,West South Central,6,3
+05,141,AR,arkansas,van buren county,West South Central,6,3
+05,143,AR,arkansas,washington county,West South Central,6,3
+05,145,AR,arkansas,white county,West South Central,6,3
+05,147,AR,arkansas,woodruff county,West South Central,6,3
+05,149,AR,arkansas,yell county,West South Central,6,3
+06,001,CA,california,alameda county,Pacific,8,4
+06,003,CA,california,alpine county,Pacific,8,4
+06,005,CA,california,amador county,Pacific,8,4
+06,007,CA,california,butte county,Pacific,8,4
+06,009,CA,california,calaveras county,Pacific,8,4
+06,011,CA,california,colusa county,Pacific,8,4
+06,013,CA,california,contra costa county,Pacific,8,4
+06,015,CA,california,del norte county,Pacific,8,4
+06,017,CA,california,el dorado county,Pacific,8,4
+06,019,CA,california,fresno county,Pacific,8,4
+06,021,CA,california,glenn county,Pacific,8,4
+06,023,CA,california,humboldt county,Pacific,8,4
+06,025,CA,california,imperial county,Pacific,8,4
+06,027,CA,california,inyo county,Pacific,8,4
+06,029,CA,california,kern county,Pacific,8,4
+06,031,CA,california,kings county,Pacific,8,4
+06,033,CA,california,lake county,Pacific,8,4
+06,035,CA,california,lassen county,Pacific,8,4
+06,037,CA,california,los angeles county,Pacific,8,4
+06,039,CA,california,madera county,Pacific,8,4
+06,041,CA,california,marin county,Pacific,8,4
+06,043,CA,california,mariposa county,Pacific,8,4
+06,045,CA,california,mendocino county,Pacific,8,4
+06,047,CA,california,merced county,Pacific,8,4
+06,049,CA,california,modoc county,Pacific,8,4
+06,051,CA,california,mono county,Pacific,8,4
+06,053,CA,california,monterey county,Pacific,8,4
+06,055,CA,california,napa county,Pacific,8,4
+06,057,CA,california,nevada county,Pacific,8,4
+06,059,CA,california,orange county,Pacific,8,4
+06,061,CA,california,placer county,Pacific,8,4
+06,063,CA,california,plumas county,Pacific,8,4
+06,065,CA,california,riverside county,Pacific,8,4
+06,067,CA,california,sacramento county,Pacific,8,4
+06,069,CA,california,san benito county,Pacific,8,4
+06,071,CA,california,san bernardino county,Pacific,8,4
+06,073,CA,california,san diego county,Pacific,8,4
+06,075,CA,california,san francisco county,Pacific,8,4
+06,077,CA,california,san joaquin county,Pacific,8,4
+06,079,CA,california,san luis obispo county,Pacific,8,4
+06,081,CA,california,san mateo county,Pacific,8,4
+06,083,CA,california,santa barbara county,Pacific,8,4
+06,085,CA,california,santa clara county,Pacific,8,4
+06,087,CA,california,santa cruz county,Pacific,8,4
+06,089,CA,california,shasta county,Pacific,8,4
+06,091,CA,california,sierra county,Pacific,8,4
+06,093,CA,california,siskiyou county,Pacific,8,4
+06,095,CA,california,solano county,Pacific,8,4
+06,097,CA,california,sonoma county,Pacific,8,4
+06,099,CA,california,stanislaus county,Pacific,8,4
+06,101,CA,california,sutter county,Pacific,8,4
+06,103,CA,california,tehama county,Pacific,8,4
+06,105,CA,california,trinity county,Pacific,8,4
+06,107,CA,california,tulare county,Pacific,8,4
+06,109,CA,california,tuolumne county,Pacific,8,4
+06,111,CA,california,ventura county,Pacific,8,4
+06,113,CA,california,yolo county,Pacific,8,4
+06,115,CA,california,yuba county,Pacific,8,4
+08,001,CO,colorado,adams county,Mountain,7,5
+08,003,CO,colorado,alamosa county,Mountain,7,5
+08,005,CO,colorado,arapahoe county,Mountain,7,5
+08,007,CO,colorado,archuleta county,Mountain,7,5
+08,009,CO,colorado,baca county,Mountain,7,5
+08,011,CO,colorado,bent county,Mountain,7,5
+08,013,CO,colorado,boulder county,Mountain,7,5
+08,014,CO,colorado,broomfield county,Mountain,7,5
+08,015,CO,colorado,chaffee county,Mountain,7,5
+08,017,CO,colorado,cheyenne county,Mountain,7,5
+08,019,CO,colorado,clear creek county,Mountain,7,5
+08,021,CO,colorado,conejos county,Mountain,7,5
+08,023,CO,colorado,costilla county,Mountain,7,5
+08,025,CO,colorado,crowley county,Mountain,7,5
+08,027,CO,colorado,custer county,Mountain,7,5
+08,029,CO,colorado,delta county,Mountain,7,5
+08,031,CO,colorado,denver county,Mountain,7,5
+08,033,CO,colorado,dolores county,Mountain,7,5
+08,035,CO,colorado,douglas county,Mountain,7,5
+08,037,CO,colorado,eagle county,Mountain,7,5
+08,039,CO,colorado,elbert county,Mountain,7,5
+08,041,CO,colorado,el paso county,Mountain,7,5
+08,043,CO,colorado,fremont county,Mountain,7,5
+08,045,CO,colorado,garfield county,Mountain,7,5
+08,047,CO,colorado,gilpin county,Mountain,7,5
+08,049,CO,colorado,grand county,Mountain,7,5
+08,051,CO,colorado,gunnison county,Mountain,7,5
+08,053,CO,colorado,hinsdale county,Mountain,7,5
+08,055,CO,colorado,huerfano county,Mountain,7,5
+08,057,CO,colorado,jackson county,Mountain,7,5
+08,059,CO,colorado,jefferson county,Mountain,7,5
+08,061,CO,colorado,kiowa county,Mountain,7,5
+08,063,CO,colorado,kit carson county,Mountain,7,5
+08,065,CO,colorado,lake county,Mountain,7,5
+08,067,CO,colorado,la plata county,Mountain,7,5
+08,069,CO,colorado,larimer county,Mountain,7,5
+08,071,CO,colorado,las animas county,Mountain,7,5
+08,073,CO,colorado,lincoln county,Mountain,7,5
+08,075,CO,colorado,logan county,Mountain,7,5
+08,077,CO,colorado,mesa county,Mountain,7,5
+08,079,CO,colorado,mineral county,Mountain,7,5
+08,081,CO,colorado,moffat county,Mountain,7,5
+08,083,CO,colorado,montezuma county,Mountain,7,5
+08,085,CO,colorado,montrose county,Mountain,7,5
+08,087,CO,colorado,morgan county,Mountain,7,5
+08,089,CO,colorado,otero county,Mountain,7,5
+08,091,CO,colorado,ouray county,Mountain,7,5
+08,093,CO,colorado,park county,Mountain,7,5
+08,095,CO,colorado,phillips county,Mountain,7,5
+08,097,CO,colorado,pitkin county,Mountain,7,5
+08,099,CO,colorado,prowers county,Mountain,7,5
+08,101,CO,colorado,pueblo county,Mountain,7,5
+08,103,CO,colorado,rio blanco county,Mountain,7,5
+08,105,CO,colorado,rio grande county,Mountain,7,5
+08,107,CO,colorado,routt county,Mountain,7,5
+08,109,CO,colorado,saguache county,Mountain,7,5
+08,111,CO,colorado,san juan county,Mountain,7,5
+08,113,CO,colorado,san miguel county,Mountain,7,5
+08,115,CO,colorado,sedgwick county,Mountain,7,5
+08,117,CO,colorado,summit county,Mountain,7,5
+08,119,CO,colorado,teller county,Mountain,7,5
+08,121,CO,colorado,washington county,Mountain,7,5
+08,123,CO,colorado,weld county,Mountain,7,5
+08,125,CO,colorado,yuma county,Mountain,7,5
+09,110,CT,connecticut,capitol planning region,New England,0,6
+09,120,CT,connecticut,greater bridgeport planning region,New England,0,6
+09,130,CT,connecticut,lower connecticut river valley planning region,New England,0,6
+09,140,CT,connecticut,naugatuck valley planning region,New England,0,6
+09,150,CT,connecticut,northeastern connecticut planning region,New England,0,6
+09,160,CT,connecticut,northwest hills planning region,New England,0,6
+09,170,CT,connecticut,south central connecticut planning region,New England,0,6
+09,180,CT,connecticut,southeastern connecticut planning region,New England,0,6
+09,190,CT,connecticut,western connecticut planning region,New England,0,6
+10,001,DE,delaware,kent county,South Atlantic,4,7
+10,003,DE,delaware,new castle county,South Atlantic,4,7
+10,005,DE,delaware,sussex county,South Atlantic,4,7
+11,001,DC,district of columbia,district of columbia,South Atlantic,4,8
+12,001,FL,florida,alachua county,South Atlantic,4,9
+12,003,FL,florida,baker county,South Atlantic,4,9
+12,005,FL,florida,bay county,South Atlantic,4,9
+12,007,FL,florida,bradford county,South Atlantic,4,9
+12,009,FL,florida,brevard county,South Atlantic,4,9
+12,011,FL,florida,broward county,South Atlantic,4,9
+12,013,FL,florida,calhoun county,South Atlantic,4,9
+12,015,FL,florida,charlotte county,South Atlantic,4,9
+12,017,FL,florida,citrus county,South Atlantic,4,9
+12,019,FL,florida,clay county,South Atlantic,4,9
+12,021,FL,florida,collier county,South Atlantic,4,9
+12,023,FL,florida,columbia county,South Atlantic,4,9
+12,027,FL,florida,desoto county,South Atlantic,4,9
+12,029,FL,florida,dixie county,South Atlantic,4,9
+12,031,FL,florida,duval county,South Atlantic,4,9
+12,033,FL,florida,escambia county,South Atlantic,4,9
+12,035,FL,florida,flagler county,South Atlantic,4,9
+12,037,FL,florida,franklin county,South Atlantic,4,9
+12,039,FL,florida,gadsden county,South Atlantic,4,9
+12,041,FL,florida,gilchrist county,South Atlantic,4,9
+12,043,FL,florida,glades county,South Atlantic,4,9
+12,045,FL,florida,gulf county,South Atlantic,4,9
+12,047,FL,florida,hamilton county,South Atlantic,4,9
+12,049,FL,florida,hardee county,South Atlantic,4,9
+12,051,FL,florida,hendry county,South Atlantic,4,9
+12,053,FL,florida,hernando county,South Atlantic,4,9
+12,055,FL,florida,highlands county,South Atlantic,4,9
+12,057,FL,florida,hillsborough county,South Atlantic,4,9
+12,059,FL,florida,holmes county,South Atlantic,4,9
+12,061,FL,florida,indian river county,South Atlantic,4,9
+12,063,FL,florida,jackson county,South Atlantic,4,9
+12,065,FL,florida,jefferson county,South Atlantic,4,9
+12,067,FL,florida,lafayette county,South Atlantic,4,9
+12,069,FL,florida,lake county,South Atlantic,4,9
+12,071,FL,florida,lee county,South Atlantic,4,9
+12,073,FL,florida,leon county,South Atlantic,4,9
+12,075,FL,florida,levy county,South Atlantic,4,9
+12,077,FL,florida,liberty county,South Atlantic,4,9
+12,079,FL,florida,madison county,South Atlantic,4,9
+12,081,FL,florida,manatee county,South Atlantic,4,9
+12,083,FL,florida,marion county,South Atlantic,4,9
+12,085,FL,florida,martin county,South Atlantic,4,9
+12,086,FL,florida,miami-dade county,South Atlantic,4,9
+12,087,FL,florida,monroe county,South Atlantic,4,9
+12,089,FL,florida,nassau county,South Atlantic,4,9
+12,091,FL,florida,okaloosa county,South Atlantic,4,9
+12,093,FL,florida,okeechobee county,South Atlantic,4,9
+12,095,FL,florida,orange county,South Atlantic,4,9
+12,097,FL,florida,osceola county,South Atlantic,4,9
+12,099,FL,florida,palm beach county,South Atlantic,4,9
+12,101,FL,florida,pasco county,South Atlantic,4,9
+12,103,FL,florida,pinellas county,South Atlantic,4,9
+12,105,FL,florida,polk county,South Atlantic,4,9
+12,107,FL,florida,putnam county,South Atlantic,4,9
+12,109,FL,florida,st. johns county,South Atlantic,4,9
+12,111,FL,florida,st. lucie county,South Atlantic,4,9
+12,113,FL,florida,santa rosa county,South Atlantic,4,9
+12,115,FL,florida,sarasota county,South Atlantic,4,9
+12,117,FL,florida,seminole county,South Atlantic,4,9
+12,119,FL,florida,sumter county,South Atlantic,4,9
+12,121,FL,florida,suwannee county,South Atlantic,4,9
+12,123,FL,florida,taylor county,South Atlantic,4,9
+12,125,FL,florida,union county,South Atlantic,4,9
+12,127,FL,florida,volusia county,South Atlantic,4,9
+12,129,FL,florida,wakulla county,South Atlantic,4,9
+12,131,FL,florida,walton county,South Atlantic,4,9
+12,133,FL,florida,washington county,South Atlantic,4,9
+13,001,GA,georgia,appling county,South Atlantic,4,10
+13,003,GA,georgia,atkinson county,South Atlantic,4,10
+13,005,GA,georgia,bacon county,South Atlantic,4,10
+13,007,GA,georgia,baker county,South Atlantic,4,10
+13,009,GA,georgia,baldwin county,South Atlantic,4,10
+13,011,GA,georgia,banks county,South Atlantic,4,10
+13,013,GA,georgia,barrow county,South Atlantic,4,10
+13,015,GA,georgia,bartow county,South Atlantic,4,10
+13,017,GA,georgia,ben hill county,South Atlantic,4,10
+13,019,GA,georgia,berrien county,South Atlantic,4,10
+13,021,GA,georgia,bibb county,South Atlantic,4,10
+13,023,GA,georgia,bleckley county,South Atlantic,4,10
+13,025,GA,georgia,brantley county,South Atlantic,4,10
+13,027,GA,georgia,brooks county,South Atlantic,4,10
+13,029,GA,georgia,bryan county,South Atlantic,4,10
+13,031,GA,georgia,bulloch county,South Atlantic,4,10
+13,033,GA,georgia,burke county,South Atlantic,4,10
+13,035,GA,georgia,butts county,South Atlantic,4,10
+13,037,GA,georgia,calhoun county,South Atlantic,4,10
+13,039,GA,georgia,camden county,South Atlantic,4,10
+13,043,GA,georgia,candler county,South Atlantic,4,10
+13,045,GA,georgia,carroll county,South Atlantic,4,10
+13,047,GA,georgia,catoosa county,South Atlantic,4,10
+13,049,GA,georgia,charlton county,South Atlantic,4,10
+13,051,GA,georgia,chatham county,South Atlantic,4,10
+13,053,GA,georgia,chattahoochee county,South Atlantic,4,10
+13,055,GA,georgia,chattooga county,South Atlantic,4,10
+13,057,GA,georgia,cherokee county,South Atlantic,4,10
+13,059,GA,georgia,clarke county,South Atlantic,4,10
+13,061,GA,georgia,clay county,South Atlantic,4,10
+13,063,GA,georgia,clayton county,South Atlantic,4,10
+13,065,GA,georgia,clinch county,South Atlantic,4,10
+13,067,GA,georgia,cobb county,South Atlantic,4,10
+13,069,GA,georgia,coffee county,South Atlantic,4,10
+13,071,GA,georgia,colquitt county,South Atlantic,4,10
+13,073,GA,georgia,columbia county,South Atlantic,4,10
+13,075,GA,georgia,cook county,South Atlantic,4,10
+13,077,GA,georgia,coweta county,South Atlantic,4,10
+13,079,GA,georgia,crawford county,South Atlantic,4,10
+13,081,GA,georgia,crisp county,South Atlantic,4,10
+13,083,GA,georgia,dade county,South Atlantic,4,10
+13,085,GA,georgia,dawson county,South Atlantic,4,10
+13,087,GA,georgia,decatur county,South Atlantic,4,10
+13,089,GA,georgia,dekalb county,South Atlantic,4,10
+13,091,GA,georgia,dodge county,South Atlantic,4,10
+13,093,GA,georgia,dooly county,South Atlantic,4,10
+13,095,GA,georgia,dougherty county,South Atlantic,4,10
+13,097,GA,georgia,douglas county,South Atlantic,4,10
+13,099,GA,georgia,early county,South Atlantic,4,10
+13,101,GA,georgia,echols county,South Atlantic,4,10
+13,103,GA,georgia,effingham county,South Atlantic,4,10
+13,105,GA,georgia,elbert county,South Atlantic,4,10
+13,107,GA,georgia,emanuel county,South Atlantic,4,10
+13,109,GA,georgia,evans county,South Atlantic,4,10
+13,111,GA,georgia,fannin county,South Atlantic,4,10
+13,113,GA,georgia,fayette county,South Atlantic,4,10
+13,115,GA,georgia,floyd county,South Atlantic,4,10
+13,117,GA,georgia,forsyth county,South Atlantic,4,10
+13,119,GA,georgia,franklin county,South Atlantic,4,10
+13,121,GA,georgia,fulton county,South Atlantic,4,10
+13,123,GA,georgia,gilmer county,South Atlantic,4,10
+13,125,GA,georgia,glascock county,South Atlantic,4,10
+13,127,GA,georgia,glynn county,South Atlantic,4,10
+13,129,GA,georgia,gordon county,South Atlantic,4,10
+13,131,GA,georgia,grady county,South Atlantic,4,10
+13,133,GA,georgia,greene county,South Atlantic,4,10
+13,135,GA,georgia,gwinnett county,South Atlantic,4,10
+13,137,GA,georgia,habersham county,South Atlantic,4,10
+13,139,GA,georgia,hall county,South Atlantic,4,10
+13,141,GA,georgia,hancock county,South Atlantic,4,10
+13,143,GA,georgia,haralson county,South Atlantic,4,10
+13,145,GA,georgia,harris county,South Atlantic,4,10
+13,147,GA,georgia,hart county,South Atlantic,4,10
+13,149,GA,georgia,heard county,South Atlantic,4,10
+13,151,GA,georgia,henry county,South Atlantic,4,10
+13,153,GA,georgia,houston county,South Atlantic,4,10
+13,155,GA,georgia,irwin county,South Atlantic,4,10
+13,157,GA,georgia,jackson county,South Atlantic,4,10
+13,159,GA,georgia,jasper county,South Atlantic,4,10
+13,161,GA,georgia,jeff davis county,South Atlantic,4,10
+13,163,GA,georgia,jefferson county,South Atlantic,4,10
+13,165,GA,georgia,jenkins county,South Atlantic,4,10
+13,167,GA,georgia,johnson county,South Atlantic,4,10
+13,169,GA,georgia,jones county,South Atlantic,4,10
+13,171,GA,georgia,lamar county,South Atlantic,4,10
+13,173,GA,georgia,lanier county,South Atlantic,4,10
+13,175,GA,georgia,laurens county,South Atlantic,4,10
+13,177,GA,georgia,lee county,South Atlantic,4,10
+13,179,GA,georgia,liberty county,South Atlantic,4,10
+13,181,GA,georgia,lincoln county,South Atlantic,4,10
+13,183,GA,georgia,long county,South Atlantic,4,10
+13,185,GA,georgia,lowndes county,South Atlantic,4,10
+13,187,GA,georgia,lumpkin county,South Atlantic,4,10
+13,189,GA,georgia,mcduffie county,South Atlantic,4,10
+13,191,GA,georgia,mcintosh county,South Atlantic,4,10
+13,193,GA,georgia,macon county,South Atlantic,4,10
+13,195,GA,georgia,madison county,South Atlantic,4,10
+13,197,GA,georgia,marion county,South Atlantic,4,10
+13,199,GA,georgia,meriwether county,South Atlantic,4,10
+13,201,GA,georgia,miller county,South Atlantic,4,10
+13,205,GA,georgia,mitchell county,South Atlantic,4,10
+13,207,GA,georgia,monroe county,South Atlantic,4,10
+13,209,GA,georgia,montgomery county,South Atlantic,4,10
+13,211,GA,georgia,morgan county,South Atlantic,4,10
+13,213,GA,georgia,murray county,South Atlantic,4,10
+13,215,GA,georgia,muscogee county,South Atlantic,4,10
+13,217,GA,georgia,newton county,South Atlantic,4,10
+13,219,GA,georgia,oconee county,South Atlantic,4,10
+13,221,GA,georgia,oglethorpe county,South Atlantic,4,10
+13,223,GA,georgia,paulding county,South Atlantic,4,10
+13,225,GA,georgia,peach county,South Atlantic,4,10
+13,227,GA,georgia,pickens county,South Atlantic,4,10
+13,229,GA,georgia,pierce county,South Atlantic,4,10
+13,231,GA,georgia,pike county,South Atlantic,4,10
+13,233,GA,georgia,polk county,South Atlantic,4,10
+13,235,GA,georgia,pulaski county,South Atlantic,4,10
+13,237,GA,georgia,putnam county,South Atlantic,4,10
+13,239,GA,georgia,quitman county,South Atlantic,4,10
+13,241,GA,georgia,rabun county,South Atlantic,4,10
+13,243,GA,georgia,randolph county,South Atlantic,4,10
+13,245,GA,georgia,richmond county,South Atlantic,4,10
+13,247,GA,georgia,rockdale county,South Atlantic,4,10
+13,249,GA,georgia,schley county,South Atlantic,4,10
+13,251,GA,georgia,screven county,South Atlantic,4,10
+13,253,GA,georgia,seminole county,South Atlantic,4,10
+13,255,GA,georgia,spalding county,South Atlantic,4,10
+13,257,GA,georgia,stephens county,South Atlantic,4,10
+13,259,GA,georgia,stewart county,South Atlantic,4,10
+13,261,GA,georgia,sumter county,South Atlantic,4,10
+13,263,GA,georgia,talbot county,South Atlantic,4,10
+13,265,GA,georgia,taliaferro county,South Atlantic,4,10
+13,267,GA,georgia,tattnall county,South Atlantic,4,10
+13,269,GA,georgia,taylor county,South Atlantic,4,10
+13,271,GA,georgia,telfair county,South Atlantic,4,10
+13,273,GA,georgia,terrell county,South Atlantic,4,10
+13,275,GA,georgia,thomas county,South Atlantic,4,10
+13,277,GA,georgia,tift county,South Atlantic,4,10
+13,279,GA,georgia,toombs county,South Atlantic,4,10
+13,281,GA,georgia,towns county,South Atlantic,4,10
+13,283,GA,georgia,treutlen county,South Atlantic,4,10
+13,285,GA,georgia,troup county,South Atlantic,4,10
+13,287,GA,georgia,turner county,South Atlantic,4,10
+13,289,GA,georgia,twiggs county,South Atlantic,4,10
+13,291,GA,georgia,union county,South Atlantic,4,10
+13,293,GA,georgia,upson county,South Atlantic,4,10
+13,295,GA,georgia,walker county,South Atlantic,4,10
+13,297,GA,georgia,walton county,South Atlantic,4,10
+13,299,GA,georgia,ware county,South Atlantic,4,10
+13,301,GA,georgia,warren county,South Atlantic,4,10
+13,303,GA,georgia,washington county,South Atlantic,4,10
+13,305,GA,georgia,wayne county,South Atlantic,4,10
+13,307,GA,georgia,webster county,South Atlantic,4,10
+13,309,GA,georgia,wheeler county,South Atlantic,4,10
+13,311,GA,georgia,white county,South Atlantic,4,10
+13,313,GA,georgia,whitfield county,South Atlantic,4,10
+13,315,GA,georgia,wilcox county,South Atlantic,4,10
+13,317,GA,georgia,wilkes county,South Atlantic,4,10
+13,319,GA,georgia,wilkinson county,South Atlantic,4,10
+13,321,GA,georgia,worth county,South Atlantic,4,10
+15,001,HI,hawaii,hawaii county,Pacific,8,11
+15,003,HI,hawaii,honolulu county,Pacific,8,11
+15,005,HI,hawaii,kalawao county,Pacific,8,11
+15,007,HI,hawaii,kauai county,Pacific,8,11
+15,009,HI,hawaii,maui county,Pacific,8,11
+16,001,ID,idaho,ada county,Mountain,7,12
+16,003,ID,idaho,adams county,Mountain,7,12
+16,005,ID,idaho,bannock county,Mountain,7,12
+16,007,ID,idaho,bear lake county,Mountain,7,12
+16,009,ID,idaho,benewah county,Mountain,7,12
+16,011,ID,idaho,bingham county,Mountain,7,12
+16,013,ID,idaho,blaine county,Mountain,7,12
+16,015,ID,idaho,boise county,Mountain,7,12
+16,017,ID,idaho,bonner county,Mountain,7,12
+16,019,ID,idaho,bonneville county,Mountain,7,12
+16,021,ID,idaho,boundary county,Mountain,7,12
+16,023,ID,idaho,butte county,Mountain,7,12
+16,025,ID,idaho,camas county,Mountain,7,12
+16,027,ID,idaho,canyon county,Mountain,7,12
+16,029,ID,idaho,caribou county,Mountain,7,12
+16,031,ID,idaho,cassia county,Mountain,7,12
+16,033,ID,idaho,clark county,Mountain,7,12
+16,035,ID,idaho,clearwater county,Mountain,7,12
+16,037,ID,idaho,custer county,Mountain,7,12
+16,039,ID,idaho,elmore county,Mountain,7,12
+16,041,ID,idaho,franklin county,Mountain,7,12
+16,043,ID,idaho,fremont county,Mountain,7,12
+16,045,ID,idaho,gem county,Mountain,7,12
+16,047,ID,idaho,gooding county,Mountain,7,12
+16,049,ID,idaho,idaho county,Mountain,7,12
+16,051,ID,idaho,jefferson county,Mountain,7,12
+16,053,ID,idaho,jerome county,Mountain,7,12
+16,055,ID,idaho,kootenai county,Mountain,7,12
+16,057,ID,idaho,latah county,Mountain,7,12
+16,059,ID,idaho,lemhi county,Mountain,7,12
+16,061,ID,idaho,lewis county,Mountain,7,12
+16,063,ID,idaho,lincoln county,Mountain,7,12
+16,065,ID,idaho,madison county,Mountain,7,12
+16,067,ID,idaho,minidoka county,Mountain,7,12
+16,069,ID,idaho,nez perce county,Mountain,7,12
+16,071,ID,idaho,oneida county,Mountain,7,12
+16,073,ID,idaho,owyhee county,Mountain,7,12
+16,075,ID,idaho,payette county,Mountain,7,12
+16,077,ID,idaho,power county,Mountain,7,12
+16,079,ID,idaho,shoshone county,Mountain,7,12
+16,081,ID,idaho,teton county,Mountain,7,12
+16,083,ID,idaho,twin falls county,Mountain,7,12
+16,085,ID,idaho,valley county,Mountain,7,12
+16,087,ID,idaho,washington county,Mountain,7,12
+17,001,IL,illinois,adams county,East North Central,2,13
+17,003,IL,illinois,alexander county,East North Central,2,13
+17,005,IL,illinois,bond county,East North Central,2,13
+17,007,IL,illinois,boone county,East North Central,2,13
+17,009,IL,illinois,brown county,East North Central,2,13
+17,011,IL,illinois,bureau county,East North Central,2,13
+17,013,IL,illinois,calhoun county,East North Central,2,13
+17,015,IL,illinois,carroll county,East North Central,2,13
+17,017,IL,illinois,cass county,East North Central,2,13
+17,019,IL,illinois,champaign county,East North Central,2,13
+17,021,IL,illinois,christian county,East North Central,2,13
+17,023,IL,illinois,clark county,East North Central,2,13
+17,025,IL,illinois,clay county,East North Central,2,13
+17,027,IL,illinois,clinton county,East North Central,2,13
+17,029,IL,illinois,coles county,East North Central,2,13
+17,031,IL,illinois,cook county,East North Central,2,13
+17,033,IL,illinois,crawford county,East North Central,2,13
+17,035,IL,illinois,cumberland county,East North Central,2,13
+17,037,IL,illinois,dekalb county,East North Central,2,13
+17,039,IL,illinois,de witt county,East North Central,2,13
+17,041,IL,illinois,douglas county,East North Central,2,13
+17,043,IL,illinois,dupage county,East North Central,2,13
+17,045,IL,illinois,edgar county,East North Central,2,13
+17,047,IL,illinois,edwards county,East North Central,2,13
+17,049,IL,illinois,effingham county,East North Central,2,13
+17,051,IL,illinois,fayette county,East North Central,2,13
+17,053,IL,illinois,ford county,East North Central,2,13
+17,055,IL,illinois,franklin county,East North Central,2,13
+17,057,IL,illinois,fulton county,East North Central,2,13
+17,059,IL,illinois,gallatin county,East North Central,2,13
+17,061,IL,illinois,greene county,East North Central,2,13
+17,063,IL,illinois,grundy county,East North Central,2,13
+17,065,IL,illinois,hamilton county,East North Central,2,13
+17,067,IL,illinois,hancock county,East North Central,2,13
+17,069,IL,illinois,hardin county,East North Central,2,13
+17,071,IL,illinois,henderson county,East North Central,2,13
+17,073,IL,illinois,henry county,East North Central,2,13
+17,075,IL,illinois,iroquois county,East North Central,2,13
+17,077,IL,illinois,jackson county,East North Central,2,13
+17,079,IL,illinois,jasper county,East North Central,2,13
+17,081,IL,illinois,jefferson county,East North Central,2,13
+17,083,IL,illinois,jersey county,East North Central,2,13
+17,085,IL,illinois,jo daviess county,East North Central,2,13
+17,087,IL,illinois,johnson county,East North Central,2,13
+17,089,IL,illinois,kane county,East North Central,2,13
+17,091,IL,illinois,kankakee county,East North Central,2,13
+17,093,IL,illinois,kendall county,East North Central,2,13
+17,095,IL,illinois,knox county,East North Central,2,13
+17,097,IL,illinois,lake county,East North Central,2,13
+17,099,IL,illinois,lasalle county,East North Central,2,13
+17,101,IL,illinois,lawrence county,East North Central,2,13
+17,103,IL,illinois,lee county,East North Central,2,13
+17,105,IL,illinois,livingston county,East North Central,2,13
+17,107,IL,illinois,logan county,East North Central,2,13
+17,109,IL,illinois,mcdonough county,East North Central,2,13
+17,111,IL,illinois,mchenry county,East North Central,2,13
+17,113,IL,illinois,mclean county,East North Central,2,13
+17,115,IL,illinois,macon county,East North Central,2,13
+17,117,IL,illinois,macoupin county,East North Central,2,13
+17,119,IL,illinois,madison county,East North Central,2,13
+17,121,IL,illinois,marion county,East North Central,2,13
+17,123,IL,illinois,marshall county,East North Central,2,13
+17,125,IL,illinois,mason county,East North Central,2,13
+17,127,IL,illinois,massac county,East North Central,2,13
+17,129,IL,illinois,menard county,East North Central,2,13
+17,131,IL,illinois,mercer county,East North Central,2,13
+17,133,IL,illinois,monroe county,East North Central,2,13
+17,135,IL,illinois,montgomery county,East North Central,2,13
+17,137,IL,illinois,morgan county,East North Central,2,13
+17,139,IL,illinois,moultrie county,East North Central,2,13
+17,141,IL,illinois,ogle county,East North Central,2,13
+17,143,IL,illinois,peoria county,East North Central,2,13
+17,145,IL,illinois,perry county,East North Central,2,13
+17,147,IL,illinois,piatt county,East North Central,2,13
+17,149,IL,illinois,pike county,East North Central,2,13
+17,151,IL,illinois,pope county,East North Central,2,13
+17,153,IL,illinois,pulaski county,East North Central,2,13
+17,155,IL,illinois,putnam county,East North Central,2,13
+17,157,IL,illinois,randolph county,East North Central,2,13
+17,159,IL,illinois,richland county,East North Central,2,13
+17,161,IL,illinois,rock island county,East North Central,2,13
+17,163,IL,illinois,st. clair county,East North Central,2,13
+17,165,IL,illinois,saline county,East North Central,2,13
+17,167,IL,illinois,sangamon county,East North Central,2,13
+17,169,IL,illinois,schuyler county,East North Central,2,13
+17,171,IL,illinois,scott county,East North Central,2,13
+17,173,IL,illinois,shelby county,East North Central,2,13
+17,175,IL,illinois,stark county,East North Central,2,13
+17,177,IL,illinois,stephenson county,East North Central,2,13
+17,179,IL,illinois,tazewell county,East North Central,2,13
+17,181,IL,illinois,union county,East North Central,2,13
+17,183,IL,illinois,vermilion county,East North Central,2,13
+17,185,IL,illinois,wabash county,East North Central,2,13
+17,187,IL,illinois,warren county,East North Central,2,13
+17,189,IL,illinois,washington county,East North Central,2,13
+17,191,IL,illinois,wayne county,East North Central,2,13
+17,193,IL,illinois,white county,East North Central,2,13
+17,195,IL,illinois,whiteside county,East North Central,2,13
+17,197,IL,illinois,will county,East North Central,2,13
+17,199,IL,illinois,williamson county,East North Central,2,13
+17,201,IL,illinois,winnebago county,East North Central,2,13
+17,203,IL,illinois,woodford county,East North Central,2,13
+18,001,IN,indiana,adams county,East North Central,2,14
+18,003,IN,indiana,allen county,East North Central,2,14
+18,005,IN,indiana,bartholomew county,East North Central,2,14
+18,007,IN,indiana,benton county,East North Central,2,14
+18,009,IN,indiana,blackford county,East North Central,2,14
+18,011,IN,indiana,boone county,East North Central,2,14
+18,013,IN,indiana,brown county,East North Central,2,14
+18,015,IN,indiana,carroll county,East North Central,2,14
+18,017,IN,indiana,cass county,East North Central,2,14
+18,019,IN,indiana,clark county,East North Central,2,14
+18,021,IN,indiana,clay county,East North Central,2,14
+18,023,IN,indiana,clinton county,East North Central,2,14
+18,025,IN,indiana,crawford county,East North Central,2,14
+18,027,IN,indiana,daviess county,East North Central,2,14
+18,029,IN,indiana,dearborn county,East North Central,2,14
+18,031,IN,indiana,decatur county,East North Central,2,14
+18,033,IN,indiana,dekalb county,East North Central,2,14
+18,035,IN,indiana,delaware county,East North Central,2,14
+18,037,IN,indiana,dubois county,East North Central,2,14
+18,039,IN,indiana,elkhart county,East North Central,2,14
+18,041,IN,indiana,fayette county,East North Central,2,14
+18,043,IN,indiana,floyd county,East North Central,2,14
+18,045,IN,indiana,fountain county,East North Central,2,14
+18,047,IN,indiana,franklin county,East North Central,2,14
+18,049,IN,indiana,fulton county,East North Central,2,14
+18,051,IN,indiana,gibson county,East North Central,2,14
+18,053,IN,indiana,grant county,East North Central,2,14
+18,055,IN,indiana,greene county,East North Central,2,14
+18,057,IN,indiana,hamilton county,East North Central,2,14
+18,059,IN,indiana,hancock county,East North Central,2,14
+18,061,IN,indiana,harrison county,East North Central,2,14
+18,063,IN,indiana,hendricks county,East North Central,2,14
+18,065,IN,indiana,henry county,East North Central,2,14
+18,067,IN,indiana,howard county,East North Central,2,14
+18,069,IN,indiana,huntington county,East North Central,2,14
+18,071,IN,indiana,jackson county,East North Central,2,14
+18,073,IN,indiana,jasper county,East North Central,2,14
+18,075,IN,indiana,jay county,East North Central,2,14
+18,077,IN,indiana,jefferson county,East North Central,2,14
+18,079,IN,indiana,jennings county,East North Central,2,14
+18,081,IN,indiana,johnson county,East North Central,2,14
+18,083,IN,indiana,knox county,East North Central,2,14
+18,085,IN,indiana,kosciusko county,East North Central,2,14
+18,087,IN,indiana,lagrange county,East North Central,2,14
+18,089,IN,indiana,lake county,East North Central,2,14
+18,091,IN,indiana,laporte county,East North Central,2,14
+18,093,IN,indiana,lawrence county,East North Central,2,14
+18,095,IN,indiana,madison county,East North Central,2,14
+18,097,IN,indiana,marion county,East North Central,2,14
+18,099,IN,indiana,marshall county,East North Central,2,14
+18,101,IN,indiana,martin county,East North Central,2,14
+18,103,IN,indiana,miami county,East North Central,2,14
+18,105,IN,indiana,monroe county,East North Central,2,14
+18,107,IN,indiana,montgomery county,East North Central,2,14
+18,109,IN,indiana,morgan county,East North Central,2,14
+18,111,IN,indiana,newton county,East North Central,2,14
+18,113,IN,indiana,noble county,East North Central,2,14
+18,115,IN,indiana,ohio county,East North Central,2,14
+18,117,IN,indiana,orange county,East North Central,2,14
+18,119,IN,indiana,owen county,East North Central,2,14
+18,121,IN,indiana,parke county,East North Central,2,14
+18,123,IN,indiana,perry county,East North Central,2,14
+18,125,IN,indiana,pike county,East North Central,2,14
+18,127,IN,indiana,porter county,East North Central,2,14
+18,129,IN,indiana,posey county,East North Central,2,14
+18,131,IN,indiana,pulaski county,East North Central,2,14
+18,133,IN,indiana,putnam county,East North Central,2,14
+18,135,IN,indiana,randolph county,East North Central,2,14
+18,137,IN,indiana,ripley county,East North Central,2,14
+18,139,IN,indiana,rush county,East North Central,2,14
+18,141,IN,indiana,st. joseph county,East North Central,2,14
+18,143,IN,indiana,scott county,East North Central,2,14
+18,145,IN,indiana,shelby county,East North Central,2,14
+18,147,IN,indiana,spencer county,East North Central,2,14
+18,149,IN,indiana,starke county,East North Central,2,14
+18,151,IN,indiana,steuben county,East North Central,2,14
+18,153,IN,indiana,sullivan county,East North Central,2,14
+18,155,IN,indiana,switzerland county,East North Central,2,14
+18,157,IN,indiana,tippecanoe county,East North Central,2,14
+18,159,IN,indiana,tipton county,East North Central,2,14
+18,161,IN,indiana,union county,East North Central,2,14
+18,163,IN,indiana,vanderburgh county,East North Central,2,14
+18,165,IN,indiana,vermillion county,East North Central,2,14
+18,167,IN,indiana,vigo county,East North Central,2,14
+18,169,IN,indiana,wabash county,East North Central,2,14
+18,171,IN,indiana,warren county,East North Central,2,14
+18,173,IN,indiana,warrick county,East North Central,2,14
+18,175,IN,indiana,washington county,East North Central,2,14
+18,177,IN,indiana,wayne county,East North Central,2,14
+18,179,IN,indiana,wells county,East North Central,2,14
+18,181,IN,indiana,white county,East North Central,2,14
+18,183,IN,indiana,whitley county,East North Central,2,14
+19,001,IA,iowa,adair county,West North Central,3,15
+19,003,IA,iowa,adams county,West North Central,3,15
+19,005,IA,iowa,allamakee county,West North Central,3,15
+19,007,IA,iowa,appanoose county,West North Central,3,15
+19,009,IA,iowa,audubon county,West North Central,3,15
+19,011,IA,iowa,benton county,West North Central,3,15
+19,013,IA,iowa,black hawk county,West North Central,3,15
+19,015,IA,iowa,boone county,West North Central,3,15
+19,017,IA,iowa,bremer county,West North Central,3,15
+19,019,IA,iowa,buchanan county,West North Central,3,15
+19,021,IA,iowa,buena vista county,West North Central,3,15
+19,023,IA,iowa,butler county,West North Central,3,15
+19,025,IA,iowa,calhoun county,West North Central,3,15
+19,027,IA,iowa,carroll county,West North Central,3,15
+19,029,IA,iowa,cass county,West North Central,3,15
+19,031,IA,iowa,cedar county,West North Central,3,15
+19,033,IA,iowa,cerro gordo county,West North Central,3,15
+19,035,IA,iowa,cherokee county,West North Central,3,15
+19,037,IA,iowa,chickasaw county,West North Central,3,15
+19,039,IA,iowa,clarke county,West North Central,3,15
+19,041,IA,iowa,clay county,West North Central,3,15
+19,043,IA,iowa,clayton county,West North Central,3,15
+19,045,IA,iowa,clinton county,West North Central,3,15
+19,047,IA,iowa,crawford county,West North Central,3,15
+19,049,IA,iowa,dallas county,West North Central,3,15
+19,051,IA,iowa,davis county,West North Central,3,15
+19,053,IA,iowa,decatur county,West North Central,3,15
+19,055,IA,iowa,delaware county,West North Central,3,15
+19,057,IA,iowa,des moines county,West North Central,3,15
+19,059,IA,iowa,dickinson county,West North Central,3,15
+19,061,IA,iowa,dubuque county,West North Central,3,15
+19,063,IA,iowa,emmet county,West North Central,3,15
+19,065,IA,iowa,fayette county,West North Central,3,15
+19,067,IA,iowa,floyd county,West North Central,3,15
+19,069,IA,iowa,franklin county,West North Central,3,15
+19,071,IA,iowa,fremont county,West North Central,3,15
+19,073,IA,iowa,greene county,West North Central,3,15
+19,075,IA,iowa,grundy county,West North Central,3,15
+19,077,IA,iowa,guthrie county,West North Central,3,15
+19,079,IA,iowa,hamilton county,West North Central,3,15
+19,081,IA,iowa,hancock county,West North Central,3,15
+19,083,IA,iowa,hardin county,West North Central,3,15
+19,085,IA,iowa,harrison county,West North Central,3,15
+19,087,IA,iowa,henry county,West North Central,3,15
+19,089,IA,iowa,howard county,West North Central,3,15
+19,091,IA,iowa,humboldt county,West North Central,3,15
+19,093,IA,iowa,ida county,West North Central,3,15
+19,095,IA,iowa,iowa county,West North Central,3,15
+19,097,IA,iowa,jackson county,West North Central,3,15
+19,099,IA,iowa,jasper county,West North Central,3,15
+19,101,IA,iowa,jefferson county,West North Central,3,15
+19,103,IA,iowa,johnson county,West North Central,3,15
+19,105,IA,iowa,jones county,West North Central,3,15
+19,107,IA,iowa,keokuk county,West North Central,3,15
+19,109,IA,iowa,kossuth county,West North Central,3,15
+19,111,IA,iowa,lee county,West North Central,3,15
+19,113,IA,iowa,linn county,West North Central,3,15
+19,115,IA,iowa,louisa county,West North Central,3,15
+19,117,IA,iowa,lucas county,West North Central,3,15
+19,119,IA,iowa,lyon county,West North Central,3,15
+19,121,IA,iowa,madison county,West North Central,3,15
+19,123,IA,iowa,mahaska county,West North Central,3,15
+19,125,IA,iowa,marion county,West North Central,3,15
+19,127,IA,iowa,marshall county,West North Central,3,15
+19,129,IA,iowa,mills county,West North Central,3,15
+19,131,IA,iowa,mitchell county,West North Central,3,15
+19,133,IA,iowa,monona county,West North Central,3,15
+19,135,IA,iowa,monroe county,West North Central,3,15
+19,137,IA,iowa,montgomery county,West North Central,3,15
+19,139,IA,iowa,muscatine county,West North Central,3,15
+19,141,IA,iowa,o'brien county,West North Central,3,15
+19,143,IA,iowa,osceola county,West North Central,3,15
+19,145,IA,iowa,page county,West North Central,3,15
+19,147,IA,iowa,palo alto county,West North Central,3,15
+19,149,IA,iowa,plymouth county,West North Central,3,15
+19,151,IA,iowa,pocahontas county,West North Central,3,15
+19,153,IA,iowa,polk county,West North Central,3,15
+19,155,IA,iowa,pottawattamie county,West North Central,3,15
+19,157,IA,iowa,poweshiek county,West North Central,3,15
+19,159,IA,iowa,ringgold county,West North Central,3,15
+19,161,IA,iowa,sac county,West North Central,3,15
+19,163,IA,iowa,scott county,West North Central,3,15
+19,165,IA,iowa,shelby county,West North Central,3,15
+19,167,IA,iowa,sioux county,West North Central,3,15
+19,169,IA,iowa,story county,West North Central,3,15
+19,171,IA,iowa,tama county,West North Central,3,15
+19,173,IA,iowa,taylor county,West North Central,3,15
+19,175,IA,iowa,union county,West North Central,3,15
+19,177,IA,iowa,van buren county,West North Central,3,15
+19,179,IA,iowa,wapello county,West North Central,3,15
+19,181,IA,iowa,warren county,West North Central,3,15
+19,183,IA,iowa,washington county,West North Central,3,15
+19,185,IA,iowa,wayne county,West North Central,3,15
+19,187,IA,iowa,webster county,West North Central,3,15
+19,189,IA,iowa,winnebago county,West North Central,3,15
+19,191,IA,iowa,winneshiek county,West North Central,3,15
+19,193,IA,iowa,woodbury county,West North Central,3,15
+19,195,IA,iowa,worth county,West North Central,3,15
+19,197,IA,iowa,wright county,West North Central,3,15
+20,001,KS,kansas,allen county,West North Central,3,16
+20,003,KS,kansas,anderson county,West North Central,3,16
+20,005,KS,kansas,atchison county,West North Central,3,16
+20,007,KS,kansas,barber county,West North Central,3,16
+20,009,KS,kansas,barton county,West North Central,3,16
+20,011,KS,kansas,bourbon county,West North Central,3,16
+20,013,KS,kansas,brown county,West North Central,3,16
+20,015,KS,kansas,butler county,West North Central,3,16
+20,017,KS,kansas,chase county,West North Central,3,16
+20,019,KS,kansas,chautauqua county,West North Central,3,16
+20,021,KS,kansas,cherokee county,West North Central,3,16
+20,023,KS,kansas,cheyenne county,West North Central,3,16
+20,025,KS,kansas,clark county,West North Central,3,16
+20,027,KS,kansas,clay county,West North Central,3,16
+20,029,KS,kansas,cloud county,West North Central,3,16
+20,031,KS,kansas,coffey county,West North Central,3,16
+20,033,KS,kansas,comanche county,West North Central,3,16
+20,035,KS,kansas,cowley county,West North Central,3,16
+20,037,KS,kansas,crawford county,West North Central,3,16
+20,039,KS,kansas,decatur county,West North Central,3,16
+20,041,KS,kansas,dickinson county,West North Central,3,16
+20,043,KS,kansas,doniphan county,West North Central,3,16
+20,045,KS,kansas,douglas county,West North Central,3,16
+20,047,KS,kansas,edwards county,West North Central,3,16
+20,049,KS,kansas,elk county,West North Central,3,16
+20,051,KS,kansas,ellis county,West North Central,3,16
+20,053,KS,kansas,ellsworth county,West North Central,3,16
+20,055,KS,kansas,finney county,West North Central,3,16
+20,057,KS,kansas,ford county,West North Central,3,16
+20,059,KS,kansas,franklin county,West North Central,3,16
+20,061,KS,kansas,geary county,West North Central,3,16
+20,063,KS,kansas,gove county,West North Central,3,16
+20,065,KS,kansas,graham county,West North Central,3,16
+20,067,KS,kansas,grant county,West North Central,3,16
+20,069,KS,kansas,gray county,West North Central,3,16
+20,071,KS,kansas,greeley county,West North Central,3,16
+20,073,KS,kansas,greenwood county,West North Central,3,16
+20,075,KS,kansas,hamilton county,West North Central,3,16
+20,077,KS,kansas,harper county,West North Central,3,16
+20,079,KS,kansas,harvey county,West North Central,3,16
+20,081,KS,kansas,haskell county,West North Central,3,16
+20,083,KS,kansas,hodgeman county,West North Central,3,16
+20,085,KS,kansas,jackson county,West North Central,3,16
+20,087,KS,kansas,jefferson county,West North Central,3,16
+20,089,KS,kansas,jewell county,West North Central,3,16
+20,091,KS,kansas,johnson county,West North Central,3,16
+20,093,KS,kansas,kearny county,West North Central,3,16
+20,095,KS,kansas,kingman county,West North Central,3,16
+20,097,KS,kansas,kiowa county,West North Central,3,16
+20,099,KS,kansas,labette county,West North Central,3,16
+20,101,KS,kansas,lane county,West North Central,3,16
+20,103,KS,kansas,leavenworth county,West North Central,3,16
+20,105,KS,kansas,lincoln county,West North Central,3,16
+20,107,KS,kansas,linn county,West North Central,3,16
+20,109,KS,kansas,logan county,West North Central,3,16
+20,111,KS,kansas,lyon county,West North Central,3,16
+20,113,KS,kansas,mcpherson county,West North Central,3,16
+20,115,KS,kansas,marion county,West North Central,3,16
+20,117,KS,kansas,marshall county,West North Central,3,16
+20,119,KS,kansas,meade county,West North Central,3,16
+20,121,KS,kansas,miami county,West North Central,3,16
+20,123,KS,kansas,mitchell county,West North Central,3,16
+20,125,KS,kansas,montgomery county,West North Central,3,16
+20,127,KS,kansas,morris county,West North Central,3,16
+20,129,KS,kansas,morton county,West North Central,3,16
+20,131,KS,kansas,nemaha county,West North Central,3,16
+20,133,KS,kansas,neosho county,West North Central,3,16
+20,135,KS,kansas,ness county,West North Central,3,16
+20,137,KS,kansas,norton county,West North Central,3,16
+20,139,KS,kansas,osage county,West North Central,3,16
+20,141,KS,kansas,osborne county,West North Central,3,16
+20,143,KS,kansas,ottawa county,West North Central,3,16
+20,145,KS,kansas,pawnee county,West North Central,3,16
+20,147,KS,kansas,phillips county,West North Central,3,16
+20,149,KS,kansas,pottawatomie county,West North Central,3,16
+20,151,KS,kansas,pratt county,West North Central,3,16
+20,153,KS,kansas,rawlins county,West North Central,3,16
+20,155,KS,kansas,reno county,West North Central,3,16
+20,157,KS,kansas,republic county,West North Central,3,16
+20,159,KS,kansas,rice county,West North Central,3,16
+20,161,KS,kansas,riley county,West North Central,3,16
+20,163,KS,kansas,rooks county,West North Central,3,16
+20,165,KS,kansas,rush county,West North Central,3,16
+20,167,KS,kansas,russell county,West North Central,3,16
+20,169,KS,kansas,saline county,West North Central,3,16
+20,171,KS,kansas,scott county,West North Central,3,16
+20,173,KS,kansas,sedgwick county,West North Central,3,16
+20,175,KS,kansas,seward county,West North Central,3,16
+20,177,KS,kansas,shawnee county,West North Central,3,16
+20,179,KS,kansas,sheridan county,West North Central,3,16
+20,181,KS,kansas,sherman county,West North Central,3,16
+20,183,KS,kansas,smith county,West North Central,3,16
+20,185,KS,kansas,stafford county,West North Central,3,16
+20,187,KS,kansas,stanton county,West North Central,3,16
+20,189,KS,kansas,stevens county,West North Central,3,16
+20,191,KS,kansas,sumner county,West North Central,3,16
+20,193,KS,kansas,thomas county,West North Central,3,16
+20,195,KS,kansas,trego county,West North Central,3,16
+20,197,KS,kansas,wabaunsee county,West North Central,3,16
+20,199,KS,kansas,wallace county,West North Central,3,16
+20,201,KS,kansas,washington county,West North Central,3,16
+20,203,KS,kansas,wichita county,West North Central,3,16
+20,205,KS,kansas,wilson county,West North Central,3,16
+20,207,KS,kansas,woodson county,West North Central,3,16
+20,209,KS,kansas,wyandotte county,West North Central,3,16
+21,001,KY,kentucky,adair county,East South Central,5,17
+21,003,KY,kentucky,allen county,East South Central,5,17
+21,005,KY,kentucky,anderson county,East South Central,5,17
+21,007,KY,kentucky,ballard county,East South Central,5,17
+21,009,KY,kentucky,barren county,East South Central,5,17
+21,011,KY,kentucky,bath county,East South Central,5,17
+21,013,KY,kentucky,bell county,East South Central,5,17
+21,015,KY,kentucky,boone county,East South Central,5,17
+21,017,KY,kentucky,bourbon county,East South Central,5,17
+21,019,KY,kentucky,boyd county,East South Central,5,17
+21,021,KY,kentucky,boyle county,East South Central,5,17
+21,023,KY,kentucky,bracken county,East South Central,5,17
+21,025,KY,kentucky,breathitt county,East South Central,5,17
+21,027,KY,kentucky,breckinridge county,East South Central,5,17
+21,029,KY,kentucky,bullitt county,East South Central,5,17
+21,031,KY,kentucky,butler county,East South Central,5,17
+21,033,KY,kentucky,caldwell county,East South Central,5,17
+21,035,KY,kentucky,calloway county,East South Central,5,17
+21,037,KY,kentucky,campbell county,East South Central,5,17
+21,039,KY,kentucky,carlisle county,East South Central,5,17
+21,041,KY,kentucky,carroll county,East South Central,5,17
+21,043,KY,kentucky,carter county,East South Central,5,17
+21,045,KY,kentucky,casey county,East South Central,5,17
+21,047,KY,kentucky,christian county,East South Central,5,17
+21,049,KY,kentucky,clark county,East South Central,5,17
+21,051,KY,kentucky,clay county,East South Central,5,17
+21,053,KY,kentucky,clinton county,East South Central,5,17
+21,055,KY,kentucky,crittenden county,East South Central,5,17
+21,057,KY,kentucky,cumberland county,East South Central,5,17
+21,059,KY,kentucky,daviess county,East South Central,5,17
+21,061,KY,kentucky,edmonson county,East South Central,5,17
+21,063,KY,kentucky,elliott county,East South Central,5,17
+21,065,KY,kentucky,estill county,East South Central,5,17
+21,067,KY,kentucky,fayette county,East South Central,5,17
+21,069,KY,kentucky,fleming county,East South Central,5,17
+21,071,KY,kentucky,floyd county,East South Central,5,17
+21,073,KY,kentucky,franklin county,East South Central,5,17
+21,075,KY,kentucky,fulton county,East South Central,5,17
+21,077,KY,kentucky,gallatin county,East South Central,5,17
+21,079,KY,kentucky,garrard county,East South Central,5,17
+21,081,KY,kentucky,grant county,East South Central,5,17
+21,083,KY,kentucky,graves county,East South Central,5,17
+21,085,KY,kentucky,grayson county,East South Central,5,17
+21,087,KY,kentucky,green county,East South Central,5,17
+21,089,KY,kentucky,greenup county,East South Central,5,17
+21,091,KY,kentucky,hancock county,East South Central,5,17
+21,093,KY,kentucky,hardin county,East South Central,5,17
+21,095,KY,kentucky,harlan county,East South Central,5,17
+21,097,KY,kentucky,harrison county,East South Central,5,17
+21,099,KY,kentucky,hart county,East South Central,5,17
+21,101,KY,kentucky,henderson county,East South Central,5,17
+21,103,KY,kentucky,henry county,East South Central,5,17
+21,105,KY,kentucky,hickman county,East South Central,5,17
+21,107,KY,kentucky,hopkins county,East South Central,5,17
+21,109,KY,kentucky,jackson county,East South Central,5,17
+21,111,KY,kentucky,jefferson county,East South Central,5,17
+21,113,KY,kentucky,jessamine county,East South Central,5,17
+21,115,KY,kentucky,johnson county,East South Central,5,17
+21,117,KY,kentucky,kenton county,East South Central,5,17
+21,119,KY,kentucky,knott county,East South Central,5,17
+21,121,KY,kentucky,knox county,East South Central,5,17
+21,123,KY,kentucky,larue county,East South Central,5,17
+21,125,KY,kentucky,laurel county,East South Central,5,17
+21,127,KY,kentucky,lawrence county,East South Central,5,17
+21,129,KY,kentucky,lee county,East South Central,5,17
+21,131,KY,kentucky,leslie county,East South Central,5,17
+21,133,KY,kentucky,letcher county,East South Central,5,17
+21,135,KY,kentucky,lewis county,East South Central,5,17
+21,137,KY,kentucky,lincoln county,East South Central,5,17
+21,139,KY,kentucky,livingston county,East South Central,5,17
+21,141,KY,kentucky,logan county,East South Central,5,17
+21,143,KY,kentucky,lyon county,East South Central,5,17
+21,145,KY,kentucky,mccracken county,East South Central,5,17
+21,147,KY,kentucky,mccreary county,East South Central,5,17
+21,149,KY,kentucky,mclean county,East South Central,5,17
+21,151,KY,kentucky,madison county,East South Central,5,17
+21,153,KY,kentucky,magoffin county,East South Central,5,17
+21,155,KY,kentucky,marion county,East South Central,5,17
+21,157,KY,kentucky,marshall county,East South Central,5,17
+21,159,KY,kentucky,martin county,East South Central,5,17
+21,161,KY,kentucky,mason county,East South Central,5,17
+21,163,KY,kentucky,meade county,East South Central,5,17
+21,165,KY,kentucky,menifee county,East South Central,5,17
+21,167,KY,kentucky,mercer county,East South Central,5,17
+21,169,KY,kentucky,metcalfe county,East South Central,5,17
+21,171,KY,kentucky,monroe county,East South Central,5,17
+21,173,KY,kentucky,montgomery county,East South Central,5,17
+21,175,KY,kentucky,morgan county,East South Central,5,17
+21,177,KY,kentucky,muhlenberg county,East South Central,5,17
+21,179,KY,kentucky,nelson county,East South Central,5,17
+21,181,KY,kentucky,nicholas county,East South Central,5,17
+21,183,KY,kentucky,ohio county,East South Central,5,17
+21,185,KY,kentucky,oldham county,East South Central,5,17
+21,187,KY,kentucky,owen county,East South Central,5,17
+21,189,KY,kentucky,owsley county,East South Central,5,17
+21,191,KY,kentucky,pendleton county,East South Central,5,17
+21,193,KY,kentucky,perry county,East South Central,5,17
+21,195,KY,kentucky,pike county,East South Central,5,17
+21,197,KY,kentucky,powell county,East South Central,5,17
+21,199,KY,kentucky,pulaski county,East South Central,5,17
+21,201,KY,kentucky,robertson county,East South Central,5,17
+21,203,KY,kentucky,rockcastle county,East South Central,5,17
+21,205,KY,kentucky,rowan county,East South Central,5,17
+21,207,KY,kentucky,russell county,East South Central,5,17
+21,209,KY,kentucky,scott county,East South Central,5,17
+21,211,KY,kentucky,shelby county,East South Central,5,17
+21,213,KY,kentucky,simpson county,East South Central,5,17
+21,215,KY,kentucky,spencer county,East South Central,5,17
+21,217,KY,kentucky,taylor county,East South Central,5,17
+21,219,KY,kentucky,todd county,East South Central,5,17
+21,221,KY,kentucky,trigg county,East South Central,5,17
+21,223,KY,kentucky,trimble county,East South Central,5,17
+21,225,KY,kentucky,union county,East South Central,5,17
+21,227,KY,kentucky,warren county,East South Central,5,17
+21,229,KY,kentucky,washington county,East South Central,5,17
+21,231,KY,kentucky,wayne county,East South Central,5,17
+21,233,KY,kentucky,webster county,East South Central,5,17
+21,235,KY,kentucky,whitley county,East South Central,5,17
+21,237,KY,kentucky,wolfe county,East South Central,5,17
+21,239,KY,kentucky,woodford county,East South Central,5,17
+22,001,LA,louisiana,acadia parish,West South Central,6,18
+22,003,LA,louisiana,allen parish,West South Central,6,18
+22,005,LA,louisiana,ascension parish,West South Central,6,18
+22,007,LA,louisiana,assumption parish,West South Central,6,18
+22,009,LA,louisiana,avoyelles parish,West South Central,6,18
+22,011,LA,louisiana,beauregard parish,West South Central,6,18
+22,013,LA,louisiana,bienville parish,West South Central,6,18
+22,015,LA,louisiana,bossier parish,West South Central,6,18
+22,017,LA,louisiana,caddo parish,West South Central,6,18
+22,019,LA,louisiana,calcasieu parish,West South Central,6,18
+22,021,LA,louisiana,caldwell parish,West South Central,6,18
+22,023,LA,louisiana,cameron parish,West South Central,6,18
+22,025,LA,louisiana,catahoula parish,West South Central,6,18
+22,027,LA,louisiana,claiborne parish,West South Central,6,18
+22,029,LA,louisiana,concordia parish,West South Central,6,18
+22,031,LA,louisiana,de soto parish,West South Central,6,18
+22,033,LA,louisiana,east baton rouge parish,West South Central,6,18
+22,035,LA,louisiana,east carroll parish,West South Central,6,18
+22,037,LA,louisiana,east feliciana parish,West South Central,6,18
+22,039,LA,louisiana,evangeline parish,West South Central,6,18
+22,041,LA,louisiana,franklin parish,West South Central,6,18
+22,043,LA,louisiana,grant parish,West South Central,6,18
+22,045,LA,louisiana,iberia parish,West South Central,6,18
+22,047,LA,louisiana,iberville parish,West South Central,6,18
+22,049,LA,louisiana,jackson parish,West South Central,6,18
+22,051,LA,louisiana,jefferson parish,West South Central,6,18
+22,053,LA,louisiana,jefferson davis parish,West South Central,6,18
+22,055,LA,louisiana,lafayette parish,West South Central,6,18
+22,057,LA,louisiana,lafourche parish,West South Central,6,18
+22,059,LA,louisiana,lasalle parish,West South Central,6,18
+22,061,LA,louisiana,lincoln parish,West South Central,6,18
+22,063,LA,louisiana,livingston parish,West South Central,6,18
+22,065,LA,louisiana,madison parish,West South Central,6,18
+22,067,LA,louisiana,morehouse parish,West South Central,6,18
+22,069,LA,louisiana,natchitoches parish,West South Central,6,18
+22,071,LA,louisiana,orleans parish,West South Central,6,18
+22,073,LA,louisiana,ouachita parish,West South Central,6,18
+22,075,LA,louisiana,plaquemines parish,West South Central,6,18
+22,077,LA,louisiana,pointe coupee parish,West South Central,6,18
+22,079,LA,louisiana,rapides parish,West South Central,6,18
+22,081,LA,louisiana,red river parish,West South Central,6,18
+22,083,LA,louisiana,richland parish,West South Central,6,18
+22,085,LA,louisiana,sabine parish,West South Central,6,18
+22,087,LA,louisiana,st. bernard parish,West South Central,6,18
+22,089,LA,louisiana,st. charles parish,West South Central,6,18
+22,091,LA,louisiana,st. helena parish,West South Central,6,18
+22,093,LA,louisiana,st. james parish,West South Central,6,18
+22,095,LA,louisiana,st. john the baptist parish,West South Central,6,18
+22,097,LA,louisiana,st. landry parish,West South Central,6,18
+22,099,LA,louisiana,st. martin parish,West South Central,6,18
+22,101,LA,louisiana,st. mary parish,West South Central,6,18
+22,103,LA,louisiana,st. tammany parish,West South Central,6,18
+22,105,LA,louisiana,tangipahoa parish,West South Central,6,18
+22,107,LA,louisiana,tensas parish,West South Central,6,18
+22,109,LA,louisiana,terrebonne parish,West South Central,6,18
+22,111,LA,louisiana,union parish,West South Central,6,18
+22,113,LA,louisiana,vermilion parish,West South Central,6,18
+22,115,LA,louisiana,vernon parish,West South Central,6,18
+22,117,LA,louisiana,washington parish,West South Central,6,18
+22,119,LA,louisiana,webster parish,West South Central,6,18
+22,121,LA,louisiana,west baton rouge parish,West South Central,6,18
+22,123,LA,louisiana,west carroll parish,West South Central,6,18
+22,125,LA,louisiana,west feliciana parish,West South Central,6,18
+22,127,LA,louisiana,winn parish,West South Central,6,18
+23,001,ME,maine,androscoggin county,New England,0,19
+23,003,ME,maine,aroostook county,New England,0,19
+23,005,ME,maine,cumberland county,New England,0,19
+23,007,ME,maine,franklin county,New England,0,19
+23,009,ME,maine,hancock county,New England,0,19
+23,011,ME,maine,kennebec county,New England,0,19
+23,013,ME,maine,knox county,New England,0,19
+23,015,ME,maine,lincoln county,New England,0,19
+23,017,ME,maine,oxford county,New England,0,19
+23,019,ME,maine,penobscot county,New England,0,19
+23,021,ME,maine,piscataquis county,New England,0,19
+23,023,ME,maine,sagadahoc county,New England,0,19
+23,025,ME,maine,somerset county,New England,0,19
+23,027,ME,maine,waldo county,New England,0,19
+23,029,ME,maine,washington county,New England,0,19
+23,031,ME,maine,york county,New England,0,19
+24,001,MD,maryland,allegany county,South Atlantic,4,20
+24,003,MD,maryland,anne arundel county,South Atlantic,4,20
+24,005,MD,maryland,baltimore county,South Atlantic,4,20
+24,009,MD,maryland,calvert county,South Atlantic,4,20
+24,011,MD,maryland,caroline county,South Atlantic,4,20
+24,013,MD,maryland,carroll county,South Atlantic,4,20
+24,015,MD,maryland,cecil county,South Atlantic,4,20
+24,017,MD,maryland,charles county,South Atlantic,4,20
+24,019,MD,maryland,dorchester county,South Atlantic,4,20
+24,021,MD,maryland,frederick county,South Atlantic,4,20
+24,023,MD,maryland,garrett county,South Atlantic,4,20
+24,025,MD,maryland,harford county,South Atlantic,4,20
+24,027,MD,maryland,howard county,South Atlantic,4,20
+24,029,MD,maryland,kent county,South Atlantic,4,20
+24,031,MD,maryland,montgomery county,South Atlantic,4,20
+24,033,MD,maryland,prince george's county,South Atlantic,4,20
+24,035,MD,maryland,queen anne's county,South Atlantic,4,20
+24,037,MD,maryland,st. mary's county,South Atlantic,4,20
+24,039,MD,maryland,somerset county,South Atlantic,4,20
+24,041,MD,maryland,talbot county,South Atlantic,4,20
+24,043,MD,maryland,washington county,South Atlantic,4,20
+24,045,MD,maryland,wicomico county,South Atlantic,4,20
+24,047,MD,maryland,worcester county,South Atlantic,4,20
+24,510,MD,maryland,baltimore city,South Atlantic,4,20
+25,001,MA,massachusetts,barnstable county,New England,0,21
+25,003,MA,massachusetts,berkshire county,New England,0,21
+25,005,MA,massachusetts,bristol county,New England,0,21
+25,007,MA,massachusetts,dukes county,New England,0,21
+25,009,MA,massachusetts,essex county,New England,0,21
+25,011,MA,massachusetts,franklin county,New England,0,21
+25,013,MA,massachusetts,hampden county,New England,0,21
+25,015,MA,massachusetts,hampshire county,New England,0,21
+25,017,MA,massachusetts,middlesex county,New England,0,21
+25,019,MA,massachusetts,nantucket county,New England,0,21
+25,021,MA,massachusetts,norfolk county,New England,0,21
+25,023,MA,massachusetts,plymouth county,New England,0,21
+25,025,MA,massachusetts,suffolk county,New England,0,21
+25,027,MA,massachusetts,worcester county,New England,0,21
+26,001,MI,michigan,alcona county,East North Central,2,22
+26,003,MI,michigan,alger county,East North Central,2,22
+26,005,MI,michigan,allegan county,East North Central,2,22
+26,007,MI,michigan,alpena county,East North Central,2,22
+26,009,MI,michigan,antrim county,East North Central,2,22
+26,011,MI,michigan,arenac county,East North Central,2,22
+26,013,MI,michigan,baraga county,East North Central,2,22
+26,015,MI,michigan,barry county,East North Central,2,22
+26,017,MI,michigan,bay county,East North Central,2,22
+26,019,MI,michigan,benzie county,East North Central,2,22
+26,021,MI,michigan,berrien county,East North Central,2,22
+26,023,MI,michigan,branch county,East North Central,2,22
+26,025,MI,michigan,calhoun county,East North Central,2,22
+26,027,MI,michigan,cass county,East North Central,2,22
+26,029,MI,michigan,charlevoix county,East North Central,2,22
+26,031,MI,michigan,cheboygan county,East North Central,2,22
+26,033,MI,michigan,chippewa county,East North Central,2,22
+26,035,MI,michigan,clare county,East North Central,2,22
+26,037,MI,michigan,clinton county,East North Central,2,22
+26,039,MI,michigan,crawford county,East North Central,2,22
+26,041,MI,michigan,delta county,East North Central,2,22
+26,043,MI,michigan,dickinson county,East North Central,2,22
+26,045,MI,michigan,eaton county,East North Central,2,22
+26,047,MI,michigan,emmet county,East North Central,2,22
+26,049,MI,michigan,genesee county,East North Central,2,22
+26,051,MI,michigan,gladwin county,East North Central,2,22
+26,053,MI,michigan,gogebic county,East North Central,2,22
+26,055,MI,michigan,grand traverse county,East North Central,2,22
+26,057,MI,michigan,gratiot county,East North Central,2,22
+26,059,MI,michigan,hillsdale county,East North Central,2,22
+26,061,MI,michigan,houghton county,East North Central,2,22
+26,063,MI,michigan,huron county,East North Central,2,22
+26,065,MI,michigan,ingham county,East North Central,2,22
+26,067,MI,michigan,ionia county,East North Central,2,22
+26,069,MI,michigan,iosco county,East North Central,2,22
+26,071,MI,michigan,iron county,East North Central,2,22
+26,073,MI,michigan,isabella county,East North Central,2,22
+26,075,MI,michigan,jackson county,East North Central,2,22
+26,077,MI,michigan,kalamazoo county,East North Central,2,22
+26,079,MI,michigan,kalkaska county,East North Central,2,22
+26,081,MI,michigan,kent county,East North Central,2,22
+26,083,MI,michigan,keweenaw county,East North Central,2,22
+26,085,MI,michigan,lake county,East North Central,2,22
+26,087,MI,michigan,lapeer county,East North Central,2,22
+26,089,MI,michigan,leelanau county,East North Central,2,22
+26,091,MI,michigan,lenawee county,East North Central,2,22
+26,093,MI,michigan,livingston county,East North Central,2,22
+26,095,MI,michigan,luce county,East North Central,2,22
+26,097,MI,michigan,mackinac county,East North Central,2,22
+26,099,MI,michigan,macomb county,East North Central,2,22
+26,101,MI,michigan,manistee county,East North Central,2,22
+26,103,MI,michigan,marquette county,East North Central,2,22
+26,105,MI,michigan,mason county,East North Central,2,22
+26,107,MI,michigan,mecosta county,East North Central,2,22
+26,109,MI,michigan,menominee county,East North Central,2,22
+26,111,MI,michigan,midland county,East North Central,2,22
+26,113,MI,michigan,missaukee county,East North Central,2,22
+26,115,MI,michigan,monroe county,East North Central,2,22
+26,117,MI,michigan,montcalm county,East North Central,2,22
+26,119,MI,michigan,montmorency county,East North Central,2,22
+26,121,MI,michigan,muskegon county,East North Central,2,22
+26,123,MI,michigan,newaygo county,East North Central,2,22
+26,125,MI,michigan,oakland county,East North Central,2,22
+26,127,MI,michigan,oceana county,East North Central,2,22
+26,129,MI,michigan,ogemaw county,East North Central,2,22
+26,131,MI,michigan,ontonagon county,East North Central,2,22
+26,133,MI,michigan,osceola county,East North Central,2,22
+26,135,MI,michigan,oscoda county,East North Central,2,22
+26,137,MI,michigan,otsego county,East North Central,2,22
+26,139,MI,michigan,ottawa county,East North Central,2,22
+26,141,MI,michigan,presque isle county,East North Central,2,22
+26,143,MI,michigan,roscommon county,East North Central,2,22
+26,145,MI,michigan,saginaw county,East North Central,2,22
+26,147,MI,michigan,st. clair county,East North Central,2,22
+26,149,MI,michigan,st. joseph county,East North Central,2,22
+26,151,MI,michigan,sanilac county,East North Central,2,22
+26,153,MI,michigan,schoolcraft county,East North Central,2,22
+26,155,MI,michigan,shiawassee county,East North Central,2,22
+26,157,MI,michigan,tuscola county,East North Central,2,22
+26,159,MI,michigan,van buren county,East North Central,2,22
+26,161,MI,michigan,washtenaw county,East North Central,2,22
+26,163,MI,michigan,wayne county,East North Central,2,22
+26,165,MI,michigan,wexford county,East North Central,2,22
+27,001,MN,minnesota,aitkin county,West North Central,3,23
+27,003,MN,minnesota,anoka county,West North Central,3,23
+27,005,MN,minnesota,becker county,West North Central,3,23
+27,007,MN,minnesota,beltrami county,West North Central,3,23
+27,009,MN,minnesota,benton county,West North Central,3,23
+27,011,MN,minnesota,big stone county,West North Central,3,23
+27,013,MN,minnesota,blue earth county,West North Central,3,23
+27,015,MN,minnesota,brown county,West North Central,3,23
+27,017,MN,minnesota,carlton county,West North Central,3,23
+27,019,MN,minnesota,carver county,West North Central,3,23
+27,021,MN,minnesota,cass county,West North Central,3,23
+27,023,MN,minnesota,chippewa county,West North Central,3,23
+27,025,MN,minnesota,chisago county,West North Central,3,23
+27,027,MN,minnesota,clay county,West North Central,3,23
+27,029,MN,minnesota,clearwater county,West North Central,3,23
+27,031,MN,minnesota,cook county,West North Central,3,23
+27,033,MN,minnesota,cottonwood county,West North Central,3,23
+27,035,MN,minnesota,crow wing county,West North Central,3,23
+27,037,MN,minnesota,dakota county,West North Central,3,23
+27,039,MN,minnesota,dodge county,West North Central,3,23
+27,041,MN,minnesota,douglas county,West North Central,3,23
+27,043,MN,minnesota,faribault county,West North Central,3,23
+27,045,MN,minnesota,fillmore county,West North Central,3,23
+27,047,MN,minnesota,freeborn county,West North Central,3,23
+27,049,MN,minnesota,goodhue county,West North Central,3,23
+27,051,MN,minnesota,grant county,West North Central,3,23
+27,053,MN,minnesota,hennepin county,West North Central,3,23
+27,055,MN,minnesota,houston county,West North Central,3,23
+27,057,MN,minnesota,hubbard county,West North Central,3,23
+27,059,MN,minnesota,isanti county,West North Central,3,23
+27,061,MN,minnesota,itasca county,West North Central,3,23
+27,063,MN,minnesota,jackson county,West North Central,3,23
+27,065,MN,minnesota,kanabec county,West North Central,3,23
+27,067,MN,minnesota,kandiyohi county,West North Central,3,23
+27,069,MN,minnesota,kittson county,West North Central,3,23
+27,071,MN,minnesota,koochiching county,West North Central,3,23
+27,073,MN,minnesota,lac qui parle county,West North Central,3,23
+27,075,MN,minnesota,lake county,West North Central,3,23
+27,077,MN,minnesota,lake of the woods county,West North Central,3,23
+27,079,MN,minnesota,le sueur county,West North Central,3,23
+27,081,MN,minnesota,lincoln county,West North Central,3,23
+27,083,MN,minnesota,lyon county,West North Central,3,23
+27,085,MN,minnesota,mcleod county,West North Central,3,23
+27,087,MN,minnesota,mahnomen county,West North Central,3,23
+27,089,MN,minnesota,marshall county,West North Central,3,23
+27,091,MN,minnesota,martin county,West North Central,3,23
+27,093,MN,minnesota,meeker county,West North Central,3,23
+27,095,MN,minnesota,mille lacs county,West North Central,3,23
+27,097,MN,minnesota,morrison county,West North Central,3,23
+27,099,MN,minnesota,mower county,West North Central,3,23
+27,101,MN,minnesota,murray county,West North Central,3,23
+27,103,MN,minnesota,nicollet county,West North Central,3,23
+27,105,MN,minnesota,nobles county,West North Central,3,23
+27,107,MN,minnesota,norman county,West North Central,3,23
+27,109,MN,minnesota,olmsted county,West North Central,3,23
+27,111,MN,minnesota,otter tail county,West North Central,3,23
+27,113,MN,minnesota,pennington county,West North Central,3,23
+27,115,MN,minnesota,pine county,West North Central,3,23
+27,117,MN,minnesota,pipestone county,West North Central,3,23
+27,119,MN,minnesota,polk county,West North Central,3,23
+27,121,MN,minnesota,pope county,West North Central,3,23
+27,123,MN,minnesota,ramsey county,West North Central,3,23
+27,125,MN,minnesota,red lake county,West North Central,3,23
+27,127,MN,minnesota,redwood county,West North Central,3,23
+27,129,MN,minnesota,renville county,West North Central,3,23
+27,131,MN,minnesota,rice county,West North Central,3,23
+27,133,MN,minnesota,rock county,West North Central,3,23
+27,135,MN,minnesota,roseau county,West North Central,3,23
+27,137,MN,minnesota,st. louis county,West North Central,3,23
+27,139,MN,minnesota,scott county,West North Central,3,23
+27,141,MN,minnesota,sherburne county,West North Central,3,23
+27,143,MN,minnesota,sibley county,West North Central,3,23
+27,145,MN,minnesota,stearns county,West North Central,3,23
+27,147,MN,minnesota,steele county,West North Central,3,23
+27,149,MN,minnesota,stevens county,West North Central,3,23
+27,151,MN,minnesota,swift county,West North Central,3,23
+27,153,MN,minnesota,todd county,West North Central,3,23
+27,155,MN,minnesota,traverse county,West North Central,3,23
+27,157,MN,minnesota,wabasha county,West North Central,3,23
+27,159,MN,minnesota,wadena county,West North Central,3,23
+27,161,MN,minnesota,waseca county,West North Central,3,23
+27,163,MN,minnesota,washington county,West North Central,3,23
+27,165,MN,minnesota,watonwan county,West North Central,3,23
+27,167,MN,minnesota,wilkin county,West North Central,3,23
+27,169,MN,minnesota,winona county,West North Central,3,23
+27,171,MN,minnesota,wright county,West North Central,3,23
+27,173,MN,minnesota,yellow medicine county,West North Central,3,23
+28,001,MS,mississippi,adams county,East South Central,5,24
+28,003,MS,mississippi,alcorn county,East South Central,5,24
+28,005,MS,mississippi,amite county,East South Central,5,24
+28,007,MS,mississippi,attala county,East South Central,5,24
+28,009,MS,mississippi,benton county,East South Central,5,24
+28,011,MS,mississippi,bolivar county,East South Central,5,24
+28,013,MS,mississippi,calhoun county,East South Central,5,24
+28,015,MS,mississippi,carroll county,East South Central,5,24
+28,017,MS,mississippi,chickasaw county,East South Central,5,24
+28,019,MS,mississippi,choctaw county,East South Central,5,24
+28,021,MS,mississippi,claiborne county,East South Central,5,24
+28,023,MS,mississippi,clarke county,East South Central,5,24
+28,025,MS,mississippi,clay county,East South Central,5,24
+28,027,MS,mississippi,coahoma county,East South Central,5,24
+28,029,MS,mississippi,copiah county,East South Central,5,24
+28,031,MS,mississippi,covington county,East South Central,5,24
+28,033,MS,mississippi,desoto county,East South Central,5,24
+28,035,MS,mississippi,forrest county,East South Central,5,24
+28,037,MS,mississippi,franklin county,East South Central,5,24
+28,039,MS,mississippi,george county,East South Central,5,24
+28,041,MS,mississippi,greene county,East South Central,5,24
+28,043,MS,mississippi,grenada county,East South Central,5,24
+28,045,MS,mississippi,hancock county,East South Central,5,24
+28,047,MS,mississippi,harrison county,East South Central,5,24
+28,049,MS,mississippi,hinds county,East South Central,5,24
+28,051,MS,mississippi,holmes county,East South Central,5,24
+28,053,MS,mississippi,humphreys county,East South Central,5,24
+28,055,MS,mississippi,issaquena county,East South Central,5,24
+28,057,MS,mississippi,itawamba county,East South Central,5,24
+28,059,MS,mississippi,jackson county,East South Central,5,24
+28,061,MS,mississippi,jasper county,East South Central,5,24
+28,063,MS,mississippi,jefferson county,East South Central,5,24
+28,065,MS,mississippi,jefferson davis county,East South Central,5,24
+28,067,MS,mississippi,jones county,East South Central,5,24
+28,069,MS,mississippi,kemper county,East South Central,5,24
+28,071,MS,mississippi,lafayette county,East South Central,5,24
+28,073,MS,mississippi,lamar county,East South Central,5,24
+28,075,MS,mississippi,lauderdale county,East South Central,5,24
+28,077,MS,mississippi,lawrence county,East South Central,5,24
+28,079,MS,mississippi,leake county,East South Central,5,24
+28,081,MS,mississippi,lee county,East South Central,5,24
+28,083,MS,mississippi,leflore county,East South Central,5,24
+28,085,MS,mississippi,lincoln county,East South Central,5,24
+28,087,MS,mississippi,lowndes county,East South Central,5,24
+28,089,MS,mississippi,madison county,East South Central,5,24
+28,091,MS,mississippi,marion county,East South Central,5,24
+28,093,MS,mississippi,marshall county,East South Central,5,24
+28,095,MS,mississippi,monroe county,East South Central,5,24
+28,097,MS,mississippi,montgomery county,East South Central,5,24
+28,099,MS,mississippi,neshoba county,East South Central,5,24
+28,101,MS,mississippi,newton county,East South Central,5,24
+28,103,MS,mississippi,noxubee county,East South Central,5,24
+28,105,MS,mississippi,oktibbeha county,East South Central,5,24
+28,107,MS,mississippi,panola county,East South Central,5,24
+28,109,MS,mississippi,pearl river county,East South Central,5,24
+28,111,MS,mississippi,perry county,East South Central,5,24
+28,113,MS,mississippi,pike county,East South Central,5,24
+28,115,MS,mississippi,pontotoc county,East South Central,5,24
+28,117,MS,mississippi,prentiss county,East South Central,5,24
+28,119,MS,mississippi,quitman county,East South Central,5,24
+28,121,MS,mississippi,rankin county,East South Central,5,24
+28,123,MS,mississippi,scott county,East South Central,5,24
+28,125,MS,mississippi,sharkey county,East South Central,5,24
+28,127,MS,mississippi,simpson county,East South Central,5,24
+28,129,MS,mississippi,smith county,East South Central,5,24
+28,131,MS,mississippi,stone county,East South Central,5,24
+28,133,MS,mississippi,sunflower county,East South Central,5,24
+28,135,MS,mississippi,tallahatchie county,East South Central,5,24
+28,137,MS,mississippi,tate county,East South Central,5,24
+28,139,MS,mississippi,tippah county,East South Central,5,24
+28,141,MS,mississippi,tishomingo county,East South Central,5,24
+28,143,MS,mississippi,tunica county,East South Central,5,24
+28,145,MS,mississippi,union county,East South Central,5,24
+28,147,MS,mississippi,walthall county,East South Central,5,24
+28,149,MS,mississippi,warren county,East South Central,5,24
+28,151,MS,mississippi,washington county,East South Central,5,24
+28,153,MS,mississippi,wayne county,East South Central,5,24
+28,155,MS,mississippi,webster county,East South Central,5,24
+28,157,MS,mississippi,wilkinson county,East South Central,5,24
+28,159,MS,mississippi,winston county,East South Central,5,24
+28,161,MS,mississippi,yalobusha county,East South Central,5,24
+28,163,MS,mississippi,yazoo county,East South Central,5,24
+29,001,MO,missouri,adair county,West North Central,3,25
+29,003,MO,missouri,andrew county,West North Central,3,25
+29,005,MO,missouri,atchison county,West North Central,3,25
+29,007,MO,missouri,audrain county,West North Central,3,25
+29,009,MO,missouri,barry county,West North Central,3,25
+29,011,MO,missouri,barton county,West North Central,3,25
+29,013,MO,missouri,bates county,West North Central,3,25
+29,015,MO,missouri,benton county,West North Central,3,25
+29,017,MO,missouri,bollinger county,West North Central,3,25
+29,019,MO,missouri,boone county,West North Central,3,25
+29,021,MO,missouri,buchanan county,West North Central,3,25
+29,023,MO,missouri,butler county,West North Central,3,25
+29,025,MO,missouri,caldwell county,West North Central,3,25
+29,027,MO,missouri,callaway county,West North Central,3,25
+29,029,MO,missouri,camden county,West North Central,3,25
+29,031,MO,missouri,cape girardeau county,West North Central,3,25
+29,033,MO,missouri,carroll county,West North Central,3,25
+29,035,MO,missouri,carter county,West North Central,3,25
+29,037,MO,missouri,cass county,West North Central,3,25
+29,039,MO,missouri,cedar county,West North Central,3,25
+29,041,MO,missouri,chariton county,West North Central,3,25
+29,043,MO,missouri,christian county,West North Central,3,25
+29,045,MO,missouri,clark county,West North Central,3,25
+29,047,MO,missouri,clay county,West North Central,3,25
+29,049,MO,missouri,clinton county,West North Central,3,25
+29,051,MO,missouri,cole county,West North Central,3,25
+29,053,MO,missouri,cooper county,West North Central,3,25
+29,055,MO,missouri,crawford county,West North Central,3,25
+29,057,MO,missouri,dade county,West North Central,3,25
+29,059,MO,missouri,dallas county,West North Central,3,25
+29,061,MO,missouri,daviess county,West North Central,3,25
+29,063,MO,missouri,dekalb county,West North Central,3,25
+29,065,MO,missouri,dent county,West North Central,3,25
+29,067,MO,missouri,douglas county,West North Central,3,25
+29,069,MO,missouri,dunklin county,West North Central,3,25
+29,071,MO,missouri,franklin county,West North Central,3,25
+29,073,MO,missouri,gasconade county,West North Central,3,25
+29,075,MO,missouri,gentry county,West North Central,3,25
+29,077,MO,missouri,greene county,West North Central,3,25
+29,079,MO,missouri,grundy county,West North Central,3,25
+29,081,MO,missouri,harrison county,West North Central,3,25
+29,083,MO,missouri,henry county,West North Central,3,25
+29,085,MO,missouri,hickory county,West North Central,3,25
+29,087,MO,missouri,holt county,West North Central,3,25
+29,089,MO,missouri,howard county,West North Central,3,25
+29,091,MO,missouri,howell county,West North Central,3,25
+29,093,MO,missouri,iron county,West North Central,3,25
+29,095,MO,missouri,jackson county,West North Central,3,25
+29,097,MO,missouri,jasper county,West North Central,3,25
+29,099,MO,missouri,jefferson county,West North Central,3,25
+29,101,MO,missouri,johnson county,West North Central,3,25
+29,103,MO,missouri,knox county,West North Central,3,25
+29,105,MO,missouri,laclede county,West North Central,3,25
+29,107,MO,missouri,lafayette county,West North Central,3,25
+29,109,MO,missouri,lawrence county,West North Central,3,25
+29,111,MO,missouri,lewis county,West North Central,3,25
+29,113,MO,missouri,lincoln county,West North Central,3,25
+29,115,MO,missouri,linn county,West North Central,3,25
+29,117,MO,missouri,livingston county,West North Central,3,25
+29,119,MO,missouri,mcdonald county,West North Central,3,25
+29,121,MO,missouri,macon county,West North Central,3,25
+29,123,MO,missouri,madison county,West North Central,3,25
+29,125,MO,missouri,maries county,West North Central,3,25
+29,127,MO,missouri,marion county,West North Central,3,25
+29,129,MO,missouri,mercer county,West North Central,3,25
+29,131,MO,missouri,miller county,West North Central,3,25
+29,133,MO,missouri,mississippi county,West North Central,3,25
+29,135,MO,missouri,moniteau county,West North Central,3,25
+29,137,MO,missouri,monroe county,West North Central,3,25
+29,139,MO,missouri,montgomery county,West North Central,3,25
+29,141,MO,missouri,morgan county,West North Central,3,25
+29,143,MO,missouri,new madrid county,West North Central,3,25
+29,145,MO,missouri,newton county,West North Central,3,25
+29,147,MO,missouri,nodaway county,West North Central,3,25
+29,149,MO,missouri,oregon county,West North Central,3,25
+29,151,MO,missouri,osage county,West North Central,3,25
+29,153,MO,missouri,ozark county,West North Central,3,25
+29,155,MO,missouri,pemiscot county,West North Central,3,25
+29,157,MO,missouri,perry county,West North Central,3,25
+29,159,MO,missouri,pettis county,West North Central,3,25
+29,161,MO,missouri,phelps county,West North Central,3,25
+29,163,MO,missouri,pike county,West North Central,3,25
+29,165,MO,missouri,platte county,West North Central,3,25
+29,167,MO,missouri,polk county,West North Central,3,25
+29,169,MO,missouri,pulaski county,West North Central,3,25
+29,171,MO,missouri,putnam county,West North Central,3,25
+29,173,MO,missouri,ralls county,West North Central,3,25
+29,175,MO,missouri,randolph county,West North Central,3,25
+29,177,MO,missouri,ray county,West North Central,3,25
+29,179,MO,missouri,reynolds county,West North Central,3,25
+29,181,MO,missouri,ripley county,West North Central,3,25
+29,183,MO,missouri,st. charles county,West North Central,3,25
+29,185,MO,missouri,st. clair county,West North Central,3,25
+29,186,MO,missouri,ste. genevieve county,West North Central,3,25
+29,187,MO,missouri,st. francois county,West North Central,3,25
+29,189,MO,missouri,st. louis county,West North Central,3,25
+29,195,MO,missouri,saline county,West North Central,3,25
+29,197,MO,missouri,schuyler county,West North Central,3,25
+29,199,MO,missouri,scotland county,West North Central,3,25
+29,201,MO,missouri,scott county,West North Central,3,25
+29,203,MO,missouri,shannon county,West North Central,3,25
+29,205,MO,missouri,shelby county,West North Central,3,25
+29,207,MO,missouri,stoddard county,West North Central,3,25
+29,209,MO,missouri,stone county,West North Central,3,25
+29,211,MO,missouri,sullivan county,West North Central,3,25
+29,213,MO,missouri,taney county,West North Central,3,25
+29,215,MO,missouri,texas county,West North Central,3,25
+29,217,MO,missouri,vernon county,West North Central,3,25
+29,219,MO,missouri,warren county,West North Central,3,25
+29,221,MO,missouri,washington county,West North Central,3,25
+29,223,MO,missouri,wayne county,West North Central,3,25
+29,225,MO,missouri,webster county,West North Central,3,25
+29,227,MO,missouri,worth county,West North Central,3,25
+29,229,MO,missouri,wright county,West North Central,3,25
+29,510,MO,missouri,st. louis city,West North Central,3,25
+30,001,MT,montana,beaverhead county,Mountain,7,26
+30,003,MT,montana,big horn county,Mountain,7,26
+30,005,MT,montana,blaine county,Mountain,7,26
+30,007,MT,montana,broadwater county,Mountain,7,26
+30,009,MT,montana,carbon county,Mountain,7,26
+30,011,MT,montana,carter county,Mountain,7,26
+30,013,MT,montana,cascade county,Mountain,7,26
+30,015,MT,montana,chouteau county,Mountain,7,26
+30,017,MT,montana,custer county,Mountain,7,26
+30,019,MT,montana,daniels county,Mountain,7,26
+30,021,MT,montana,dawson county,Mountain,7,26
+30,023,MT,montana,deer lodge county,Mountain,7,26
+30,025,MT,montana,fallon county,Mountain,7,26
+30,027,MT,montana,fergus county,Mountain,7,26
+30,029,MT,montana,flathead county,Mountain,7,26
+30,031,MT,montana,gallatin county,Mountain,7,26
+30,033,MT,montana,garfield county,Mountain,7,26
+30,035,MT,montana,glacier county,Mountain,7,26
+30,037,MT,montana,golden valley county,Mountain,7,26
+30,039,MT,montana,granite county,Mountain,7,26
+30,041,MT,montana,hill county,Mountain,7,26
+30,043,MT,montana,jefferson county,Mountain,7,26
+30,045,MT,montana,judith basin county,Mountain,7,26
+30,047,MT,montana,lake county,Mountain,7,26
+30,049,MT,montana,lewis and clark county,Mountain,7,26
+30,051,MT,montana,liberty county,Mountain,7,26
+30,053,MT,montana,lincoln county,Mountain,7,26
+30,055,MT,montana,mccone county,Mountain,7,26
+30,057,MT,montana,madison county,Mountain,7,26
+30,059,MT,montana,meagher county,Mountain,7,26
+30,061,MT,montana,mineral county,Mountain,7,26
+30,063,MT,montana,missoula county,Mountain,7,26
+30,065,MT,montana,musselshell county,Mountain,7,26
+30,067,MT,montana,park county,Mountain,7,26
+30,069,MT,montana,petroleum county,Mountain,7,26
+30,071,MT,montana,phillips county,Mountain,7,26
+30,073,MT,montana,pondera county,Mountain,7,26
+30,075,MT,montana,powder river county,Mountain,7,26
+30,077,MT,montana,powell county,Mountain,7,26
+30,079,MT,montana,prairie county,Mountain,7,26
+30,081,MT,montana,ravalli county,Mountain,7,26
+30,083,MT,montana,richland county,Mountain,7,26
+30,085,MT,montana,roosevelt county,Mountain,7,26
+30,087,MT,montana,rosebud county,Mountain,7,26
+30,089,MT,montana,sanders county,Mountain,7,26
+30,091,MT,montana,sheridan county,Mountain,7,26
+30,093,MT,montana,silver bow county,Mountain,7,26
+30,095,MT,montana,stillwater county,Mountain,7,26
+30,097,MT,montana,sweet grass county,Mountain,7,26
+30,099,MT,montana,teton county,Mountain,7,26
+30,101,MT,montana,toole county,Mountain,7,26
+30,103,MT,montana,treasure county,Mountain,7,26
+30,105,MT,montana,valley county,Mountain,7,26
+30,107,MT,montana,wheatland county,Mountain,7,26
+30,109,MT,montana,wibaux county,Mountain,7,26
+30,111,MT,montana,yellowstone county,Mountain,7,26
+31,001,NE,nebraska,adams county,West North Central,3,27
+31,003,NE,nebraska,antelope county,West North Central,3,27
+31,005,NE,nebraska,arthur county,West North Central,3,27
+31,007,NE,nebraska,banner county,West North Central,3,27
+31,009,NE,nebraska,blaine county,West North Central,3,27
+31,011,NE,nebraska,boone county,West North Central,3,27
+31,013,NE,nebraska,box butte county,West North Central,3,27
+31,015,NE,nebraska,boyd county,West North Central,3,27
+31,017,NE,nebraska,brown county,West North Central,3,27
+31,019,NE,nebraska,buffalo county,West North Central,3,27
+31,021,NE,nebraska,burt county,West North Central,3,27
+31,023,NE,nebraska,butler county,West North Central,3,27
+31,025,NE,nebraska,cass county,West North Central,3,27
+31,027,NE,nebraska,cedar county,West North Central,3,27
+31,029,NE,nebraska,chase county,West North Central,3,27
+31,031,NE,nebraska,cherry county,West North Central,3,27
+31,033,NE,nebraska,cheyenne county,West North Central,3,27
+31,035,NE,nebraska,clay county,West North Central,3,27
+31,037,NE,nebraska,colfax county,West North Central,3,27
+31,039,NE,nebraska,cuming county,West North Central,3,27
+31,041,NE,nebraska,custer county,West North Central,3,27
+31,043,NE,nebraska,dakota county,West North Central,3,27
+31,045,NE,nebraska,dawes county,West North Central,3,27
+31,047,NE,nebraska,dawson county,West North Central,3,27
+31,049,NE,nebraska,deuel county,West North Central,3,27
+31,051,NE,nebraska,dixon county,West North Central,3,27
+31,053,NE,nebraska,dodge county,West North Central,3,27
+31,055,NE,nebraska,douglas county,West North Central,3,27
+31,057,NE,nebraska,dundy county,West North Central,3,27
+31,059,NE,nebraska,fillmore county,West North Central,3,27
+31,061,NE,nebraska,franklin county,West North Central,3,27
+31,063,NE,nebraska,frontier county,West North Central,3,27
+31,065,NE,nebraska,furnas county,West North Central,3,27
+31,067,NE,nebraska,gage county,West North Central,3,27
+31,069,NE,nebraska,garden county,West North Central,3,27
+31,071,NE,nebraska,garfield county,West North Central,3,27
+31,073,NE,nebraska,gosper county,West North Central,3,27
+31,075,NE,nebraska,grant county,West North Central,3,27
+31,077,NE,nebraska,greeley county,West North Central,3,27
+31,079,NE,nebraska,hall county,West North Central,3,27
+31,081,NE,nebraska,hamilton county,West North Central,3,27
+31,083,NE,nebraska,harlan county,West North Central,3,27
+31,085,NE,nebraska,hayes county,West North Central,3,27
+31,087,NE,nebraska,hitchcock county,West North Central,3,27
+31,089,NE,nebraska,holt county,West North Central,3,27
+31,091,NE,nebraska,hooker county,West North Central,3,27
+31,093,NE,nebraska,howard county,West North Central,3,27
+31,095,NE,nebraska,jefferson county,West North Central,3,27
+31,097,NE,nebraska,johnson county,West North Central,3,27
+31,099,NE,nebraska,kearney county,West North Central,3,27
+31,101,NE,nebraska,keith county,West North Central,3,27
+31,103,NE,nebraska,keya paha county,West North Central,3,27
+31,105,NE,nebraska,kimball county,West North Central,3,27
+31,107,NE,nebraska,knox county,West North Central,3,27
+31,109,NE,nebraska,lancaster county,West North Central,3,27
+31,111,NE,nebraska,lincoln county,West North Central,3,27
+31,113,NE,nebraska,logan county,West North Central,3,27
+31,115,NE,nebraska,loup county,West North Central,3,27
+31,117,NE,nebraska,mcpherson county,West North Central,3,27
+31,119,NE,nebraska,madison county,West North Central,3,27
+31,121,NE,nebraska,merrick county,West North Central,3,27
+31,123,NE,nebraska,morrill county,West North Central,3,27
+31,125,NE,nebraska,nance county,West North Central,3,27
+31,127,NE,nebraska,nemaha county,West North Central,3,27
+31,129,NE,nebraska,nuckolls county,West North Central,3,27
+31,131,NE,nebraska,otoe county,West North Central,3,27
+31,133,NE,nebraska,pawnee county,West North Central,3,27
+31,135,NE,nebraska,perkins county,West North Central,3,27
+31,137,NE,nebraska,phelps county,West North Central,3,27
+31,139,NE,nebraska,pierce county,West North Central,3,27
+31,141,NE,nebraska,platte county,West North Central,3,27
+31,143,NE,nebraska,polk county,West North Central,3,27
+31,145,NE,nebraska,red willow county,West North Central,3,27
+31,147,NE,nebraska,richardson county,West North Central,3,27
+31,149,NE,nebraska,rock county,West North Central,3,27
+31,151,NE,nebraska,saline county,West North Central,3,27
+31,153,NE,nebraska,sarpy county,West North Central,3,27
+31,155,NE,nebraska,saunders county,West North Central,3,27
+31,157,NE,nebraska,scotts bluff county,West North Central,3,27
+31,159,NE,nebraska,seward county,West North Central,3,27
+31,161,NE,nebraska,sheridan county,West North Central,3,27
+31,163,NE,nebraska,sherman county,West North Central,3,27
+31,165,NE,nebraska,sioux county,West North Central,3,27
+31,167,NE,nebraska,stanton county,West North Central,3,27
+31,169,NE,nebraska,thayer county,West North Central,3,27
+31,171,NE,nebraska,thomas county,West North Central,3,27
+31,173,NE,nebraska,thurston county,West North Central,3,27
+31,175,NE,nebraska,valley county,West North Central,3,27
+31,177,NE,nebraska,washington county,West North Central,3,27
+31,179,NE,nebraska,wayne county,West North Central,3,27
+31,181,NE,nebraska,webster county,West North Central,3,27
+31,183,NE,nebraska,wheeler county,West North Central,3,27
+31,185,NE,nebraska,york county,West North Central,3,27
+32,001,NV,nevada,churchill county,Mountain,7,28
+32,003,NV,nevada,clark county,Mountain,7,28
+32,005,NV,nevada,douglas county,Mountain,7,28
+32,007,NV,nevada,elko county,Mountain,7,28
+32,009,NV,nevada,esmeralda county,Mountain,7,28
+32,011,NV,nevada,eureka county,Mountain,7,28
+32,013,NV,nevada,humboldt county,Mountain,7,28
+32,015,NV,nevada,lander county,Mountain,7,28
+32,017,NV,nevada,lincoln county,Mountain,7,28
+32,019,NV,nevada,lyon county,Mountain,7,28
+32,021,NV,nevada,mineral county,Mountain,7,28
+32,023,NV,nevada,nye county,Mountain,7,28
+32,027,NV,nevada,pershing county,Mountain,7,28
+32,029,NV,nevada,storey county,Mountain,7,28
+32,031,NV,nevada,washoe county,Mountain,7,28
+32,033,NV,nevada,white pine county,Mountain,7,28
+32,510,NV,nevada,carson city,Mountain,7,28
+33,001,NH,new hampshire,belknap county,New England,0,29
+33,003,NH,new hampshire,carroll county,New England,0,29
+33,005,NH,new hampshire,cheshire county,New England,0,29
+33,007,NH,new hampshire,coos county,New England,0,29
+33,009,NH,new hampshire,grafton county,New England,0,29
+33,011,NH,new hampshire,hillsborough county,New England,0,29
+33,013,NH,new hampshire,merrimack county,New England,0,29
+33,015,NH,new hampshire,rockingham county,New England,0,29
+33,017,NH,new hampshire,strafford county,New England,0,29
+33,019,NH,new hampshire,sullivan county,New England,0,29
+34,001,NJ,new jersey,atlantic county,Mid-Atlantic,1,30
+34,003,NJ,new jersey,bergen county,Mid-Atlantic,1,30
+34,005,NJ,new jersey,burlington county,Mid-Atlantic,1,30
+34,007,NJ,new jersey,camden county,Mid-Atlantic,1,30
+34,009,NJ,new jersey,cape may county,Mid-Atlantic,1,30
+34,011,NJ,new jersey,cumberland county,Mid-Atlantic,1,30
+34,013,NJ,new jersey,essex county,Mid-Atlantic,1,30
+34,015,NJ,new jersey,gloucester county,Mid-Atlantic,1,30
+34,017,NJ,new jersey,hudson county,Mid-Atlantic,1,30
+34,019,NJ,new jersey,hunterdon county,Mid-Atlantic,1,30
+34,021,NJ,new jersey,mercer county,Mid-Atlantic,1,30
+34,023,NJ,new jersey,middlesex county,Mid-Atlantic,1,30
+34,025,NJ,new jersey,monmouth county,Mid-Atlantic,1,30
+34,027,NJ,new jersey,morris county,Mid-Atlantic,1,30
+34,029,NJ,new jersey,ocean county,Mid-Atlantic,1,30
+34,031,NJ,new jersey,passaic county,Mid-Atlantic,1,30
+34,033,NJ,new jersey,salem county,Mid-Atlantic,1,30
+34,035,NJ,new jersey,somerset county,Mid-Atlantic,1,30
+34,037,NJ,new jersey,sussex county,Mid-Atlantic,1,30
+34,039,NJ,new jersey,union county,Mid-Atlantic,1,30
+34,041,NJ,new jersey,warren county,Mid-Atlantic,1,30
+35,001,NM,new mexico,bernalillo county,Mountain,7,31
+35,003,NM,new mexico,catron county,Mountain,7,31
+35,005,NM,new mexico,chaves county,Mountain,7,31
+35,006,NM,new mexico,cibola county,Mountain,7,31
+35,007,NM,new mexico,colfax county,Mountain,7,31
+35,009,NM,new mexico,curry county,Mountain,7,31
+35,011,NM,new mexico,de baca county,Mountain,7,31
+35,013,NM,new mexico,doña ana county,Mountain,7,31
+35,015,NM,new mexico,eddy county,Mountain,7,31
+35,017,NM,new mexico,grant county,Mountain,7,31
+35,019,NM,new mexico,guadalupe county,Mountain,7,31
+35,021,NM,new mexico,harding county,Mountain,7,31
+35,023,NM,new mexico,hidalgo county,Mountain,7,31
+35,025,NM,new mexico,lea county,Mountain,7,31
+35,027,NM,new mexico,lincoln county,Mountain,7,31
+35,028,NM,new mexico,los alamos county,Mountain,7,31
+35,029,NM,new mexico,luna county,Mountain,7,31
+35,031,NM,new mexico,mckinley county,Mountain,7,31
+35,033,NM,new mexico,mora county,Mountain,7,31
+35,035,NM,new mexico,otero county,Mountain,7,31
+35,037,NM,new mexico,quay county,Mountain,7,31
+35,039,NM,new mexico,rio arriba county,Mountain,7,31
+35,041,NM,new mexico,roosevelt county,Mountain,7,31
+35,043,NM,new mexico,sandoval county,Mountain,7,31
+35,045,NM,new mexico,san juan county,Mountain,7,31
+35,047,NM,new mexico,san miguel county,Mountain,7,31
+35,049,NM,new mexico,santa fe county,Mountain,7,31
+35,051,NM,new mexico,sierra county,Mountain,7,31
+35,053,NM,new mexico,socorro county,Mountain,7,31
+35,055,NM,new mexico,taos county,Mountain,7,31
+35,057,NM,new mexico,torrance county,Mountain,7,31
+35,059,NM,new mexico,union county,Mountain,7,31
+35,061,NM,new mexico,valencia county,Mountain,7,31
+36,001,NY,new york,albany county,Mid-Atlantic,1,32
+36,003,NY,new york,allegany county,Mid-Atlantic,1,32
+36,005,NY,new york,bronx county,Mid-Atlantic,1,32
+36,007,NY,new york,broome county,Mid-Atlantic,1,32
+36,009,NY,new york,cattaraugus county,Mid-Atlantic,1,32
+36,011,NY,new york,cayuga county,Mid-Atlantic,1,32
+36,013,NY,new york,chautauqua county,Mid-Atlantic,1,32
+36,015,NY,new york,chemung county,Mid-Atlantic,1,32
+36,017,NY,new york,chenango county,Mid-Atlantic,1,32
+36,019,NY,new york,clinton county,Mid-Atlantic,1,32
+36,021,NY,new york,columbia county,Mid-Atlantic,1,32
+36,023,NY,new york,cortland county,Mid-Atlantic,1,32
+36,025,NY,new york,delaware county,Mid-Atlantic,1,32
+36,027,NY,new york,dutchess county,Mid-Atlantic,1,32
+36,029,NY,new york,erie county,Mid-Atlantic,1,32
+36,031,NY,new york,essex county,Mid-Atlantic,1,32
+36,033,NY,new york,franklin county,Mid-Atlantic,1,32
+36,035,NY,new york,fulton county,Mid-Atlantic,1,32
+36,037,NY,new york,genesee county,Mid-Atlantic,1,32
+36,039,NY,new york,greene county,Mid-Atlantic,1,32
+36,041,NY,new york,hamilton county,Mid-Atlantic,1,32
+36,043,NY,new york,herkimer county,Mid-Atlantic,1,32
+36,045,NY,new york,jefferson county,Mid-Atlantic,1,32
+36,047,NY,new york,kings county,Mid-Atlantic,1,32
+36,049,NY,new york,lewis county,Mid-Atlantic,1,32
+36,051,NY,new york,livingston county,Mid-Atlantic,1,32
+36,053,NY,new york,madison county,Mid-Atlantic,1,32
+36,055,NY,new york,monroe county,Mid-Atlantic,1,32
+36,057,NY,new york,montgomery county,Mid-Atlantic,1,32
+36,059,NY,new york,nassau county,Mid-Atlantic,1,32
+36,061,NY,new york,new york county,Mid-Atlantic,1,32
+36,063,NY,new york,niagara county,Mid-Atlantic,1,32
+36,065,NY,new york,oneida county,Mid-Atlantic,1,32
+36,067,NY,new york,onondaga county,Mid-Atlantic,1,32
+36,069,NY,new york,ontario county,Mid-Atlantic,1,32
+36,071,NY,new york,orange county,Mid-Atlantic,1,32
+36,073,NY,new york,orleans county,Mid-Atlantic,1,32
+36,075,NY,new york,oswego county,Mid-Atlantic,1,32
+36,077,NY,new york,otsego county,Mid-Atlantic,1,32
+36,079,NY,new york,putnam county,Mid-Atlantic,1,32
+36,081,NY,new york,queens county,Mid-Atlantic,1,32
+36,083,NY,new york,rensselaer county,Mid-Atlantic,1,32
+36,085,NY,new york,richmond county,Mid-Atlantic,1,32
+36,087,NY,new york,rockland county,Mid-Atlantic,1,32
+36,089,NY,new york,st. lawrence county,Mid-Atlantic,1,32
+36,091,NY,new york,saratoga county,Mid-Atlantic,1,32
+36,093,NY,new york,schenectady county,Mid-Atlantic,1,32
+36,095,NY,new york,schoharie county,Mid-Atlantic,1,32
+36,097,NY,new york,schuyler county,Mid-Atlantic,1,32
+36,099,NY,new york,seneca county,Mid-Atlantic,1,32
+36,101,NY,new york,steuben county,Mid-Atlantic,1,32
+36,103,NY,new york,suffolk county,Mid-Atlantic,1,32
+36,105,NY,new york,sullivan county,Mid-Atlantic,1,32
+36,107,NY,new york,tioga county,Mid-Atlantic,1,32
+36,109,NY,new york,tompkins county,Mid-Atlantic,1,32
+36,111,NY,new york,ulster county,Mid-Atlantic,1,32
+36,113,NY,new york,warren county,Mid-Atlantic,1,32
+36,115,NY,new york,washington county,Mid-Atlantic,1,32
+36,117,NY,new york,wayne county,Mid-Atlantic,1,32
+36,119,NY,new york,westchester county,Mid-Atlantic,1,32
+36,121,NY,new york,wyoming county,Mid-Atlantic,1,32
+36,123,NY,new york,yates county,Mid-Atlantic,1,32
+37,001,NC,north carolina,alamance county,South Atlantic,4,33
+37,003,NC,north carolina,alexander county,South Atlantic,4,33
+37,005,NC,north carolina,alleghany county,South Atlantic,4,33
+37,007,NC,north carolina,anson county,South Atlantic,4,33
+37,009,NC,north carolina,ashe county,South Atlantic,4,33
+37,011,NC,north carolina,avery county,South Atlantic,4,33
+37,013,NC,north carolina,beaufort county,South Atlantic,4,33
+37,015,NC,north carolina,bertie county,South Atlantic,4,33
+37,017,NC,north carolina,bladen county,South Atlantic,4,33
+37,019,NC,north carolina,brunswick county,South Atlantic,4,33
+37,021,NC,north carolina,buncombe county,South Atlantic,4,33
+37,023,NC,north carolina,burke county,South Atlantic,4,33
+37,025,NC,north carolina,cabarrus county,South Atlantic,4,33
+37,027,NC,north carolina,caldwell county,South Atlantic,4,33
+37,029,NC,north carolina,camden county,South Atlantic,4,33
+37,031,NC,north carolina,carteret county,South Atlantic,4,33
+37,033,NC,north carolina,caswell county,South Atlantic,4,33
+37,035,NC,north carolina,catawba county,South Atlantic,4,33
+37,037,NC,north carolina,chatham county,South Atlantic,4,33
+37,039,NC,north carolina,cherokee county,South Atlantic,4,33
+37,041,NC,north carolina,chowan county,South Atlantic,4,33
+37,043,NC,north carolina,clay county,South Atlantic,4,33
+37,045,NC,north carolina,cleveland county,South Atlantic,4,33
+37,047,NC,north carolina,columbus county,South Atlantic,4,33
+37,049,NC,north carolina,craven county,South Atlantic,4,33
+37,051,NC,north carolina,cumberland county,South Atlantic,4,33
+37,053,NC,north carolina,currituck county,South Atlantic,4,33
+37,055,NC,north carolina,dare county,South Atlantic,4,33
+37,057,NC,north carolina,davidson county,South Atlantic,4,33
+37,059,NC,north carolina,davie county,South Atlantic,4,33
+37,061,NC,north carolina,duplin county,South Atlantic,4,33
+37,063,NC,north carolina,durham county,South Atlantic,4,33
+37,065,NC,north carolina,edgecombe county,South Atlantic,4,33
+37,067,NC,north carolina,forsyth county,South Atlantic,4,33
+37,069,NC,north carolina,franklin county,South Atlantic,4,33
+37,071,NC,north carolina,gaston county,South Atlantic,4,33
+37,073,NC,north carolina,gates county,South Atlantic,4,33
+37,075,NC,north carolina,graham county,South Atlantic,4,33
+37,077,NC,north carolina,granville county,South Atlantic,4,33
+37,079,NC,north carolina,greene county,South Atlantic,4,33
+37,081,NC,north carolina,guilford county,South Atlantic,4,33
+37,083,NC,north carolina,halifax county,South Atlantic,4,33
+37,085,NC,north carolina,harnett county,South Atlantic,4,33
+37,087,NC,north carolina,haywood county,South Atlantic,4,33
+37,089,NC,north carolina,henderson county,South Atlantic,4,33
+37,091,NC,north carolina,hertford county,South Atlantic,4,33
+37,093,NC,north carolina,hoke county,South Atlantic,4,33
+37,095,NC,north carolina,hyde county,South Atlantic,4,33
+37,097,NC,north carolina,iredell county,South Atlantic,4,33
+37,099,NC,north carolina,jackson county,South Atlantic,4,33
+37,101,NC,north carolina,johnston county,South Atlantic,4,33
+37,103,NC,north carolina,jones county,South Atlantic,4,33
+37,105,NC,north carolina,lee county,South Atlantic,4,33
+37,107,NC,north carolina,lenoir county,South Atlantic,4,33
+37,109,NC,north carolina,lincoln county,South Atlantic,4,33
+37,111,NC,north carolina,mcdowell county,South Atlantic,4,33
+37,113,NC,north carolina,macon county,South Atlantic,4,33
+37,115,NC,north carolina,madison county,South Atlantic,4,33
+37,117,NC,north carolina,martin county,South Atlantic,4,33
+37,119,NC,north carolina,mecklenburg county,South Atlantic,4,33
+37,121,NC,north carolina,mitchell county,South Atlantic,4,33
+37,123,NC,north carolina,montgomery county,South Atlantic,4,33
+37,125,NC,north carolina,moore county,South Atlantic,4,33
+37,127,NC,north carolina,nash county,South Atlantic,4,33
+37,129,NC,north carolina,new hanover county,South Atlantic,4,33
+37,131,NC,north carolina,northampton county,South Atlantic,4,33
+37,133,NC,north carolina,onslow county,South Atlantic,4,33
+37,135,NC,north carolina,orange county,South Atlantic,4,33
+37,137,NC,north carolina,pamlico county,South Atlantic,4,33
+37,139,NC,north carolina,pasquotank county,South Atlantic,4,33
+37,141,NC,north carolina,pender county,South Atlantic,4,33
+37,143,NC,north carolina,perquimans county,South Atlantic,4,33
+37,145,NC,north carolina,person county,South Atlantic,4,33
+37,147,NC,north carolina,pitt county,South Atlantic,4,33
+37,149,NC,north carolina,polk county,South Atlantic,4,33
+37,151,NC,north carolina,randolph county,South Atlantic,4,33
+37,153,NC,north carolina,richmond county,South Atlantic,4,33
+37,155,NC,north carolina,robeson county,South Atlantic,4,33
+37,157,NC,north carolina,rockingham county,South Atlantic,4,33
+37,159,NC,north carolina,rowan county,South Atlantic,4,33
+37,161,NC,north carolina,rutherford county,South Atlantic,4,33
+37,163,NC,north carolina,sampson county,South Atlantic,4,33
+37,165,NC,north carolina,scotland county,South Atlantic,4,33
+37,167,NC,north carolina,stanly county,South Atlantic,4,33
+37,169,NC,north carolina,stokes county,South Atlantic,4,33
+37,171,NC,north carolina,surry county,South Atlantic,4,33
+37,173,NC,north carolina,swain county,South Atlantic,4,33
+37,175,NC,north carolina,transylvania county,South Atlantic,4,33
+37,177,NC,north carolina,tyrrell county,South Atlantic,4,33
+37,179,NC,north carolina,union county,South Atlantic,4,33
+37,181,NC,north carolina,vance county,South Atlantic,4,33
+37,183,NC,north carolina,wake county,South Atlantic,4,33
+37,185,NC,north carolina,warren county,South Atlantic,4,33
+37,187,NC,north carolina,washington county,South Atlantic,4,33
+37,189,NC,north carolina,watauga county,South Atlantic,4,33
+37,191,NC,north carolina,wayne county,South Atlantic,4,33
+37,193,NC,north carolina,wilkes county,South Atlantic,4,33
+37,195,NC,north carolina,wilson county,South Atlantic,4,33
+37,197,NC,north carolina,yadkin county,South Atlantic,4,33
+37,199,NC,north carolina,yancey county,South Atlantic,4,33
+38,001,ND,north dakota,adams county,West North Central,3,34
+38,003,ND,north dakota,barnes county,West North Central,3,34
+38,005,ND,north dakota,benson county,West North Central,3,34
+38,007,ND,north dakota,billings county,West North Central,3,34
+38,009,ND,north dakota,bottineau county,West North Central,3,34
+38,011,ND,north dakota,bowman county,West North Central,3,34
+38,013,ND,north dakota,burke county,West North Central,3,34
+38,015,ND,north dakota,burleigh county,West North Central,3,34
+38,017,ND,north dakota,cass county,West North Central,3,34
+38,019,ND,north dakota,cavalier county,West North Central,3,34
+38,021,ND,north dakota,dickey county,West North Central,3,34
+38,023,ND,north dakota,divide county,West North Central,3,34
+38,025,ND,north dakota,dunn county,West North Central,3,34
+38,027,ND,north dakota,eddy county,West North Central,3,34
+38,029,ND,north dakota,emmons county,West North Central,3,34
+38,031,ND,north dakota,foster county,West North Central,3,34
+38,033,ND,north dakota,golden valley county,West North Central,3,34
+38,035,ND,north dakota,grand forks county,West North Central,3,34
+38,037,ND,north dakota,grant county,West North Central,3,34
+38,039,ND,north dakota,griggs county,West North Central,3,34
+38,041,ND,north dakota,hettinger county,West North Central,3,34
+38,043,ND,north dakota,kidder county,West North Central,3,34
+38,045,ND,north dakota,lamoure county,West North Central,3,34
+38,047,ND,north dakota,logan county,West North Central,3,34
+38,049,ND,north dakota,mchenry county,West North Central,3,34
+38,051,ND,north dakota,mcintosh county,West North Central,3,34
+38,053,ND,north dakota,mckenzie county,West North Central,3,34
+38,055,ND,north dakota,mclean county,West North Central,3,34
+38,057,ND,north dakota,mercer county,West North Central,3,34
+38,059,ND,north dakota,morton county,West North Central,3,34
+38,061,ND,north dakota,mountrail county,West North Central,3,34
+38,063,ND,north dakota,nelson county,West North Central,3,34
+38,065,ND,north dakota,oliver county,West North Central,3,34
+38,067,ND,north dakota,pembina county,West North Central,3,34
+38,069,ND,north dakota,pierce county,West North Central,3,34
+38,071,ND,north dakota,ramsey county,West North Central,3,34
+38,073,ND,north dakota,ransom county,West North Central,3,34
+38,075,ND,north dakota,renville county,West North Central,3,34
+38,077,ND,north dakota,richland county,West North Central,3,34
+38,079,ND,north dakota,rolette county,West North Central,3,34
+38,081,ND,north dakota,sargent county,West North Central,3,34
+38,083,ND,north dakota,sheridan county,West North Central,3,34
+38,085,ND,north dakota,sioux county,West North Central,3,34
+38,087,ND,north dakota,slope county,West North Central,3,34
+38,089,ND,north dakota,stark county,West North Central,3,34
+38,091,ND,north dakota,steele county,West North Central,3,34
+38,093,ND,north dakota,stutsman county,West North Central,3,34
+38,095,ND,north dakota,towner county,West North Central,3,34
+38,097,ND,north dakota,traill county,West North Central,3,34
+38,099,ND,north dakota,walsh county,West North Central,3,34
+38,101,ND,north dakota,ward county,West North Central,3,34
+38,103,ND,north dakota,wells county,West North Central,3,34
+38,105,ND,north dakota,williams county,West North Central,3,34
+39,001,OH,ohio,adams county,East North Central,2,35
+39,003,OH,ohio,allen county,East North Central,2,35
+39,005,OH,ohio,ashland county,East North Central,2,35
+39,007,OH,ohio,ashtabula county,East North Central,2,35
+39,009,OH,ohio,athens county,East North Central,2,35
+39,011,OH,ohio,auglaize county,East North Central,2,35
+39,013,OH,ohio,belmont county,East North Central,2,35
+39,015,OH,ohio,brown county,East North Central,2,35
+39,017,OH,ohio,butler county,East North Central,2,35
+39,019,OH,ohio,carroll county,East North Central,2,35
+39,021,OH,ohio,champaign county,East North Central,2,35
+39,023,OH,ohio,clark county,East North Central,2,35
+39,025,OH,ohio,clermont county,East North Central,2,35
+39,027,OH,ohio,clinton county,East North Central,2,35
+39,029,OH,ohio,columbiana county,East North Central,2,35
+39,031,OH,ohio,coshocton county,East North Central,2,35
+39,033,OH,ohio,crawford county,East North Central,2,35
+39,035,OH,ohio,cuyahoga county,East North Central,2,35
+39,037,OH,ohio,darke county,East North Central,2,35
+39,039,OH,ohio,defiance county,East North Central,2,35
+39,041,OH,ohio,delaware county,East North Central,2,35
+39,043,OH,ohio,erie county,East North Central,2,35
+39,045,OH,ohio,fairfield county,East North Central,2,35
+39,047,OH,ohio,fayette county,East North Central,2,35
+39,049,OH,ohio,franklin county,East North Central,2,35
+39,051,OH,ohio,fulton county,East North Central,2,35
+39,053,OH,ohio,gallia county,East North Central,2,35
+39,055,OH,ohio,geauga county,East North Central,2,35
+39,057,OH,ohio,greene county,East North Central,2,35
+39,059,OH,ohio,guernsey county,East North Central,2,35
+39,061,OH,ohio,hamilton county,East North Central,2,35
+39,063,OH,ohio,hancock county,East North Central,2,35
+39,065,OH,ohio,hardin county,East North Central,2,35
+39,067,OH,ohio,harrison county,East North Central,2,35
+39,069,OH,ohio,henry county,East North Central,2,35
+39,071,OH,ohio,highland county,East North Central,2,35
+39,073,OH,ohio,hocking county,East North Central,2,35
+39,075,OH,ohio,holmes county,East North Central,2,35
+39,077,OH,ohio,huron county,East North Central,2,35
+39,079,OH,ohio,jackson county,East North Central,2,35
+39,081,OH,ohio,jefferson county,East North Central,2,35
+39,083,OH,ohio,knox county,East North Central,2,35
+39,085,OH,ohio,lake county,East North Central,2,35
+39,087,OH,ohio,lawrence county,East North Central,2,35
+39,089,OH,ohio,licking county,East North Central,2,35
+39,091,OH,ohio,logan county,East North Central,2,35
+39,093,OH,ohio,lorain county,East North Central,2,35
+39,095,OH,ohio,lucas county,East North Central,2,35
+39,097,OH,ohio,madison county,East North Central,2,35
+39,099,OH,ohio,mahoning county,East North Central,2,35
+39,101,OH,ohio,marion county,East North Central,2,35
+39,103,OH,ohio,medina county,East North Central,2,35
+39,105,OH,ohio,meigs county,East North Central,2,35
+39,107,OH,ohio,mercer county,East North Central,2,35
+39,109,OH,ohio,miami county,East North Central,2,35
+39,111,OH,ohio,monroe county,East North Central,2,35
+39,113,OH,ohio,montgomery county,East North Central,2,35
+39,115,OH,ohio,morgan county,East North Central,2,35
+39,117,OH,ohio,morrow county,East North Central,2,35
+39,119,OH,ohio,muskingum county,East North Central,2,35
+39,121,OH,ohio,noble county,East North Central,2,35
+39,123,OH,ohio,ottawa county,East North Central,2,35
+39,125,OH,ohio,paulding county,East North Central,2,35
+39,127,OH,ohio,perry county,East North Central,2,35
+39,129,OH,ohio,pickaway county,East North Central,2,35
+39,131,OH,ohio,pike county,East North Central,2,35
+39,133,OH,ohio,portage county,East North Central,2,35
+39,135,OH,ohio,preble county,East North Central,2,35
+39,137,OH,ohio,putnam county,East North Central,2,35
+39,139,OH,ohio,richland county,East North Central,2,35
+39,141,OH,ohio,ross county,East North Central,2,35
+39,143,OH,ohio,sandusky county,East North Central,2,35
+39,145,OH,ohio,scioto county,East North Central,2,35
+39,147,OH,ohio,seneca county,East North Central,2,35
+39,149,OH,ohio,shelby county,East North Central,2,35
+39,151,OH,ohio,stark county,East North Central,2,35
+39,153,OH,ohio,summit county,East North Central,2,35
+39,155,OH,ohio,trumbull county,East North Central,2,35
+39,157,OH,ohio,tuscarawas county,East North Central,2,35
+39,159,OH,ohio,union county,East North Central,2,35
+39,161,OH,ohio,van wert county,East North Central,2,35
+39,163,OH,ohio,vinton county,East North Central,2,35
+39,165,OH,ohio,warren county,East North Central,2,35
+39,167,OH,ohio,washington county,East North Central,2,35
+39,169,OH,ohio,wayne county,East North Central,2,35
+39,171,OH,ohio,williams county,East North Central,2,35
+39,173,OH,ohio,wood county,East North Central,2,35
+39,175,OH,ohio,wyandot county,East North Central,2,35
+40,001,OK,oklahoma,adair county,West South Central,6,36
+40,003,OK,oklahoma,alfalfa county,West South Central,6,36
+40,005,OK,oklahoma,atoka county,West South Central,6,36
+40,007,OK,oklahoma,beaver county,West South Central,6,36
+40,009,OK,oklahoma,beckham county,West South Central,6,36
+40,011,OK,oklahoma,blaine county,West South Central,6,36
+40,013,OK,oklahoma,bryan county,West South Central,6,36
+40,015,OK,oklahoma,caddo county,West South Central,6,36
+40,017,OK,oklahoma,canadian county,West South Central,6,36
+40,019,OK,oklahoma,carter county,West South Central,6,36
+40,021,OK,oklahoma,cherokee county,West South Central,6,36
+40,023,OK,oklahoma,choctaw county,West South Central,6,36
+40,025,OK,oklahoma,cimarron county,West South Central,6,36
+40,027,OK,oklahoma,cleveland county,West South Central,6,36
+40,029,OK,oklahoma,coal county,West South Central,6,36
+40,031,OK,oklahoma,comanche county,West South Central,6,36
+40,033,OK,oklahoma,cotton county,West South Central,6,36
+40,035,OK,oklahoma,craig county,West South Central,6,36
+40,037,OK,oklahoma,creek county,West South Central,6,36
+40,039,OK,oklahoma,custer county,West South Central,6,36
+40,041,OK,oklahoma,delaware county,West South Central,6,36
+40,043,OK,oklahoma,dewey county,West South Central,6,36
+40,045,OK,oklahoma,ellis county,West South Central,6,36
+40,047,OK,oklahoma,garfield county,West South Central,6,36
+40,049,OK,oklahoma,garvin county,West South Central,6,36
+40,051,OK,oklahoma,grady county,West South Central,6,36
+40,053,OK,oklahoma,grant county,West South Central,6,36
+40,055,OK,oklahoma,greer county,West South Central,6,36
+40,057,OK,oklahoma,harmon county,West South Central,6,36
+40,059,OK,oklahoma,harper county,West South Central,6,36
+40,061,OK,oklahoma,haskell county,West South Central,6,36
+40,063,OK,oklahoma,hughes county,West South Central,6,36
+40,065,OK,oklahoma,jackson county,West South Central,6,36
+40,067,OK,oklahoma,jefferson county,West South Central,6,36
+40,069,OK,oklahoma,johnston county,West South Central,6,36
+40,071,OK,oklahoma,kay county,West South Central,6,36
+40,073,OK,oklahoma,kingfisher county,West South Central,6,36
+40,075,OK,oklahoma,kiowa county,West South Central,6,36
+40,077,OK,oklahoma,latimer county,West South Central,6,36
+40,079,OK,oklahoma,le flore county,West South Central,6,36
+40,081,OK,oklahoma,lincoln county,West South Central,6,36
+40,083,OK,oklahoma,logan county,West South Central,6,36
+40,085,OK,oklahoma,love county,West South Central,6,36
+40,087,OK,oklahoma,mcclain county,West South Central,6,36
+40,089,OK,oklahoma,mccurtain county,West South Central,6,36
+40,091,OK,oklahoma,mcintosh county,West South Central,6,36
+40,093,OK,oklahoma,major county,West South Central,6,36
+40,095,OK,oklahoma,marshall county,West South Central,6,36
+40,097,OK,oklahoma,mayes county,West South Central,6,36
+40,099,OK,oklahoma,murray county,West South Central,6,36
+40,101,OK,oklahoma,muskogee county,West South Central,6,36
+40,103,OK,oklahoma,noble county,West South Central,6,36
+40,105,OK,oklahoma,nowata county,West South Central,6,36
+40,107,OK,oklahoma,okfuskee county,West South Central,6,36
+40,109,OK,oklahoma,oklahoma county,West South Central,6,36
+40,111,OK,oklahoma,okmulgee county,West South Central,6,36
+40,113,OK,oklahoma,osage county,West South Central,6,36
+40,115,OK,oklahoma,ottawa county,West South Central,6,36
+40,117,OK,oklahoma,pawnee county,West South Central,6,36
+40,119,OK,oklahoma,payne county,West South Central,6,36
+40,121,OK,oklahoma,pittsburg county,West South Central,6,36
+40,123,OK,oklahoma,pontotoc county,West South Central,6,36
+40,125,OK,oklahoma,pottawatomie county,West South Central,6,36
+40,127,OK,oklahoma,pushmataha county,West South Central,6,36
+40,129,OK,oklahoma,roger mills county,West South Central,6,36
+40,131,OK,oklahoma,rogers county,West South Central,6,36
+40,133,OK,oklahoma,seminole county,West South Central,6,36
+40,135,OK,oklahoma,sequoyah county,West South Central,6,36
+40,137,OK,oklahoma,stephens county,West South Central,6,36
+40,139,OK,oklahoma,texas county,West South Central,6,36
+40,141,OK,oklahoma,tillman county,West South Central,6,36
+40,143,OK,oklahoma,tulsa county,West South Central,6,36
+40,145,OK,oklahoma,wagoner county,West South Central,6,36
+40,147,OK,oklahoma,washington county,West South Central,6,36
+40,149,OK,oklahoma,washita county,West South Central,6,36
+40,151,OK,oklahoma,woods county,West South Central,6,36
+40,153,OK,oklahoma,woodward county,West South Central,6,36
+41,001,OR,oregon,baker county,Pacific,8,37
+41,003,OR,oregon,benton county,Pacific,8,37
+41,005,OR,oregon,clackamas county,Pacific,8,37
+41,007,OR,oregon,clatsop county,Pacific,8,37
+41,009,OR,oregon,columbia county,Pacific,8,37
+41,011,OR,oregon,coos county,Pacific,8,37
+41,013,OR,oregon,crook county,Pacific,8,37
+41,015,OR,oregon,curry county,Pacific,8,37
+41,017,OR,oregon,deschutes county,Pacific,8,37
+41,019,OR,oregon,douglas county,Pacific,8,37
+41,021,OR,oregon,gilliam county,Pacific,8,37
+41,023,OR,oregon,grant county,Pacific,8,37
+41,025,OR,oregon,harney county,Pacific,8,37
+41,027,OR,oregon,hood river county,Pacific,8,37
+41,029,OR,oregon,jackson county,Pacific,8,37
+41,031,OR,oregon,jefferson county,Pacific,8,37
+41,033,OR,oregon,josephine county,Pacific,8,37
+41,035,OR,oregon,klamath county,Pacific,8,37
+41,037,OR,oregon,lake county,Pacific,8,37
+41,039,OR,oregon,lane county,Pacific,8,37
+41,041,OR,oregon,lincoln county,Pacific,8,37
+41,043,OR,oregon,linn county,Pacific,8,37
+41,045,OR,oregon,malheur county,Pacific,8,37
+41,047,OR,oregon,marion county,Pacific,8,37
+41,049,OR,oregon,morrow county,Pacific,8,37
+41,051,OR,oregon,multnomah county,Pacific,8,37
+41,053,OR,oregon,polk county,Pacific,8,37
+41,055,OR,oregon,sherman county,Pacific,8,37
+41,057,OR,oregon,tillamook county,Pacific,8,37
+41,059,OR,oregon,umatilla county,Pacific,8,37
+41,061,OR,oregon,union county,Pacific,8,37
+41,063,OR,oregon,wallowa county,Pacific,8,37
+41,065,OR,oregon,wasco county,Pacific,8,37
+41,067,OR,oregon,washington county,Pacific,8,37
+41,069,OR,oregon,wheeler county,Pacific,8,37
+41,071,OR,oregon,yamhill county,Pacific,8,37
+42,001,PA,pennsylvania,adams county,Mid-Atlantic,1,38
+42,003,PA,pennsylvania,allegheny county,Mid-Atlantic,1,38
+42,005,PA,pennsylvania,armstrong county,Mid-Atlantic,1,38
+42,007,PA,pennsylvania,beaver county,Mid-Atlantic,1,38
+42,009,PA,pennsylvania,bedford county,Mid-Atlantic,1,38
+42,011,PA,pennsylvania,berks county,Mid-Atlantic,1,38
+42,013,PA,pennsylvania,blair county,Mid-Atlantic,1,38
+42,015,PA,pennsylvania,bradford county,Mid-Atlantic,1,38
+42,017,PA,pennsylvania,bucks county,Mid-Atlantic,1,38
+42,019,PA,pennsylvania,butler county,Mid-Atlantic,1,38
+42,021,PA,pennsylvania,cambria county,Mid-Atlantic,1,38
+42,023,PA,pennsylvania,cameron county,Mid-Atlantic,1,38
+42,025,PA,pennsylvania,carbon county,Mid-Atlantic,1,38
+42,027,PA,pennsylvania,centre county,Mid-Atlantic,1,38
+42,029,PA,pennsylvania,chester county,Mid-Atlantic,1,38
+42,031,PA,pennsylvania,clarion county,Mid-Atlantic,1,38
+42,033,PA,pennsylvania,clearfield county,Mid-Atlantic,1,38
+42,035,PA,pennsylvania,clinton county,Mid-Atlantic,1,38
+42,037,PA,pennsylvania,columbia county,Mid-Atlantic,1,38
+42,039,PA,pennsylvania,crawford county,Mid-Atlantic,1,38
+42,041,PA,pennsylvania,cumberland county,Mid-Atlantic,1,38
+42,043,PA,pennsylvania,dauphin county,Mid-Atlantic,1,38
+42,045,PA,pennsylvania,delaware county,Mid-Atlantic,1,38
+42,047,PA,pennsylvania,elk county,Mid-Atlantic,1,38
+42,049,PA,pennsylvania,erie county,Mid-Atlantic,1,38
+42,051,PA,pennsylvania,fayette county,Mid-Atlantic,1,38
+42,053,PA,pennsylvania,forest county,Mid-Atlantic,1,38
+42,055,PA,pennsylvania,franklin county,Mid-Atlantic,1,38
+42,057,PA,pennsylvania,fulton county,Mid-Atlantic,1,38
+42,059,PA,pennsylvania,greene county,Mid-Atlantic,1,38
+42,061,PA,pennsylvania,huntingdon county,Mid-Atlantic,1,38
+42,063,PA,pennsylvania,indiana county,Mid-Atlantic,1,38
+42,065,PA,pennsylvania,jefferson county,Mid-Atlantic,1,38
+42,067,PA,pennsylvania,juniata county,Mid-Atlantic,1,38
+42,069,PA,pennsylvania,lackawanna county,Mid-Atlantic,1,38
+42,071,PA,pennsylvania,lancaster county,Mid-Atlantic,1,38
+42,073,PA,pennsylvania,lawrence county,Mid-Atlantic,1,38
+42,075,PA,pennsylvania,lebanon county,Mid-Atlantic,1,38
+42,077,PA,pennsylvania,lehigh county,Mid-Atlantic,1,38
+42,079,PA,pennsylvania,luzerne county,Mid-Atlantic,1,38
+42,081,PA,pennsylvania,lycoming county,Mid-Atlantic,1,38
+42,083,PA,pennsylvania,mckean county,Mid-Atlantic,1,38
+42,085,PA,pennsylvania,mercer county,Mid-Atlantic,1,38
+42,087,PA,pennsylvania,mifflin county,Mid-Atlantic,1,38
+42,089,PA,pennsylvania,monroe county,Mid-Atlantic,1,38
+42,091,PA,pennsylvania,montgomery county,Mid-Atlantic,1,38
+42,093,PA,pennsylvania,montour county,Mid-Atlantic,1,38
+42,095,PA,pennsylvania,northampton county,Mid-Atlantic,1,38
+42,097,PA,pennsylvania,northumberland county,Mid-Atlantic,1,38
+42,099,PA,pennsylvania,perry county,Mid-Atlantic,1,38
+42,101,PA,pennsylvania,philadelphia county,Mid-Atlantic,1,38
+42,103,PA,pennsylvania,pike county,Mid-Atlantic,1,38
+42,105,PA,pennsylvania,potter county,Mid-Atlantic,1,38
+42,107,PA,pennsylvania,schuylkill county,Mid-Atlantic,1,38
+42,109,PA,pennsylvania,snyder county,Mid-Atlantic,1,38
+42,111,PA,pennsylvania,somerset county,Mid-Atlantic,1,38
+42,113,PA,pennsylvania,sullivan county,Mid-Atlantic,1,38
+42,115,PA,pennsylvania,susquehanna county,Mid-Atlantic,1,38
+42,117,PA,pennsylvania,tioga county,Mid-Atlantic,1,38
+42,119,PA,pennsylvania,union county,Mid-Atlantic,1,38
+42,121,PA,pennsylvania,venango county,Mid-Atlantic,1,38
+42,123,PA,pennsylvania,warren county,Mid-Atlantic,1,38
+42,125,PA,pennsylvania,washington county,Mid-Atlantic,1,38
+42,127,PA,pennsylvania,wayne county,Mid-Atlantic,1,38
+42,129,PA,pennsylvania,westmoreland county,Mid-Atlantic,1,38
+42,131,PA,pennsylvania,wyoming county,Mid-Atlantic,1,38
+42,133,PA,pennsylvania,york county,Mid-Atlantic,1,38
+44,001,RI,rhode island,bristol county,New England,0,39
+44,003,RI,rhode island,kent county,New England,0,39
+44,005,RI,rhode island,newport county,New England,0,39
+44,007,RI,rhode island,providence county,New England,0,39
+44,009,RI,rhode island,washington county,New England,0,39
+45,001,SC,south carolina,abbeville county,South Atlantic,4,40
+45,003,SC,south carolina,aiken county,South Atlantic,4,40
+45,005,SC,south carolina,allendale county,South Atlantic,4,40
+45,007,SC,south carolina,anderson county,South Atlantic,4,40
+45,009,SC,south carolina,bamberg county,South Atlantic,4,40
+45,011,SC,south carolina,barnwell county,South Atlantic,4,40
+45,013,SC,south carolina,beaufort county,South Atlantic,4,40
+45,015,SC,south carolina,berkeley county,South Atlantic,4,40
+45,017,SC,south carolina,calhoun county,South Atlantic,4,40
+45,019,SC,south carolina,charleston county,South Atlantic,4,40
+45,021,SC,south carolina,cherokee county,South Atlantic,4,40
+45,023,SC,south carolina,chester county,South Atlantic,4,40
+45,025,SC,south carolina,chesterfield county,South Atlantic,4,40
+45,027,SC,south carolina,clarendon county,South Atlantic,4,40
+45,029,SC,south carolina,colleton county,South Atlantic,4,40
+45,031,SC,south carolina,darlington county,South Atlantic,4,40
+45,033,SC,south carolina,dillon county,South Atlantic,4,40
+45,035,SC,south carolina,dorchester county,South Atlantic,4,40
+45,037,SC,south carolina,edgefield county,South Atlantic,4,40
+45,039,SC,south carolina,fairfield county,South Atlantic,4,40
+45,041,SC,south carolina,florence county,South Atlantic,4,40
+45,043,SC,south carolina,georgetown county,South Atlantic,4,40
+45,045,SC,south carolina,greenville county,South Atlantic,4,40
+45,047,SC,south carolina,greenwood county,South Atlantic,4,40
+45,049,SC,south carolina,hampton county,South Atlantic,4,40
+45,051,SC,south carolina,horry county,South Atlantic,4,40
+45,053,SC,south carolina,jasper county,South Atlantic,4,40
+45,055,SC,south carolina,kershaw county,South Atlantic,4,40
+45,057,SC,south carolina,lancaster county,South Atlantic,4,40
+45,059,SC,south carolina,laurens county,South Atlantic,4,40
+45,061,SC,south carolina,lee county,South Atlantic,4,40
+45,063,SC,south carolina,lexington county,South Atlantic,4,40
+45,065,SC,south carolina,mccormick county,South Atlantic,4,40
+45,067,SC,south carolina,marion county,South Atlantic,4,40
+45,069,SC,south carolina,marlboro county,South Atlantic,4,40
+45,071,SC,south carolina,newberry county,South Atlantic,4,40
+45,073,SC,south carolina,oconee county,South Atlantic,4,40
+45,075,SC,south carolina,orangeburg county,South Atlantic,4,40
+45,077,SC,south carolina,pickens county,South Atlantic,4,40
+45,079,SC,south carolina,richland county,South Atlantic,4,40
+45,081,SC,south carolina,saluda county,South Atlantic,4,40
+45,083,SC,south carolina,spartanburg county,South Atlantic,4,40
+45,085,SC,south carolina,sumter county,South Atlantic,4,40
+45,087,SC,south carolina,union county,South Atlantic,4,40
+45,089,SC,south carolina,williamsburg county,South Atlantic,4,40
+45,091,SC,south carolina,york county,South Atlantic,4,40
+46,003,SD,south dakota,aurora county,West North Central,3,41
+46,005,SD,south dakota,beadle county,West North Central,3,41
+46,007,SD,south dakota,bennett county,West North Central,3,41
+46,009,SD,south dakota,bon homme county,West North Central,3,41
+46,011,SD,south dakota,brookings county,West North Central,3,41
+46,013,SD,south dakota,brown county,West North Central,3,41
+46,015,SD,south dakota,brule county,West North Central,3,41
+46,017,SD,south dakota,buffalo county,West North Central,3,41
+46,019,SD,south dakota,butte county,West North Central,3,41
+46,021,SD,south dakota,campbell county,West North Central,3,41
+46,023,SD,south dakota,charles mix county,West North Central,3,41
+46,025,SD,south dakota,clark county,West North Central,3,41
+46,027,SD,south dakota,clay county,West North Central,3,41
+46,029,SD,south dakota,codington county,West North Central,3,41
+46,031,SD,south dakota,corson county,West North Central,3,41
+46,033,SD,south dakota,custer county,West North Central,3,41
+46,035,SD,south dakota,davison county,West North Central,3,41
+46,037,SD,south dakota,day county,West North Central,3,41
+46,039,SD,south dakota,deuel county,West North Central,3,41
+46,041,SD,south dakota,dewey county,West North Central,3,41
+46,043,SD,south dakota,douglas county,West North Central,3,41
+46,045,SD,south dakota,edmunds county,West North Central,3,41
+46,047,SD,south dakota,fall river county,West North Central,3,41
+46,049,SD,south dakota,faulk county,West North Central,3,41
+46,051,SD,south dakota,grant county,West North Central,3,41
+46,053,SD,south dakota,gregory county,West North Central,3,41
+46,055,SD,south dakota,haakon county,West North Central,3,41
+46,057,SD,south dakota,hamlin county,West North Central,3,41
+46,059,SD,south dakota,hand county,West North Central,3,41
+46,061,SD,south dakota,hanson county,West North Central,3,41
+46,063,SD,south dakota,harding county,West North Central,3,41
+46,065,SD,south dakota,hughes county,West North Central,3,41
+46,067,SD,south dakota,hutchinson county,West North Central,3,41
+46,069,SD,south dakota,hyde county,West North Central,3,41
+46,071,SD,south dakota,jackson county,West North Central,3,41
+46,073,SD,south dakota,jerauld county,West North Central,3,41
+46,075,SD,south dakota,jones county,West North Central,3,41
+46,077,SD,south dakota,kingsbury county,West North Central,3,41
+46,079,SD,south dakota,lake county,West North Central,3,41
+46,081,SD,south dakota,lawrence county,West North Central,3,41
+46,083,SD,south dakota,lincoln county,West North Central,3,41
+46,085,SD,south dakota,lyman county,West North Central,3,41
+46,087,SD,south dakota,mccook county,West North Central,3,41
+46,089,SD,south dakota,mcpherson county,West North Central,3,41
+46,091,SD,south dakota,marshall county,West North Central,3,41
+46,093,SD,south dakota,meade county,West North Central,3,41
+46,095,SD,south dakota,mellette county,West North Central,3,41
+46,097,SD,south dakota,miner county,West North Central,3,41
+46,099,SD,south dakota,minnehaha county,West North Central,3,41
+46,101,SD,south dakota,moody county,West North Central,3,41
+46,102,SD,south dakota,oglala lakota county,West North Central,3,41
+46,103,SD,south dakota,pennington county,West North Central,3,41
+46,105,SD,south dakota,perkins county,West North Central,3,41
+46,107,SD,south dakota,potter county,West North Central,3,41
+46,109,SD,south dakota,roberts county,West North Central,3,41
+46,111,SD,south dakota,sanborn county,West North Central,3,41
+46,115,SD,south dakota,spink county,West North Central,3,41
+46,117,SD,south dakota,stanley county,West North Central,3,41
+46,119,SD,south dakota,sully county,West North Central,3,41
+46,121,SD,south dakota,todd county,West North Central,3,41
+46,123,SD,south dakota,tripp county,West North Central,3,41
+46,125,SD,south dakota,turner county,West North Central,3,41
+46,127,SD,south dakota,union county,West North Central,3,41
+46,129,SD,south dakota,walworth county,West North Central,3,41
+46,135,SD,south dakota,yankton county,West North Central,3,41
+46,137,SD,south dakota,ziebach county,West North Central,3,41
+47,001,TN,tennessee,anderson county,East South Central,5,42
+47,003,TN,tennessee,bedford county,East South Central,5,42
+47,005,TN,tennessee,benton county,East South Central,5,42
+47,007,TN,tennessee,bledsoe county,East South Central,5,42
+47,009,TN,tennessee,blount county,East South Central,5,42
+47,011,TN,tennessee,bradley county,East South Central,5,42
+47,013,TN,tennessee,campbell county,East South Central,5,42
+47,015,TN,tennessee,cannon county,East South Central,5,42
+47,017,TN,tennessee,carroll county,East South Central,5,42
+47,019,TN,tennessee,carter county,East South Central,5,42
+47,021,TN,tennessee,cheatham county,East South Central,5,42
+47,023,TN,tennessee,chester county,East South Central,5,42
+47,025,TN,tennessee,claiborne county,East South Central,5,42
+47,027,TN,tennessee,clay county,East South Central,5,42
+47,029,TN,tennessee,cocke county,East South Central,5,42
+47,031,TN,tennessee,coffee county,East South Central,5,42
+47,033,TN,tennessee,crockett county,East South Central,5,42
+47,035,TN,tennessee,cumberland county,East South Central,5,42
+47,037,TN,tennessee,davidson county,East South Central,5,42
+47,039,TN,tennessee,decatur county,East South Central,5,42
+47,041,TN,tennessee,dekalb county,East South Central,5,42
+47,043,TN,tennessee,dickson county,East South Central,5,42
+47,045,TN,tennessee,dyer county,East South Central,5,42
+47,047,TN,tennessee,fayette county,East South Central,5,42
+47,049,TN,tennessee,fentress county,East South Central,5,42
+47,051,TN,tennessee,franklin county,East South Central,5,42
+47,053,TN,tennessee,gibson county,East South Central,5,42
+47,055,TN,tennessee,giles county,East South Central,5,42
+47,057,TN,tennessee,grainger county,East South Central,5,42
+47,059,TN,tennessee,greene county,East South Central,5,42
+47,061,TN,tennessee,grundy county,East South Central,5,42
+47,063,TN,tennessee,hamblen county,East South Central,5,42
+47,065,TN,tennessee,hamilton county,East South Central,5,42
+47,067,TN,tennessee,hancock county,East South Central,5,42
+47,069,TN,tennessee,hardeman county,East South Central,5,42
+47,071,TN,tennessee,hardin county,East South Central,5,42
+47,073,TN,tennessee,hawkins county,East South Central,5,42
+47,075,TN,tennessee,haywood county,East South Central,5,42
+47,077,TN,tennessee,henderson county,East South Central,5,42
+47,079,TN,tennessee,henry county,East South Central,5,42
+47,081,TN,tennessee,hickman county,East South Central,5,42
+47,083,TN,tennessee,houston county,East South Central,5,42
+47,085,TN,tennessee,humphreys county,East South Central,5,42
+47,087,TN,tennessee,jackson county,East South Central,5,42
+47,089,TN,tennessee,jefferson county,East South Central,5,42
+47,091,TN,tennessee,johnson county,East South Central,5,42
+47,093,TN,tennessee,knox county,East South Central,5,42
+47,095,TN,tennessee,lake county,East South Central,5,42
+47,097,TN,tennessee,lauderdale county,East South Central,5,42
+47,099,TN,tennessee,lawrence county,East South Central,5,42
+47,101,TN,tennessee,lewis county,East South Central,5,42
+47,103,TN,tennessee,lincoln county,East South Central,5,42
+47,105,TN,tennessee,loudon county,East South Central,5,42
+47,107,TN,tennessee,mcminn county,East South Central,5,42
+47,109,TN,tennessee,mcnairy county,East South Central,5,42
+47,111,TN,tennessee,macon county,East South Central,5,42
+47,113,TN,tennessee,madison county,East South Central,5,42
+47,115,TN,tennessee,marion county,East South Central,5,42
+47,117,TN,tennessee,marshall county,East South Central,5,42
+47,119,TN,tennessee,maury county,East South Central,5,42
+47,121,TN,tennessee,meigs county,East South Central,5,42
+47,123,TN,tennessee,monroe county,East South Central,5,42
+47,125,TN,tennessee,montgomery county,East South Central,5,42
+47,127,TN,tennessee,moore county,East South Central,5,42
+47,129,TN,tennessee,morgan county,East South Central,5,42
+47,131,TN,tennessee,obion county,East South Central,5,42
+47,133,TN,tennessee,overton county,East South Central,5,42
+47,135,TN,tennessee,perry county,East South Central,5,42
+47,137,TN,tennessee,pickett county,East South Central,5,42
+47,139,TN,tennessee,polk county,East South Central,5,42
+47,141,TN,tennessee,putnam county,East South Central,5,42
+47,143,TN,tennessee,rhea county,East South Central,5,42
+47,145,TN,tennessee,roane county,East South Central,5,42
+47,147,TN,tennessee,robertson county,East South Central,5,42
+47,149,TN,tennessee,rutherford county,East South Central,5,42
+47,151,TN,tennessee,scott county,East South Central,5,42
+47,153,TN,tennessee,sequatchie county,East South Central,5,42
+47,155,TN,tennessee,sevier county,East South Central,5,42
+47,157,TN,tennessee,shelby county,East South Central,5,42
+47,159,TN,tennessee,smith county,East South Central,5,42
+47,161,TN,tennessee,stewart county,East South Central,5,42
+47,163,TN,tennessee,sullivan county,East South Central,5,42
+47,165,TN,tennessee,sumner county,East South Central,5,42
+47,167,TN,tennessee,tipton county,East South Central,5,42
+47,169,TN,tennessee,trousdale county,East South Central,5,42
+47,171,TN,tennessee,unicoi county,East South Central,5,42
+47,173,TN,tennessee,union county,East South Central,5,42
+47,175,TN,tennessee,van buren county,East South Central,5,42
+47,177,TN,tennessee,warren county,East South Central,5,42
+47,179,TN,tennessee,washington county,East South Central,5,42
+47,181,TN,tennessee,wayne county,East South Central,5,42
+47,183,TN,tennessee,weakley county,East South Central,5,42
+47,185,TN,tennessee,white county,East South Central,5,42
+47,187,TN,tennessee,williamson county,East South Central,5,42
+47,189,TN,tennessee,wilson county,East South Central,5,42
+48,001,TX,texas,anderson county,West South Central,6,43
+48,003,TX,texas,andrews county,West South Central,6,43
+48,005,TX,texas,angelina county,West South Central,6,43
+48,007,TX,texas,aransas county,West South Central,6,43
+48,009,TX,texas,archer county,West South Central,6,43
+48,011,TX,texas,armstrong county,West South Central,6,43
+48,013,TX,texas,atascosa county,West South Central,6,43
+48,015,TX,texas,austin county,West South Central,6,43
+48,017,TX,texas,bailey county,West South Central,6,43
+48,019,TX,texas,bandera county,West South Central,6,43
+48,021,TX,texas,bastrop county,West South Central,6,43
+48,023,TX,texas,baylor county,West South Central,6,43
+48,025,TX,texas,bee county,West South Central,6,43
+48,027,TX,texas,bell county,West South Central,6,43
+48,029,TX,texas,bexar county,West South Central,6,43
+48,031,TX,texas,blanco county,West South Central,6,43
+48,033,TX,texas,borden county,West South Central,6,43
+48,035,TX,texas,bosque county,West South Central,6,43
+48,037,TX,texas,bowie county,West South Central,6,43
+48,039,TX,texas,brazoria county,West South Central,6,43
+48,041,TX,texas,brazos county,West South Central,6,43
+48,043,TX,texas,brewster county,West South Central,6,43
+48,045,TX,texas,briscoe county,West South Central,6,43
+48,047,TX,texas,brooks county,West South Central,6,43
+48,049,TX,texas,brown county,West South Central,6,43
+48,051,TX,texas,burleson county,West South Central,6,43
+48,053,TX,texas,burnet county,West South Central,6,43
+48,055,TX,texas,caldwell county,West South Central,6,43
+48,057,TX,texas,calhoun county,West South Central,6,43
+48,059,TX,texas,callahan county,West South Central,6,43
+48,061,TX,texas,cameron county,West South Central,6,43
+48,063,TX,texas,camp county,West South Central,6,43
+48,065,TX,texas,carson county,West South Central,6,43
+48,067,TX,texas,cass county,West South Central,6,43
+48,069,TX,texas,castro county,West South Central,6,43
+48,071,TX,texas,chambers county,West South Central,6,43
+48,073,TX,texas,cherokee county,West South Central,6,43
+48,075,TX,texas,childress county,West South Central,6,43
+48,077,TX,texas,clay county,West South Central,6,43
+48,079,TX,texas,cochran county,West South Central,6,43
+48,081,TX,texas,coke county,West South Central,6,43
+48,083,TX,texas,coleman county,West South Central,6,43
+48,085,TX,texas,collin county,West South Central,6,43
+48,087,TX,texas,collingsworth county,West South Central,6,43
+48,089,TX,texas,colorado county,West South Central,6,43
+48,091,TX,texas,comal county,West South Central,6,43
+48,093,TX,texas,comanche county,West South Central,6,43
+48,095,TX,texas,concho county,West South Central,6,43
+48,097,TX,texas,cooke county,West South Central,6,43
+48,099,TX,texas,coryell county,West South Central,6,43
+48,101,TX,texas,cottle county,West South Central,6,43
+48,103,TX,texas,crane county,West South Central,6,43
+48,105,TX,texas,crockett county,West South Central,6,43
+48,107,TX,texas,crosby county,West South Central,6,43
+48,109,TX,texas,culberson county,West South Central,6,43
+48,111,TX,texas,dallam county,West South Central,6,43
+48,113,TX,texas,dallas county,West South Central,6,43
+48,115,TX,texas,dawson county,West South Central,6,43
+48,117,TX,texas,deaf smith county,West South Central,6,43
+48,119,TX,texas,delta county,West South Central,6,43
+48,121,TX,texas,denton county,West South Central,6,43
+48,123,TX,texas,dewitt county,West South Central,6,43
+48,125,TX,texas,dickens county,West South Central,6,43
+48,127,TX,texas,dimmit county,West South Central,6,43
+48,129,TX,texas,donley county,West South Central,6,43
+48,131,TX,texas,duval county,West South Central,6,43
+48,133,TX,texas,eastland county,West South Central,6,43
+48,135,TX,texas,ector county,West South Central,6,43
+48,137,TX,texas,edwards county,West South Central,6,43
+48,139,TX,texas,ellis county,West South Central,6,43
+48,141,TX,texas,el paso county,West South Central,6,43
+48,143,TX,texas,erath county,West South Central,6,43
+48,145,TX,texas,falls county,West South Central,6,43
+48,147,TX,texas,fannin county,West South Central,6,43
+48,149,TX,texas,fayette county,West South Central,6,43
+48,151,TX,texas,fisher county,West South Central,6,43
+48,153,TX,texas,floyd county,West South Central,6,43
+48,155,TX,texas,foard county,West South Central,6,43
+48,157,TX,texas,fort bend county,West South Central,6,43
+48,159,TX,texas,franklin county,West South Central,6,43
+48,161,TX,texas,freestone county,West South Central,6,43
+48,163,TX,texas,frio county,West South Central,6,43
+48,165,TX,texas,gaines county,West South Central,6,43
+48,167,TX,texas,galveston county,West South Central,6,43
+48,169,TX,texas,garza county,West South Central,6,43
+48,171,TX,texas,gillespie county,West South Central,6,43
+48,173,TX,texas,glasscock county,West South Central,6,43
+48,175,TX,texas,goliad county,West South Central,6,43
+48,177,TX,texas,gonzales county,West South Central,6,43
+48,179,TX,texas,gray county,West South Central,6,43
+48,181,TX,texas,grayson county,West South Central,6,43
+48,183,TX,texas,gregg county,West South Central,6,43
+48,185,TX,texas,grimes county,West South Central,6,43
+48,187,TX,texas,guadalupe county,West South Central,6,43
+48,189,TX,texas,hale county,West South Central,6,43
+48,191,TX,texas,hall county,West South Central,6,43
+48,193,TX,texas,hamilton county,West South Central,6,43
+48,195,TX,texas,hansford county,West South Central,6,43
+48,197,TX,texas,hardeman county,West South Central,6,43
+48,199,TX,texas,hardin county,West South Central,6,43
+48,201,TX,texas,harris county,West South Central,6,43
+48,203,TX,texas,harrison county,West South Central,6,43
+48,205,TX,texas,hartley county,West South Central,6,43
+48,207,TX,texas,haskell county,West South Central,6,43
+48,209,TX,texas,hays county,West South Central,6,43
+48,211,TX,texas,hemphill county,West South Central,6,43
+48,213,TX,texas,henderson county,West South Central,6,43
+48,215,TX,texas,hidalgo county,West South Central,6,43
+48,217,TX,texas,hill county,West South Central,6,43
+48,219,TX,texas,hockley county,West South Central,6,43
+48,221,TX,texas,hood county,West South Central,6,43
+48,223,TX,texas,hopkins county,West South Central,6,43
+48,225,TX,texas,houston county,West South Central,6,43
+48,227,TX,texas,howard county,West South Central,6,43
+48,229,TX,texas,hudspeth county,West South Central,6,43
+48,231,TX,texas,hunt county,West South Central,6,43
+48,233,TX,texas,hutchinson county,West South Central,6,43
+48,235,TX,texas,irion county,West South Central,6,43
+48,237,TX,texas,jack county,West South Central,6,43
+48,239,TX,texas,jackson county,West South Central,6,43
+48,241,TX,texas,jasper county,West South Central,6,43
+48,243,TX,texas,jeff davis county,West South Central,6,43
+48,245,TX,texas,jefferson county,West South Central,6,43
+48,247,TX,texas,jim hogg county,West South Central,6,43
+48,249,TX,texas,jim wells county,West South Central,6,43
+48,251,TX,texas,johnson county,West South Central,6,43
+48,253,TX,texas,jones county,West South Central,6,43
+48,255,TX,texas,karnes county,West South Central,6,43
+48,257,TX,texas,kaufman county,West South Central,6,43
+48,259,TX,texas,kendall county,West South Central,6,43
+48,261,TX,texas,kenedy county,West South Central,6,43
+48,263,TX,texas,kent county,West South Central,6,43
+48,265,TX,texas,kerr county,West South Central,6,43
+48,267,TX,texas,kimble county,West South Central,6,43
+48,269,TX,texas,king county,West South Central,6,43
+48,271,TX,texas,kinney county,West South Central,6,43
+48,273,TX,texas,kleberg county,West South Central,6,43
+48,275,TX,texas,knox county,West South Central,6,43
+48,277,TX,texas,lamar county,West South Central,6,43
+48,279,TX,texas,lamb county,West South Central,6,43
+48,281,TX,texas,lampasas county,West South Central,6,43
+48,283,TX,texas,la salle county,West South Central,6,43
+48,285,TX,texas,lavaca county,West South Central,6,43
+48,287,TX,texas,lee county,West South Central,6,43
+48,289,TX,texas,leon county,West South Central,6,43
+48,291,TX,texas,liberty county,West South Central,6,43
+48,293,TX,texas,limestone county,West South Central,6,43
+48,295,TX,texas,lipscomb county,West South Central,6,43
+48,297,TX,texas,live oak county,West South Central,6,43
+48,299,TX,texas,llano county,West South Central,6,43
+48,301,TX,texas,loving county,West South Central,6,43
+48,303,TX,texas,lubbock county,West South Central,6,43
+48,305,TX,texas,lynn county,West South Central,6,43
+48,307,TX,texas,mcculloch county,West South Central,6,43
+48,309,TX,texas,mclennan county,West South Central,6,43
+48,311,TX,texas,mcmullen county,West South Central,6,43
+48,313,TX,texas,madison county,West South Central,6,43
+48,315,TX,texas,marion county,West South Central,6,43
+48,317,TX,texas,martin county,West South Central,6,43
+48,319,TX,texas,mason county,West South Central,6,43
+48,321,TX,texas,matagorda county,West South Central,6,43
+48,323,TX,texas,maverick county,West South Central,6,43
+48,325,TX,texas,medina county,West South Central,6,43
+48,327,TX,texas,menard county,West South Central,6,43
+48,329,TX,texas,midland county,West South Central,6,43
+48,331,TX,texas,milam county,West South Central,6,43
+48,333,TX,texas,mills county,West South Central,6,43
+48,335,TX,texas,mitchell county,West South Central,6,43
+48,337,TX,texas,montague county,West South Central,6,43
+48,339,TX,texas,montgomery county,West South Central,6,43
+48,341,TX,texas,moore county,West South Central,6,43
+48,343,TX,texas,morris county,West South Central,6,43
+48,345,TX,texas,motley county,West South Central,6,43
+48,347,TX,texas,nacogdoches county,West South Central,6,43
+48,349,TX,texas,navarro county,West South Central,6,43
+48,351,TX,texas,newton county,West South Central,6,43
+48,353,TX,texas,nolan county,West South Central,6,43
+48,355,TX,texas,nueces county,West South Central,6,43
+48,357,TX,texas,ochiltree county,West South Central,6,43
+48,359,TX,texas,oldham county,West South Central,6,43
+48,361,TX,texas,orange county,West South Central,6,43
+48,363,TX,texas,palo pinto county,West South Central,6,43
+48,365,TX,texas,panola county,West South Central,6,43
+48,367,TX,texas,parker county,West South Central,6,43
+48,369,TX,texas,parmer county,West South Central,6,43
+48,371,TX,texas,pecos county,West South Central,6,43
+48,373,TX,texas,polk county,West South Central,6,43
+48,375,TX,texas,potter county,West South Central,6,43
+48,377,TX,texas,presidio county,West South Central,6,43
+48,379,TX,texas,rains county,West South Central,6,43
+48,381,TX,texas,randall county,West South Central,6,43
+48,383,TX,texas,reagan county,West South Central,6,43
+48,385,TX,texas,real county,West South Central,6,43
+48,387,TX,texas,red river county,West South Central,6,43
+48,389,TX,texas,reeves county,West South Central,6,43
+48,391,TX,texas,refugio county,West South Central,6,43
+48,393,TX,texas,roberts county,West South Central,6,43
+48,395,TX,texas,robertson county,West South Central,6,43
+48,397,TX,texas,rockwall county,West South Central,6,43
+48,399,TX,texas,runnels county,West South Central,6,43
+48,401,TX,texas,rusk county,West South Central,6,43
+48,403,TX,texas,sabine county,West South Central,6,43
+48,405,TX,texas,san augustine county,West South Central,6,43
+48,407,TX,texas,san jacinto county,West South Central,6,43
+48,409,TX,texas,san patricio county,West South Central,6,43
+48,411,TX,texas,san saba county,West South Central,6,43
+48,413,TX,texas,schleicher county,West South Central,6,43
+48,415,TX,texas,scurry county,West South Central,6,43
+48,417,TX,texas,shackelford county,West South Central,6,43
+48,419,TX,texas,shelby county,West South Central,6,43
+48,421,TX,texas,sherman county,West South Central,6,43
+48,423,TX,texas,smith county,West South Central,6,43
+48,425,TX,texas,somervell county,West South Central,6,43
+48,427,TX,texas,starr county,West South Central,6,43
+48,429,TX,texas,stephens county,West South Central,6,43
+48,431,TX,texas,sterling county,West South Central,6,43
+48,433,TX,texas,stonewall county,West South Central,6,43
+48,435,TX,texas,sutton county,West South Central,6,43
+48,437,TX,texas,swisher county,West South Central,6,43
+48,439,TX,texas,tarrant county,West South Central,6,43
+48,441,TX,texas,taylor county,West South Central,6,43
+48,443,TX,texas,terrell county,West South Central,6,43
+48,445,TX,texas,terry county,West South Central,6,43
+48,447,TX,texas,throckmorton county,West South Central,6,43
+48,449,TX,texas,titus county,West South Central,6,43
+48,451,TX,texas,tom green county,West South Central,6,43
+48,453,TX,texas,travis county,West South Central,6,43
+48,455,TX,texas,trinity county,West South Central,6,43
+48,457,TX,texas,tyler county,West South Central,6,43
+48,459,TX,texas,upshur county,West South Central,6,43
+48,461,TX,texas,upton county,West South Central,6,43
+48,463,TX,texas,uvalde county,West South Central,6,43
+48,465,TX,texas,val verde county,West South Central,6,43
+48,467,TX,texas,van zandt county,West South Central,6,43
+48,469,TX,texas,victoria county,West South Central,6,43
+48,471,TX,texas,walker county,West South Central,6,43
+48,473,TX,texas,waller county,West South Central,6,43
+48,475,TX,texas,ward county,West South Central,6,43
+48,477,TX,texas,washington county,West South Central,6,43
+48,479,TX,texas,webb county,West South Central,6,43
+48,481,TX,texas,wharton county,West South Central,6,43
+48,483,TX,texas,wheeler county,West South Central,6,43
+48,485,TX,texas,wichita county,West South Central,6,43
+48,487,TX,texas,wilbarger county,West South Central,6,43
+48,489,TX,texas,willacy county,West South Central,6,43
+48,491,TX,texas,williamson county,West South Central,6,43
+48,493,TX,texas,wilson county,West South Central,6,43
+48,495,TX,texas,winkler county,West South Central,6,43
+48,497,TX,texas,wise county,West South Central,6,43
+48,499,TX,texas,wood county,West South Central,6,43
+48,501,TX,texas,yoakum county,West South Central,6,43
+48,503,TX,texas,young county,West South Central,6,43
+48,505,TX,texas,zapata county,West South Central,6,43
+48,507,TX,texas,zavala county,West South Central,6,43
+49,001,UT,utah,beaver county,Mountain,7,44
+49,003,UT,utah,box elder county,Mountain,7,44
+49,005,UT,utah,cache county,Mountain,7,44
+49,007,UT,utah,carbon county,Mountain,7,44
+49,009,UT,utah,daggett county,Mountain,7,44
+49,011,UT,utah,davis county,Mountain,7,44
+49,013,UT,utah,duchesne county,Mountain,7,44
+49,015,UT,utah,emery county,Mountain,7,44
+49,017,UT,utah,garfield county,Mountain,7,44
+49,019,UT,utah,grand county,Mountain,7,44
+49,021,UT,utah,iron county,Mountain,7,44
+49,023,UT,utah,juab county,Mountain,7,44
+49,025,UT,utah,kane county,Mountain,7,44
+49,027,UT,utah,millard county,Mountain,7,44
+49,029,UT,utah,morgan county,Mountain,7,44
+49,031,UT,utah,piute county,Mountain,7,44
+49,033,UT,utah,rich county,Mountain,7,44
+49,035,UT,utah,salt lake county,Mountain,7,44
+49,037,UT,utah,san juan county,Mountain,7,44
+49,039,UT,utah,sanpete county,Mountain,7,44
+49,041,UT,utah,sevier county,Mountain,7,44
+49,043,UT,utah,summit county,Mountain,7,44
+49,045,UT,utah,tooele county,Mountain,7,44
+49,047,UT,utah,uintah county,Mountain,7,44
+49,049,UT,utah,utah county,Mountain,7,44
+49,051,UT,utah,wasatch county,Mountain,7,44
+49,053,UT,utah,washington county,Mountain,7,44
+49,055,UT,utah,wayne county,Mountain,7,44
+49,057,UT,utah,weber county,Mountain,7,44
+50,001,VT,vermont,addison county,New England,0,45
+50,003,VT,vermont,bennington county,New England,0,45
+50,005,VT,vermont,caledonia county,New England,0,45
+50,007,VT,vermont,chittenden county,New England,0,45
+50,009,VT,vermont,essex county,New England,0,45
+50,011,VT,vermont,franklin county,New England,0,45
+50,013,VT,vermont,grand isle county,New England,0,45
+50,015,VT,vermont,lamoille county,New England,0,45
+50,017,VT,vermont,orange county,New England,0,45
+50,019,VT,vermont,orleans county,New England,0,45
+50,021,VT,vermont,rutland county,New England,0,45
+50,023,VT,vermont,washington county,New England,0,45
+50,025,VT,vermont,windham county,New England,0,45
+50,027,VT,vermont,windsor county,New England,0,45
+51,001,VA,virginia,accomack county,South Atlantic,4,46
+51,003,VA,virginia,albemarle county,South Atlantic,4,46
+51,005,VA,virginia,alleghany county,South Atlantic,4,46
+51,007,VA,virginia,amelia county,South Atlantic,4,46
+51,009,VA,virginia,amherst county,South Atlantic,4,46
+51,011,VA,virginia,appomattox county,South Atlantic,4,46
+51,013,VA,virginia,arlington county,South Atlantic,4,46
+51,015,VA,virginia,augusta county,South Atlantic,4,46
+51,017,VA,virginia,bath county,South Atlantic,4,46
+51,019,VA,virginia,bedford county,South Atlantic,4,46
+51,021,VA,virginia,bland county,South Atlantic,4,46
+51,023,VA,virginia,botetourt county,South Atlantic,4,46
+51,025,VA,virginia,brunswick county,South Atlantic,4,46
+51,027,VA,virginia,buchanan county,South Atlantic,4,46
+51,029,VA,virginia,buckingham county,South Atlantic,4,46
+51,031,VA,virginia,campbell county,South Atlantic,4,46
+51,033,VA,virginia,caroline county,South Atlantic,4,46
+51,035,VA,virginia,carroll county,South Atlantic,4,46
+51,036,VA,virginia,charles city county,South Atlantic,4,46
+51,037,VA,virginia,charlotte county,South Atlantic,4,46
+51,041,VA,virginia,chesterfield county,South Atlantic,4,46
+51,043,VA,virginia,clarke county,South Atlantic,4,46
+51,045,VA,virginia,craig county,South Atlantic,4,46
+51,047,VA,virginia,culpeper county,South Atlantic,4,46
+51,049,VA,virginia,cumberland county,South Atlantic,4,46
+51,051,VA,virginia,dickenson county,South Atlantic,4,46
+51,053,VA,virginia,dinwiddie county,South Atlantic,4,46
+51,057,VA,virginia,essex county,South Atlantic,4,46
+51,059,VA,virginia,fairfax county,South Atlantic,4,46
+51,061,VA,virginia,fauquier county,South Atlantic,4,46
+51,063,VA,virginia,floyd county,South Atlantic,4,46
+51,065,VA,virginia,fluvanna county,South Atlantic,4,46
+51,067,VA,virginia,franklin county,South Atlantic,4,46
+51,069,VA,virginia,frederick county,South Atlantic,4,46
+51,071,VA,virginia,giles county,South Atlantic,4,46
+51,073,VA,virginia,gloucester county,South Atlantic,4,46
+51,075,VA,virginia,goochland county,South Atlantic,4,46
+51,077,VA,virginia,grayson county,South Atlantic,4,46
+51,079,VA,virginia,greene county,South Atlantic,4,46
+51,081,VA,virginia,greensville county,South Atlantic,4,46
+51,083,VA,virginia,halifax county,South Atlantic,4,46
+51,085,VA,virginia,hanover county,South Atlantic,4,46
+51,087,VA,virginia,henrico county,South Atlantic,4,46
+51,089,VA,virginia,henry county,South Atlantic,4,46
+51,091,VA,virginia,highland county,South Atlantic,4,46
+51,093,VA,virginia,isle of wight county,South Atlantic,4,46
+51,095,VA,virginia,james city county,South Atlantic,4,46
+51,097,VA,virginia,king and queen county,South Atlantic,4,46
+51,099,VA,virginia,king george county,South Atlantic,4,46
+51,101,VA,virginia,king william county,South Atlantic,4,46
+51,103,VA,virginia,lancaster county,South Atlantic,4,46
+51,105,VA,virginia,lee county,South Atlantic,4,46
+51,107,VA,virginia,loudoun county,South Atlantic,4,46
+51,109,VA,virginia,louisa county,South Atlantic,4,46
+51,111,VA,virginia,lunenburg county,South Atlantic,4,46
+51,113,VA,virginia,madison county,South Atlantic,4,46
+51,115,VA,virginia,mathews county,South Atlantic,4,46
+51,117,VA,virginia,mecklenburg county,South Atlantic,4,46
+51,119,VA,virginia,middlesex county,South Atlantic,4,46
+51,121,VA,virginia,montgomery county,South Atlantic,4,46
+51,125,VA,virginia,nelson county,South Atlantic,4,46
+51,127,VA,virginia,new kent county,South Atlantic,4,46
+51,131,VA,virginia,northampton county,South Atlantic,4,46
+51,133,VA,virginia,northumberland county,South Atlantic,4,46
+51,135,VA,virginia,nottoway county,South Atlantic,4,46
+51,137,VA,virginia,orange county,South Atlantic,4,46
+51,139,VA,virginia,page county,South Atlantic,4,46
+51,141,VA,virginia,patrick county,South Atlantic,4,46
+51,143,VA,virginia,pittsylvania county,South Atlantic,4,46
+51,145,VA,virginia,powhatan county,South Atlantic,4,46
+51,147,VA,virginia,prince edward county,South Atlantic,4,46
+51,149,VA,virginia,prince george county,South Atlantic,4,46
+51,153,VA,virginia,prince william county,South Atlantic,4,46
+51,155,VA,virginia,pulaski county,South Atlantic,4,46
+51,157,VA,virginia,rappahannock county,South Atlantic,4,46
+51,159,VA,virginia,richmond county,South Atlantic,4,46
+51,161,VA,virginia,roanoke county,South Atlantic,4,46
+51,163,VA,virginia,rockbridge county,South Atlantic,4,46
+51,165,VA,virginia,rockingham county,South Atlantic,4,46
+51,167,VA,virginia,russell county,South Atlantic,4,46
+51,169,VA,virginia,scott county,South Atlantic,4,46
+51,171,VA,virginia,shenandoah county,South Atlantic,4,46
+51,173,VA,virginia,smyth county,South Atlantic,4,46
+51,175,VA,virginia,southampton county,South Atlantic,4,46
+51,177,VA,virginia,spotsylvania county,South Atlantic,4,46
+51,179,VA,virginia,stafford county,South Atlantic,4,46
+51,181,VA,virginia,surry county,South Atlantic,4,46
+51,183,VA,virginia,sussex county,South Atlantic,4,46
+51,185,VA,virginia,tazewell county,South Atlantic,4,46
+51,187,VA,virginia,warren county,South Atlantic,4,46
+51,191,VA,virginia,washington county,South Atlantic,4,46
+51,193,VA,virginia,westmoreland county,South Atlantic,4,46
+51,195,VA,virginia,wise county,South Atlantic,4,46
+51,197,VA,virginia,wythe county,South Atlantic,4,46
+51,199,VA,virginia,york county,South Atlantic,4,46
+51,510,VA,virginia,alexandria city,South Atlantic,4,46
+51,520,VA,virginia,bristol city,South Atlantic,4,46
+51,530,VA,virginia,buena vista city,South Atlantic,4,46
+51,540,VA,virginia,charlottesville city,South Atlantic,4,46
+51,550,VA,virginia,chesapeake city,South Atlantic,4,46
+51,570,VA,virginia,colonial heights city,South Atlantic,4,46
+51,580,VA,virginia,covington city,South Atlantic,4,46
+51,590,VA,virginia,danville city,South Atlantic,4,46
+51,595,VA,virginia,emporia city,South Atlantic,4,46
+51,600,VA,virginia,fairfax city,South Atlantic,4,46
+51,610,VA,virginia,falls church city,South Atlantic,4,46
+51,620,VA,virginia,franklin city,South Atlantic,4,46
+51,630,VA,virginia,fredericksburg city,South Atlantic,4,46
+51,640,VA,virginia,galax city,South Atlantic,4,46
+51,650,VA,virginia,hampton city,South Atlantic,4,46
+51,660,VA,virginia,harrisonburg city,South Atlantic,4,46
+51,670,VA,virginia,hopewell city,South Atlantic,4,46
+51,678,VA,virginia,lexington city,South Atlantic,4,46
+51,680,VA,virginia,lynchburg city,South Atlantic,4,46
+51,683,VA,virginia,manassas city,South Atlantic,4,46
+51,685,VA,virginia,manassas park city,South Atlantic,4,46
+51,690,VA,virginia,martinsville city,South Atlantic,4,46
+51,700,VA,virginia,newport news city,South Atlantic,4,46
+51,710,VA,virginia,norfolk city,South Atlantic,4,46
+51,720,VA,virginia,norton city,South Atlantic,4,46
+51,730,VA,virginia,petersburg city,South Atlantic,4,46
+51,735,VA,virginia,poquoson city,South Atlantic,4,46
+51,740,VA,virginia,portsmouth city,South Atlantic,4,46
+51,750,VA,virginia,radford city,South Atlantic,4,46
+51,760,VA,virginia,richmond city,South Atlantic,4,46
+51,770,VA,virginia,roanoke city,South Atlantic,4,46
+51,775,VA,virginia,salem city,South Atlantic,4,46
+51,790,VA,virginia,staunton city,South Atlantic,4,46
+51,800,VA,virginia,suffolk city,South Atlantic,4,46
+51,810,VA,virginia,virginia beach city,South Atlantic,4,46
+51,820,VA,virginia,waynesboro city,South Atlantic,4,46
+51,830,VA,virginia,williamsburg city,South Atlantic,4,46
+51,840,VA,virginia,winchester city,South Atlantic,4,46
+53,001,WA,washington,adams county,Pacific,8,47
+53,003,WA,washington,asotin county,Pacific,8,47
+53,005,WA,washington,benton county,Pacific,8,47
+53,007,WA,washington,chelan county,Pacific,8,47
+53,009,WA,washington,clallam county,Pacific,8,47
+53,011,WA,washington,clark county,Pacific,8,47
+53,013,WA,washington,columbia county,Pacific,8,47
+53,015,WA,washington,cowlitz county,Pacific,8,47
+53,017,WA,washington,douglas county,Pacific,8,47
+53,019,WA,washington,ferry county,Pacific,8,47
+53,021,WA,washington,franklin county,Pacific,8,47
+53,023,WA,washington,garfield county,Pacific,8,47
+53,025,WA,washington,grant county,Pacific,8,47
+53,027,WA,washington,grays harbor county,Pacific,8,47
+53,029,WA,washington,island county,Pacific,8,47
+53,031,WA,washington,jefferson county,Pacific,8,47
+53,033,WA,washington,king county,Pacific,8,47
+53,035,WA,washington,kitsap county,Pacific,8,47
+53,037,WA,washington,kittitas county,Pacific,8,47
+53,039,WA,washington,klickitat county,Pacific,8,47
+53,041,WA,washington,lewis county,Pacific,8,47
+53,043,WA,washington,lincoln county,Pacific,8,47
+53,045,WA,washington,mason county,Pacific,8,47
+53,047,WA,washington,okanogan county,Pacific,8,47
+53,049,WA,washington,pacific county,Pacific,8,47
+53,051,WA,washington,pend oreille county,Pacific,8,47
+53,053,WA,washington,pierce county,Pacific,8,47
+53,055,WA,washington,san juan county,Pacific,8,47
+53,057,WA,washington,skagit county,Pacific,8,47
+53,059,WA,washington,skamania county,Pacific,8,47
+53,061,WA,washington,snohomish county,Pacific,8,47
+53,063,WA,washington,spokane county,Pacific,8,47
+53,065,WA,washington,stevens county,Pacific,8,47
+53,067,WA,washington,thurston county,Pacific,8,47
+53,069,WA,washington,wahkiakum county,Pacific,8,47
+53,071,WA,washington,walla walla county,Pacific,8,47
+53,073,WA,washington,whatcom county,Pacific,8,47
+53,075,WA,washington,whitman county,Pacific,8,47
+53,077,WA,washington,yakima county,Pacific,8,47
+54,001,WV,west virginia,barbour county,South Atlantic,4,48
+54,003,WV,west virginia,berkeley county,South Atlantic,4,48
+54,005,WV,west virginia,boone county,South Atlantic,4,48
+54,007,WV,west virginia,braxton county,South Atlantic,4,48
+54,009,WV,west virginia,brooke county,South Atlantic,4,48
+54,011,WV,west virginia,cabell county,South Atlantic,4,48
+54,013,WV,west virginia,calhoun county,South Atlantic,4,48
+54,015,WV,west virginia,clay county,South Atlantic,4,48
+54,017,WV,west virginia,doddridge county,South Atlantic,4,48
+54,019,WV,west virginia,fayette county,South Atlantic,4,48
+54,021,WV,west virginia,gilmer county,South Atlantic,4,48
+54,023,WV,west virginia,grant county,South Atlantic,4,48
+54,025,WV,west virginia,greenbrier county,South Atlantic,4,48
+54,027,WV,west virginia,hampshire county,South Atlantic,4,48
+54,029,WV,west virginia,hancock county,South Atlantic,4,48
+54,031,WV,west virginia,hardy county,South Atlantic,4,48
+54,033,WV,west virginia,harrison county,South Atlantic,4,48
+54,035,WV,west virginia,jackson county,South Atlantic,4,48
+54,037,WV,west virginia,jefferson county,South Atlantic,4,48
+54,039,WV,west virginia,kanawha county,South Atlantic,4,48
+54,041,WV,west virginia,lewis county,South Atlantic,4,48
+54,043,WV,west virginia,lincoln county,South Atlantic,4,48
+54,045,WV,west virginia,logan county,South Atlantic,4,48
+54,047,WV,west virginia,mcdowell county,South Atlantic,4,48
+54,049,WV,west virginia,marion county,South Atlantic,4,48
+54,051,WV,west virginia,marshall county,South Atlantic,4,48
+54,053,WV,west virginia,mason county,South Atlantic,4,48
+54,055,WV,west virginia,mercer county,South Atlantic,4,48
+54,057,WV,west virginia,mineral county,South Atlantic,4,48
+54,059,WV,west virginia,mingo county,South Atlantic,4,48
+54,061,WV,west virginia,monongalia county,South Atlantic,4,48
+54,063,WV,west virginia,monroe county,South Atlantic,4,48
+54,065,WV,west virginia,morgan county,South Atlantic,4,48
+54,067,WV,west virginia,nicholas county,South Atlantic,4,48
+54,069,WV,west virginia,ohio county,South Atlantic,4,48
+54,071,WV,west virginia,pendleton county,South Atlantic,4,48
+54,073,WV,west virginia,pleasants county,South Atlantic,4,48
+54,075,WV,west virginia,pocahontas county,South Atlantic,4,48
+54,077,WV,west virginia,preston county,South Atlantic,4,48
+54,079,WV,west virginia,putnam county,South Atlantic,4,48
+54,081,WV,west virginia,raleigh county,South Atlantic,4,48
+54,083,WV,west virginia,randolph county,South Atlantic,4,48
+54,085,WV,west virginia,ritchie county,South Atlantic,4,48
+54,087,WV,west virginia,roane county,South Atlantic,4,48
+54,089,WV,west virginia,summers county,South Atlantic,4,48
+54,091,WV,west virginia,taylor county,South Atlantic,4,48
+54,093,WV,west virginia,tucker county,South Atlantic,4,48
+54,095,WV,west virginia,tyler county,South Atlantic,4,48
+54,097,WV,west virginia,upshur county,South Atlantic,4,48
+54,099,WV,west virginia,wayne county,South Atlantic,4,48
+54,101,WV,west virginia,webster county,South Atlantic,4,48
+54,103,WV,west virginia,wetzel county,South Atlantic,4,48
+54,105,WV,west virginia,wirt county,South Atlantic,4,48
+54,107,WV,west virginia,wood county,South Atlantic,4,48
+54,109,WV,west virginia,wyoming county,South Atlantic,4,48
+55,001,WI,wisconsin,adams county,East North Central,2,49
+55,003,WI,wisconsin,ashland county,East North Central,2,49
+55,005,WI,wisconsin,barron county,East North Central,2,49
+55,007,WI,wisconsin,bayfield county,East North Central,2,49
+55,009,WI,wisconsin,brown county,East North Central,2,49
+55,011,WI,wisconsin,buffalo county,East North Central,2,49
+55,013,WI,wisconsin,burnett county,East North Central,2,49
+55,015,WI,wisconsin,calumet county,East North Central,2,49
+55,017,WI,wisconsin,chippewa county,East North Central,2,49
+55,019,WI,wisconsin,clark county,East North Central,2,49
+55,021,WI,wisconsin,columbia county,East North Central,2,49
+55,023,WI,wisconsin,crawford county,East North Central,2,49
+55,025,WI,wisconsin,dane county,East North Central,2,49
+55,027,WI,wisconsin,dodge county,East North Central,2,49
+55,029,WI,wisconsin,door county,East North Central,2,49
+55,031,WI,wisconsin,douglas county,East North Central,2,49
+55,033,WI,wisconsin,dunn county,East North Central,2,49
+55,035,WI,wisconsin,eau claire county,East North Central,2,49
+55,037,WI,wisconsin,florence county,East North Central,2,49
+55,039,WI,wisconsin,fond du lac county,East North Central,2,49
+55,041,WI,wisconsin,forest county,East North Central,2,49
+55,043,WI,wisconsin,grant county,East North Central,2,49
+55,045,WI,wisconsin,green county,East North Central,2,49
+55,047,WI,wisconsin,green lake county,East North Central,2,49
+55,049,WI,wisconsin,iowa county,East North Central,2,49
+55,051,WI,wisconsin,iron county,East North Central,2,49
+55,053,WI,wisconsin,jackson county,East North Central,2,49
+55,055,WI,wisconsin,jefferson county,East North Central,2,49
+55,057,WI,wisconsin,juneau county,East North Central,2,49
+55,059,WI,wisconsin,kenosha county,East North Central,2,49
+55,061,WI,wisconsin,kewaunee county,East North Central,2,49
+55,063,WI,wisconsin,la crosse county,East North Central,2,49
+55,065,WI,wisconsin,lafayette county,East North Central,2,49
+55,067,WI,wisconsin,langlade county,East North Central,2,49
+55,069,WI,wisconsin,lincoln county,East North Central,2,49
+55,071,WI,wisconsin,manitowoc county,East North Central,2,49
+55,073,WI,wisconsin,marathon county,East North Central,2,49
+55,075,WI,wisconsin,marinette county,East North Central,2,49
+55,077,WI,wisconsin,marquette county,East North Central,2,49
+55,078,WI,wisconsin,menominee county,East North Central,2,49
+55,079,WI,wisconsin,milwaukee county,East North Central,2,49
+55,081,WI,wisconsin,monroe county,East North Central,2,49
+55,083,WI,wisconsin,oconto county,East North Central,2,49
+55,085,WI,wisconsin,oneida county,East North Central,2,49
+55,087,WI,wisconsin,outagamie county,East North Central,2,49
+55,089,WI,wisconsin,ozaukee county,East North Central,2,49
+55,091,WI,wisconsin,pepin county,East North Central,2,49
+55,093,WI,wisconsin,pierce county,East North Central,2,49
+55,095,WI,wisconsin,polk county,East North Central,2,49
+55,097,WI,wisconsin,portage county,East North Central,2,49
+55,099,WI,wisconsin,price county,East North Central,2,49
+55,101,WI,wisconsin,racine county,East North Central,2,49
+55,103,WI,wisconsin,richland county,East North Central,2,49
+55,105,WI,wisconsin,rock county,East North Central,2,49
+55,107,WI,wisconsin,rusk county,East North Central,2,49
+55,109,WI,wisconsin,st. croix county,East North Central,2,49
+55,111,WI,wisconsin,sauk county,East North Central,2,49
+55,113,WI,wisconsin,sawyer county,East North Central,2,49
+55,115,WI,wisconsin,shawano county,East North Central,2,49
+55,117,WI,wisconsin,sheboygan county,East North Central,2,49
+55,119,WI,wisconsin,taylor county,East North Central,2,49
+55,121,WI,wisconsin,trempealeau county,East North Central,2,49
+55,123,WI,wisconsin,vernon county,East North Central,2,49
+55,125,WI,wisconsin,vilas county,East North Central,2,49
+55,127,WI,wisconsin,walworth county,East North Central,2,49
+55,129,WI,wisconsin,washburn county,East North Central,2,49
+55,131,WI,wisconsin,washington county,East North Central,2,49
+55,133,WI,wisconsin,waukesha county,East North Central,2,49
+55,135,WI,wisconsin,waupaca county,East North Central,2,49
+55,137,WI,wisconsin,waushara county,East North Central,2,49
+55,139,WI,wisconsin,winnebago county,East North Central,2,49
+55,141,WI,wisconsin,wood county,East North Central,2,49
+56,001,WY,wyoming,albany county,Mountain,7,50
+56,003,WY,wyoming,big horn county,Mountain,7,50
+56,005,WY,wyoming,campbell county,Mountain,7,50
+56,007,WY,wyoming,carbon county,Mountain,7,50
+56,009,WY,wyoming,converse county,Mountain,7,50
+56,011,WY,wyoming,crook county,Mountain,7,50
+56,013,WY,wyoming,fremont county,Mountain,7,50
+56,015,WY,wyoming,goshen county,Mountain,7,50
+56,017,WY,wyoming,hot springs county,Mountain,7,50
+56,019,WY,wyoming,johnson county,Mountain,7,50
+56,021,WY,wyoming,laramie county,Mountain,7,50
+56,023,WY,wyoming,lincoln county,Mountain,7,50
+56,025,WY,wyoming,natrona county,Mountain,7,50
+56,027,WY,wyoming,niobrara county,Mountain,7,50
+56,029,WY,wyoming,park county,Mountain,7,50
+56,031,WY,wyoming,platte county,Mountain,7,50
+56,033,WY,wyoming,sheridan county,Mountain,7,50
+56,035,WY,wyoming,sublette county,Mountain,7,50
+56,037,WY,wyoming,sweetwater county,Mountain,7,50
+56,039,WY,wyoming,teton county,Mountain,7,50
+56,041,WY,wyoming,uinta county,Mountain,7,50
+56,043,WY,wyoming,washakie county,Mountain,7,50
+56,045,WY,wyoming,weston county,Mountain,7,50
+72,001,PR,puerto rico,adjuntas municipio,Pacific,8,51
+72,003,PR,puerto rico,aguada municipio,Pacific,8,51
+72,005,PR,puerto rico,aguadilla municipio,Pacific,8,51
+72,007,PR,puerto rico,aguas buenas municipio,Pacific,8,51
+72,009,PR,puerto rico,aibonito municipio,Pacific,8,51
+72,011,PR,puerto rico,añasco municipio,Pacific,8,51
+72,013,PR,puerto rico,arecibo municipio,Pacific,8,51
+72,015,PR,puerto rico,arroyo municipio,Pacific,8,51
+72,017,PR,puerto rico,barceloneta municipio,Pacific,8,51
+72,019,PR,puerto rico,barranquitas municipio,Pacific,8,51
+72,021,PR,puerto rico,bayamón municipio,Pacific,8,51
+72,023,PR,puerto rico,cabo rojo municipio,Pacific,8,51
+72,025,PR,puerto rico,caguas municipio,Pacific,8,51
+72,027,PR,puerto rico,camuy municipio,Pacific,8,51
+72,029,PR,puerto rico,canóvanas municipio,Pacific,8,51
+72,031,PR,puerto rico,carolina municipio,Pacific,8,51
+72,033,PR,puerto rico,cataño municipio,Pacific,8,51
+72,035,PR,puerto rico,cayey municipio,Pacific,8,51
+72,037,PR,puerto rico,ceiba municipio,Pacific,8,51
+72,039,PR,puerto rico,ciales municipio,Pacific,8,51
+72,041,PR,puerto rico,cidra municipio,Pacific,8,51
+72,043,PR,puerto rico,coamo municipio,Pacific,8,51
+72,045,PR,puerto rico,comerío municipio,Pacific,8,51
+72,047,PR,puerto rico,corozal municipio,Pacific,8,51
+72,049,PR,puerto rico,culebra municipio,Pacific,8,51
+72,051,PR,puerto rico,dorado municipio,Pacific,8,51
+72,053,PR,puerto rico,fajardo municipio,Pacific,8,51
+72,054,PR,puerto rico,florida municipio,Pacific,8,51
+72,055,PR,puerto rico,guánica municipio,Pacific,8,51
+72,057,PR,puerto rico,guayama municipio,Pacific,8,51
+72,059,PR,puerto rico,guayanilla municipio,Pacific,8,51
+72,061,PR,puerto rico,guaynabo municipio,Pacific,8,51
+72,063,PR,puerto rico,gurabo municipio,Pacific,8,51
+72,065,PR,puerto rico,hatillo municipio,Pacific,8,51
+72,067,PR,puerto rico,hormigueros municipio,Pacific,8,51
+72,069,PR,puerto rico,humacao municipio,Pacific,8,51
+72,071,PR,puerto rico,isabela municipio,Pacific,8,51
+72,073,PR,puerto rico,jayuya municipio,Pacific,8,51
+72,075,PR,puerto rico,juana díaz municipio,Pacific,8,51
+72,077,PR,puerto rico,juncos municipio,Pacific,8,51
+72,079,PR,puerto rico,lajas municipio,Pacific,8,51
+72,081,PR,puerto rico,lares municipio,Pacific,8,51
+72,083,PR,puerto rico,las marías municipio,Pacific,8,51
+72,085,PR,puerto rico,las piedras municipio,Pacific,8,51
+72,087,PR,puerto rico,loíza municipio,Pacific,8,51
+72,089,PR,puerto rico,luquillo municipio,Pacific,8,51
+72,091,PR,puerto rico,manatí municipio,Pacific,8,51
+72,093,PR,puerto rico,maricao municipio,Pacific,8,51
+72,095,PR,puerto rico,maunabo municipio,Pacific,8,51
+72,097,PR,puerto rico,mayagüez municipio,Pacific,8,51
+72,099,PR,puerto rico,moca municipio,Pacific,8,51
+72,101,PR,puerto rico,morovis municipio,Pacific,8,51
+72,103,PR,puerto rico,naguabo municipio,Pacific,8,51
+72,105,PR,puerto rico,naranjito municipio,Pacific,8,51
+72,107,PR,puerto rico,orocovis municipio,Pacific,8,51
+72,109,PR,puerto rico,patillas municipio,Pacific,8,51
+72,111,PR,puerto rico,peñuelas municipio,Pacific,8,51
+72,113,PR,puerto rico,ponce municipio,Pacific,8,51
+72,115,PR,puerto rico,quebradillas municipio,Pacific,8,51
+72,117,PR,puerto rico,rincón municipio,Pacific,8,51
+72,119,PR,puerto rico,río grande municipio,Pacific,8,51
+72,121,PR,puerto rico,sabana grande municipio,Pacific,8,51
+72,123,PR,puerto rico,salinas municipio,Pacific,8,51
+72,125,PR,puerto rico,san germán municipio,Pacific,8,51
+72,127,PR,puerto rico,san juan municipio,Pacific,8,51
+72,129,PR,puerto rico,san lorenzo municipio,Pacific,8,51
+72,131,PR,puerto rico,san sebastián municipio,Pacific,8,51
+72,133,PR,puerto rico,santa isabel municipio,Pacific,8,51
+72,135,PR,puerto rico,toa alta municipio,Pacific,8,51
+72,137,PR,puerto rico,toa baja municipio,Pacific,8,51
+72,139,PR,puerto rico,trujillo alto municipio,Pacific,8,51
+72,141,PR,puerto rico,utuado municipio,Pacific,8,51
+72,143,PR,puerto rico,vega alta municipio,Pacific,8,51
+72,145,PR,puerto rico,vega baja municipio,Pacific,8,51
+72,147,PR,puerto rico,vieques municipio,Pacific,8,51
+72,149,PR,puerto rico,villalba municipio,Pacific,8,51
+72,151,PR,puerto rico,yabucoa municipio,Pacific,8,51
+72,153,PR,puerto rico,yauco municipio,Pacific,8,51
