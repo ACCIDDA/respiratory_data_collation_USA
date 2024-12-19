@@ -4,7 +4,7 @@ The aim of this repository is the routine (weekly), automated collection of RSV,
 
 ## Data sources
 
-+ Influenza & COVID-19 weekly hospitalisation data are provided by NHSN. See: https://data.cdc.gov/api/views/ua7e-t2fy/rows.csv?accessType=DOWNLOAD
++ Influenza & COVID-19 weekly hospitalisation data are provided by NHSN. See: https://healthdata.gov/dataset/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/n3kj-exp9/about_data 
 + FluSight provides the weekly Influenza data directly on the following repository: https://github.com/cdcepi/FluSight-forecast-hub/blob/main/target-data/target-hospital-admissions.csv
 + The weekly RSV hospitalisation data is automatically pulled from RSVNet by using `extract_rsv.py` using a GitHub action (live in the .github/workflows folder) on the `HopkinsIDD/rsv-forecast-hub_data` repository. Link to the Github action script: https://github.com/HopkinsIDD/rsv-forecast-hub_data/blob/main/.github/workflows/update-rsv-data.yaml; Link to the data collation script: https://github.com/HopkinsIDD/rsv-forecast-hub_data/blob/main/auxiliary-data/rsv/extract_rsv.py 
 + National wastewater surveillance data can be found here: https://www.cdc.gov/nwss/wastewater-surveillance.html. Influenza: https://www.cdc.gov/371ace40-06dd-4b6b-969f-fdf5d7298c1f, COVID-19: https://www.cdc.gov/68b3766d-a829-46ae-be81-c7661ce47080, RSV: https://www.cdc.gov/afc29ed7-349c-4be3-a505-076209f4c3b4 
