@@ -1,7 +1,7 @@
 import sys, os
 import pandas as pd
+from datetime import datetime
 from datetime import timedelta    
-from datetime import datetime as datetime
 import matplotlib.pyplot as plt
 
 abs_dir = os.path.dirname(__file__)
@@ -25,22 +25,21 @@ def get_raw_HRD_data():
     """
 
     # Input
-    raw_data_path = 'data/raw/archive/'
+    raw_data_path = 'data/raw/HRD_archive/'
     url = 'https://data.cdc.gov/api/views/ua7e-t2fy/rows.csv?accessType=DOWNLOAD'
     
     # Get raw data
     data = pd.read_csv(url, index_col=0, parse_dates=True).reset_index()
-    
     # Determine date of last available datapoint
     enddate = data['Week Ending Date'].unique().max().strftime('%Y-%m-%d')
-    
+
     # Save a copy in the data/raw/collection/collected_<collection_time> folder
     ## Make folder
-    desired_path = os.path.join(abs_dir, raw_data_path,f'ending_{enddate}')
+    desired_path = os.path.join(abs_dir, raw_data_path,f'ending-{enddate}_gathered-{datetime.today().strftime('%Y-%m-%d')}')
     if not os.path.exists(desired_path):
         os.makedirs(desired_path)
     ## Dump a copy of the raw data
-    data.to_parquet(os.path.join(desired_path,f'HRD_ending_{enddate}.parquet.gzip'), compression='gzip', index=False)
+    data.to_parquet(os.path.join(desired_path,f'HRD_ending-{enddate}_gathered-{datetime.today().strftime('%Y-%m-%d')}.parquet.gzip'), compression='gzip', index=False)
 
     return data
 
@@ -68,7 +67,7 @@ def format_raw_HRD_data(raw_HRD_data):
     data = raw_HRD_data[['Week Ending Date', 'Geographic aggregation', 'Total COVID-19 Admissions', 'Total Influenza Admissions', 'Total RSV Admissions']]
 
     # Get fips mappings
-    fips_mappings = pd.read_csv(os.path.join(abs_dir, 'data/fips_names_mappings.csv'), dtype={'fips_state': str, 'fips_county': str})
+    fips_mappings = pd.read_csv(os.path.join(abs_dir, 'data/raw/fips/fips_names_mappings.csv'), dtype={'fips_state': str, 'fips_county': str})
     fips_mappings['fips_state'] += '000'
 
     # Add state FIPS code to dataframe
@@ -95,6 +94,9 @@ def format_raw_HRD_data(raw_HRD_data):
     # Re-arrange columns in a logical order
     interim_HRD_data = data[['date', 'fips_state', 'abbreviation_state', 'name_region', 'covid_incidence', 'influenza_incidence', 'RSV_incidence']]
 
+    print(interim_HRD_data)
+    import sys
+    sys.exit()
     return interim_HRD_data
 
 
@@ -129,7 +131,7 @@ def visualise_HRD_data(interim_HRD_data, visualisation_length=365):
     ax[1].set_ylabel('Hospital admissions')
 
     plt.tight_layout()
-    plt.savefig(f'data/raw/archive/ending_{enddate.strftime('%Y-%m-%d')}/HRD_ending_{enddate.strftime('%Y-%m-%d')}.pdf')
+    plt.savefig(f'data/raw/archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{datetime.today().strftime('%Y-%m-%d')}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{datetime.today().strftime('%Y-%m-%d')}.pdf')
     plt.close()
 
     pass
