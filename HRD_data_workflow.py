@@ -128,7 +128,7 @@ def visualise_HRD_data(interim_HRD_data, visualisation_length=365):
     ax[1].set_ylabel('Hospital admissions')
 
     plt.tight_layout()
-    plt.savefig(f'data/raw/archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{datetime.today().strftime('%Y-%m-%d')}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{datetime.today().strftime('%Y-%m-%d')}.pdf')
+    plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{datetime.today().strftime('%Y-%m-%d')}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{datetime.today().strftime('%Y-%m-%d')}.pdf')
     plt.close()
 
     pass
