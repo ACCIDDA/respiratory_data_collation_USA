@@ -94,9 +94,6 @@ def format_raw_HRD_data(raw_HRD_data):
     # Re-arrange columns in a logical order
     interim_HRD_data = data[['date', 'fips_state', 'abbreviation_state', 'name_region', 'covid_incidence', 'influenza_incidence', 'RSV_incidence']]
 
-    print(interim_HRD_data)
-    import sys
-    sys.exit()
     return interim_HRD_data
 
 
