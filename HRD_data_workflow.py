@@ -6,7 +6,6 @@ import matplotlib.pyplot as plt
 
 abs_dir = os.path.dirname(__file__)
 
-
 def get_raw_HRD_data():
     """
     Downloads the Hospital Respiratory Data (HRD) from the National Healthcare Safety Network (NHSN) & saves a copy in a timestamped folder
