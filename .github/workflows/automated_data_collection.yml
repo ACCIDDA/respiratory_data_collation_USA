@@ -1,8 +1,8 @@
-name: Automated Data Pull
+name: Automatically collect and archive NHSN HRD dataset
 
 on:
   schedule:
-    - cron: '10 23 * * 5'  # Runs every Friday at 10:00 PM UTC (5 PM EST / 6 PM EDT)
+    - cron: '15 23 * * 5'  # Runs every Friday at 10:00 PM UTC (5 PM EST / 6 PM EDT)
   workflow_dispatch:  # Allows manual triggering
 
 jobs:
