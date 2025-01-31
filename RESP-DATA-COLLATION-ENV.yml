@@ -1,4 +1,4 @@
-name: RESP-DATA-COLLECTION
+name: RESP-DATA-COLLATION
 channels:
   - conda-forge
   - defaults
