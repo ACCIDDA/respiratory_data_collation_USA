@@ -25,8 +25,8 @@ jobs:
       - name: Run data collection script
         shell: bash -l {0}  # Ensures conda is correctly sourced
         run: |
+          pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"
           python tryout-delphi-api.py
-          # Add commands to stage and commit the new data files
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git checkout -b data-update-$(date +'%Y%m%d%H%M%S')
