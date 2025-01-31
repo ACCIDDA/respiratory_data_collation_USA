@@ -1,7 +1,10 @@
+import os
+from datetime import datetime
 import matplotlib.pyplot as plt
-
 from epidatpy import EpiDataContext, EpiRange
 
+
+# get epidata through the Delphi API
 epidata = EpiDataContext()
 apicall = epidata.pub_covidcast(
     data_source="nhsn",
@@ -13,7 +16,19 @@ apicall = epidata.pub_covidcast(
 )
 data = apicall.df()[['time_value', 'value']]
 
+
+# Save a copy in the data/raw/collection/collected_<collection_time> folder
+abs_dir = os.path.dirname(__file__)
+raw_data_path = 'data/raw/HRD_archive/'
+## Make folder
+desired_path = os.path.join(abs_dir, raw_data_path,f'test-automated-pull')
+if not os.path.exists(desired_path):
+    os.makedirs(desired_path)
+## Dump a copy of the raw data
+data.to_parquet(os.path.join(desired_path,f'test.parquet.gzip'), compression='gzip', index=False)
+
+
 fig,ax=plt.subplots()
 data.plot(ax=ax)
-plt.show()
+#plt.show()
 plt.close()
