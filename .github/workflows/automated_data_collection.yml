@@ -2,7 +2,7 @@ name: Automatically collect and archive NHSN HRD dataset
 
 on:
   schedule:
-    - cron: '15 23 * * 5'  # Runs every Friday at 10:00 PM UTC (5 PM EST / 6 PM EDT)
+    - cron: '0 23 * * 5'  # Runs every Friday at 10:00 PM UTC (5 PM EST / 6 PM EDT)
   workflow_dispatch:  # Allows manual triggering
 
 jobs:
@@ -12,14 +12,34 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main  # Ensure you're working from the main branch
 
-      - name: Set up Miniconda
+      - name: Set up conda environment
         uses: conda-incubator/setup-miniconda@v3
         with:
-          activate-environment: RESP-DATA-COLLATION  # Replace with your conda env name
-          environment-file: RESP-DATA-COLLATION-ENV.yml  # Ensure you have this file in your repo
+          activate-environment: RESP-DATA-COLLATION 
+          environment-file: RESP-DATA-COLLATION-ENV.yml  
           auto-activate-base: false
 
-      - name: Run Data Pull Script
-        shell: bash -l {0}
-        run: python HRD_data_workflow.py  
+      - name: Run data collection script
+        shell: bash -l {0}  # Ensures conda is correctly sourced
+        run: |
+          python HRD_data_workflow.py
+          # Add commands to stage and commit the new data files
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          git checkout -b data-update-$(date +'%Y%m%d%H%M%S')
+          git add path/to/data/files  # Replace with the actual path to your data files
+          git commit -m "Data update on $(date +'%Y-%m-%d %H:%M:%S')"
+          git push origin HEAD
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v5
+        with:
+          branch: data-update-$(date +'%Y%m%d%H%M%S')
+          title: 'Automated Data Update'
+          body: 'This PR includes the latest data update.'
+          labels: data-update
+          merge-method: squash  # Options: merge, squash, rebase
+          delete-branch: true 
