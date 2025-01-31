@@ -1,0 +1,25 @@
+name: Automated Data Pull
+
+on:
+  schedule:
+    - cron: '10 23 * * 5'  # Runs every Friday at 10:00 PM UTC (5 PM EST / 6 PM EDT)
+  workflow_dispatch:  # Allows manual triggering
+
+jobs:
+  pull_data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Miniconda
+        uses: conda-incubator/setup-miniconda@v3
+        with:
+          activate-environment: RESP-DATA-COLLATION  # Replace with your conda env name
+          environment-file: RESP-DATA-COLLATION-ENV.yml  # Ensure you have this file in your repo
+          auto-activate-base: false
+
+      - name: Run Data Pull Script
+        shell: bash -l {0}
+        run: python HRD_data_workflow.py  
