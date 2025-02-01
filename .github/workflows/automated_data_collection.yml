@@ -39,8 +39,9 @@ jobs:
           # remove epidatpy
           rm -rf src/epidatpy
 
-          # generate timestamped branch name
+          # generate timestamped branch name and store as environmental variable
           BRANCH_NAME="data-update-$(date +'%Y%m%d%H%M%S')"
+          echo "BRANCH_NAME=$BRANCH_NAME" >> $GITHUB_ENV
 
           # configure git
           git config --global user.name 'github-actions[bot]'
@@ -62,7 +63,7 @@ jobs:
         uses: peter-evans/create-pull-request@v5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
-          branch: $BRANCH_NAME                # Use the created branch
+          branch: ${{ env.BRANCH_NAME }}      # Use the created branch
           base: main
           title: 'Automated Data Update'
           body: 'This PR includes the latest data update.'
