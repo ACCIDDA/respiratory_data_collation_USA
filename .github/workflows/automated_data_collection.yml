@@ -36,6 +36,9 @@ jobs:
           # collect the data
           python tryout-delphi-api.py
 
+          # remove epidatpy
+          rm -rf src/epidatpy
+
           # generate timestamped branch name
           BRANCH_NAME="data-update-$(date +'%Y%m%d%H%M%S')"
 
@@ -47,11 +50,6 @@ jobs:
           # stage ONLY the data file
           git add data/raw/HRD_archive/test-automated-pull/test.parquet.gzip
           git commit -m "Data update on $(date +'%Y-%m-%d %H:%M:%S')"
-          
-          # remove all untracked or unwanted changes (e.g., src/epidatpy)
-          rm -rf src/epidatpy
-          git reset --hard  # Resets all changes to the last commit
-          git clean -fd     # Removes untracked files and directories
 
           # push changes
           git push origin "$BRANCH_NAME"
