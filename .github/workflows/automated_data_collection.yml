@@ -46,5 +46,4 @@ jobs:
           title: 'Automated Data Update'
           body: 'This PR includes the latest data update.'
           labels: data-update
-          merge-method: squash
           delete-branch: true
