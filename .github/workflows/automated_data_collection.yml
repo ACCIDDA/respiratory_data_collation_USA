@@ -72,16 +72,5 @@ jobs:
       - name: Merge pull request
         shell: bash -l {0}
         run: |
-          echo "${{ secrets.GITHUB_TOKEN }}" | gh auth login --with-token
           gh pr merge --auto --delete-branch
 
-        # uses: peter-evans/create-pull-request@v5
-        # with:
-        #   token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
-        #   branch: ${{ env.BRANCH_NAME }}      # Use the created branch
-        #   base: main
-        #   title: 'Automated Data Update'
-        #   body: 'This PR includes the latest data update.'
-        #   labels: data-update
-        #   delete-branch: false                # force not delete branch
-        #   draft: false                        # so GitHub creates the PR
