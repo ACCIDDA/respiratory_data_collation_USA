@@ -51,6 +51,10 @@ jobs:
           git add data/raw/HRD_archive/test-automated-pull/test.parquet.gzip
           git commit -m "Data update on $(date +'%Y-%m-%d %H:%M:%S')"
 
+          # Reset all other untracked changes just in case
+          git reset --hard  
+          git clean -fd    
+
           # push changes
           git push origin "$BRANCH_NAME"
 
@@ -59,6 +63,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
           branch: ${{ github.ref_name }}      # Automatically uses the created branch
+          base: main
           title: 'Automated Data Update'
           body: 'This PR includes the latest data update.'
           labels: data-update
