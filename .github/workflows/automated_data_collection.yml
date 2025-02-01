@@ -49,6 +49,7 @@ jobs:
           git commit -m "Data update on $(date +'%Y-%m-%d %H:%M:%S')"
           
           # remove all untracked or unwanted changes (e.g., src/epidatpy)
+          rm -rf src/epidatpy
           git reset --hard  # Resets all changes to the last commit
           git clean -fd     # Removes untracked files and directories
 
