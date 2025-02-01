@@ -64,6 +64,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
           branch: ${{ env.BRANCH_NAME }}      # Use the created branch
+          base: main
           title: 'Automated Data Update'
           body: 'This PR includes the latest data update.'
           labels: data-update
