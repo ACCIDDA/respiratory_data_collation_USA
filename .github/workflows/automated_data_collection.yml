@@ -39,6 +39,10 @@ jobs:
           # remove epidatpy
           rm -rf src/epidatpy
 
+      - name: Commit changes to a new feature branch
+        shell: bash -l {0}
+        run: |
+
           # generate timestamped branch name and store as environmental variable
           BRANCH_NAME="data-update-$(date +'%Y%m%d%H%M%S')"
           echo "BRANCH_NAME=$BRANCH_NAME" >> $GITHUB_ENV
@@ -59,14 +63,23 @@ jobs:
           # push changes
           git push origin "$BRANCH_NAME"
 
-      - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v5
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
-          branch: ${{ env.BRANCH_NAME }}      # Use the created branch
-          base: main
-          title: 'Automated Data Update'
-          body: 'This PR includes the latest data update.'
-          labels: data-update
-          delete-branch: false                # force not delete branch
-          draft: false                        # so GitHub creates the PR
+      - name: Create a pull request
+        shell: bash -l {0}
+        run: |
+          gh pr create --base main --head ${{ env.BRANCH_NAME }} --title "Automated Data Update" --body "This PR includes the latest data update."
+      
+      - name: Merge pull request
+        shell: bash -l {0}
+        run: |
+          gh pr merge --auto --delete-branch
+
+        # uses: peter-evans/create-pull-request@v5
+        # with:
+        #   token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
+        #   branch: ${{ env.BRANCH_NAME }}      # Use the created branch
+        #   base: main
+        #   title: 'Automated Data Update'
+        #   body: 'This PR includes the latest data update.'
+        #   labels: data-update
+        #   delete-branch: false                # force not delete branch
+        #   draft: false                        # so GitHub creates the PR
