@@ -62,7 +62,7 @@ jobs:
         uses: peter-evans/create-pull-request@v5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
-          branch: ${{ github.ref_name }}      # Automatically uses the created branch
+          branch: $BRANCH_NAME                # Use the created branch
           base: main
           title: 'Automated Data Update'
           body: 'This PR includes the latest data update.'
