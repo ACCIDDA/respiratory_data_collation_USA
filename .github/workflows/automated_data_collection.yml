@@ -2,8 +2,12 @@ name: Automatically collect and archive NHSN HRD dataset
 
 on:
   schedule:
-    - cron: '0 23 * * 5'  # Runs every Friday at 10:00 PM UTC (5 PM EST / 6 PM EDT)
-  workflow_dispatch:  # Allows manual triggering
+    - cron: '0 23 * * 5'  # Runs every Friday at 11:00 PM UTC
+  workflow_dispatch:      # Allows manual triggering
+
+permissions:
+  contents: write         # Grants permission to push changes
+  pull-requests: write    # Grants permission to create PRs
 
 jobs:
   pull_data:
@@ -13,7 +17,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          ref: main  # Ensure you're working from the main branch
+          ref: main
 
       - name: Set up conda environment
         uses: conda-incubator/setup-miniconda@v3
@@ -23,7 +27,7 @@ jobs:
           auto-activate-base: false
 
       - name: Run data collection script
-        shell: bash -l {0}  # Ensures conda is correctly sourced
+        shell: bash -l {0}
         run: |
           pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"
           python tryout-delphi-api.py
@@ -37,9 +41,10 @@ jobs:
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v5
         with:
+          token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
           branch: data-update-$(date +'%Y%m%d%H%M%S')
           title: 'Automated Data Update'
           body: 'This PR includes the latest data update.'
           labels: data-update
-          merge-method: squash  # Options: merge, squash, rebase
-          delete-branch: true 
+          merge-method: squash
+          delete-branch: true
