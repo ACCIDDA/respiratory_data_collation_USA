@@ -67,5 +67,5 @@ jobs:
           title: 'Automated Data Update'
           body: 'This PR includes the latest data update.'
           labels: data-update
-          delete-branch: true
+          delete-branch: false                # force not delete branch
           draft: false                        # so GitHub creates the PR
