@@ -29,20 +29,37 @@ jobs:
       - name: Run data collection script
         shell: bash -l {0}
         run: |
+
+          # install epidatpy
           pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"
+
+          # collect the data
           python tryout-delphi-api.py
+
+          # generate timestamped branch name
+          BRANCH_NAME="data-update-$(date +'%Y%m%d%H%M%S')"
+
+          # configure git
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git checkout -b data-update-$(date +'%Y%m%d%H%M%S')
+          git checkout -b "$BRANCH_NAME"
+          
+          # stage ONLY the data file
           git add data/raw/HRD_archive/test-automated-pull/test.parquet.gzip
           git commit -m "Data update on $(date +'%Y-%m-%d %H:%M:%S')"
-          git push origin HEAD
+          
+          # remove all untracked or unwanted changes (e.g., src/epidatpy)
+          git reset --hard  # Resets all changes to the last commit
+          git clean -fd     # Removes untracked files and directories
+
+          # push changes
+          git push origin "$BRANCH_NAME"
 
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}  # Explicitly pass the token
-          branch: data-update-$(date +'%Y%m%d%H%M%S')
+          branch: ${{ github.ref_name }}      # Automatically uses the created branch
           title: 'Automated Data Update'
           body: 'This PR includes the latest data update.'
           labels: data-update
