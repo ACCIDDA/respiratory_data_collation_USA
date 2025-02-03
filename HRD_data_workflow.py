@@ -97,7 +97,7 @@ def format_raw_HRD_data(raw_HRD_data):
     return interim_HRD_data
 
 
-def visualise_HRD_data(interim_HRD_data, visualisation_length=365):
+def visualise_HRD_data(interim_HRD_data, visualisation_length=1.5*365):
     """
     Make a visualisation of the HRD data and save a copy along with the archived dataset
     """
@@ -122,24 +122,57 @@ def visualise_HRD_data(interim_HRD_data, visualisation_length=365):
     ax[0].legend()
 
     # Close-up view
-    ax[1].plot(covid.loc[slice(enddate-timedelta(days=90), None)], linewidth=2, color='black')
-    ax[1].plot(flu.loc[slice(enddate-timedelta(days=90), None)], linewidth=2, color='red')
-    ax[1].plot(RSV.loc[slice(enddate-timedelta(days=90), None)], linewidth=2, color='green')
+    ax[1].plot(covid.loc[slice(enddate-timedelta(days=120), None)], linewidth=2, color='black')
+    ax[1].plot(flu.loc[slice(enddate-timedelta(days=120), None)], linewidth=2, color='red')
+    ax[1].plot(RSV.loc[slice(enddate-timedelta(days=120), None)], linewidth=2, color='green')
     ax[1].set_ylabel('Hospital admissions')
 
     plt.tight_layout()
     plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
     plt.close()
 
-    pass
+    return fig
 
-def slack_bot():
+import io
+from slack_sdk import WebClient
+from slack_sdk.errors import SlackApiError
+
+def respibot_post(fig, interim_HRD_data):
     """"
-    Post the visualisation in the JHU-UNC #csp-production Slack channel
+    Post the visualisation in the JHU #csp-production Slack channel
     """
+
+    # Your Slack Bot Token (Keep this secret)
+    RESPIBOT_TOKEN = "xoxb-14205825973-8393140127250-0gunwM7AsL5X8n6fRim3zJYi"
+    CHANNEL_ID = "csp-production"
+
+    # Derive enddate data
+    enddate = interim_HRD_data.date.unique().max()
+
+    # Save the figure to the BytesIO object (in this case, as PNG)
+    image_stream = io.BytesIO()
+    fig.savefig(image_stream, format="png")
+    image_stream.seek(0)  # Go to the beginning of the stream
+
+    # Initialize Slack client
+    client = WebClient(token=RESPIBOT_TOKEN)
+
+    try:
+        # Upload the image to Slack
+        response = client.files_upload(
+            channels=CHANNEL_ID,
+            file=image_stream,
+            title=f'NHSN Hospital Respiratory Dataset as of {enddate}',
+            initial_comment='Hello this is government approved respiratory hospital admissions dataset thank you'
+        )
+        print("File uploaded successfully:", response["file"]["permalink"])
+    except SlackApiError as e:
+        print(f"Error uploading file: {e.response['error']}")
+
     pass
 
 # call functions to test them
 df = get_raw_HRD_data()
 df = format_raw_HRD_data(df)
-visualise_HRD_data(df)
+fig = visualise_HRD_data(df)
+respibot_post(fig, df)

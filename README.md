@@ -20,3 +20,9 @@ The aim of this repository is the routine (weekly), automated collection of RSV,
 1. Install the anaconda environment by running `conda env create -f RESP-DATA-COLLATION-ENV.yml`. Activate the environment using the command `conda activate `RESP-DATA-COLLATION`. Activating the conda environment automatically sets the environment variable `DELPHI_EPIDATA_KEY`, which is needed to pull the data.
 2. Install `epidatpy` by Delphi Group per the [installation instructions](https://cmu-delphi.github.io/epidatpy/). For now, run the command `pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"` inside the `RESP-DATA-COLLATION` conda environment (installs `epidatpy` in the folder `src/epidatpy` in the working directory); installation through pyPI will be made available soon. 
 3. An example pull of the NHSN dataset through the Delphi API is provided in `trout-delphi-api.py`.
+
+## Instructions on the use of RespiBot
+
+1. Install Slack SDK: `pip install slack-sdk`
+2. Open Slack API to access the apps installed in HopkinsIDD: https://app.slack.com/apps-manage/T0E61Q9UM/integrations/installed 
+3. Bot User OAuth Token: xoxb-14205825973-8393140127250-0gunwM7AsL5X8n6fRim3zJYi
