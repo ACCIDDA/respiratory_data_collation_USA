@@ -159,7 +159,7 @@ def respibot_post(fig, interim_HRD_data):
 
     try:
         # Upload the image to Slack
-        response = client.files_upload(
+        response = client.files_upload_v2(
             channels=CHANNEL_ID,
             file=image_stream,
             title=f'NHSN Hospital Respiratory Dataset as of {enddate}',
