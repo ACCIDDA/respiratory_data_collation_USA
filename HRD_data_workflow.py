@@ -151,7 +151,7 @@ def respibot_post(fig, interim_HRD_data):
 
     # Save the figure to the BytesIO object (in this case, as PNG)
     image_stream = io.BytesIO()
-    fig.savefig(image_stream, format="png")
+    fig.savefig(image_stream, format="png", dpi=200)
     image_stream.seek(0)  # Go to the beginning of the stream
 
     # Initialize Slack client
@@ -162,8 +162,8 @@ def respibot_post(fig, interim_HRD_data):
         response = client.files_upload_v2(
             channels=CHANNEL_ID,
             file=image_stream,
-            title=f'NHSN Hospital Respiratory Dataset as of {enddate}',
-            initial_comment='Hello comrades enjoy a government approved respiratory hospital admissions dataset visualistioin thank you'
+            title=f'NHSN Hospital Respiratory Dataset (ends {enddate.strftime('%Y-%m-%d')})',
+            initial_comment="This week's birds-eye view of the Hospital Respiratory Dataset (HRD) by NHSN for the USA."
         )
         print("File uploaded successfully:", response["file"]["permalink"])
     except SlackApiError as e:
