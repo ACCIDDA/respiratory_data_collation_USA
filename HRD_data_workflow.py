@@ -144,7 +144,7 @@ def respibot_post(fig, interim_HRD_data):
 
     # Your Slack Bot Token (Keep this secret)
     RESPIBOT_TOKEN = "xoxb-14205825973-8393140127250-0gunwM7AsL5X8n6fRim3zJYi"
-    CHANNEL_ID = "csp-production"
+    CHANNEL_ID = "C011YTUBJ7R" #"csp-production"
 
     # Derive enddate data
     enddate = interim_HRD_data.date.unique().max()
