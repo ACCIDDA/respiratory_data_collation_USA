@@ -49,6 +49,7 @@ jobs:
 
           # configure git
           git config --global user.name 'github-actions'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git checkout -b "$BRANCH_NAME"
           
           # stage ONLY the data file
