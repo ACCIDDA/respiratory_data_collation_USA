@@ -38,7 +38,7 @@ jobs:
 
           # collect the data
           python HRD_data_workflow.py
-
+          
           # remove epidatpy
           rm -rf src/epidatpy
 
