@@ -1,10 +1,11 @@
-import sys, os
+import os
 import pandas as pd
 from datetime import datetime
 from datetime import timedelta    
 import matplotlib.pyplot as plt
 
 abs_dir = os.path.dirname(__file__)
+collection_datetime_str = datetime.today().strftime('%Y-%m-%d-%H-%M-%S')
 
 def get_raw_HRD_data():
     """
@@ -34,11 +35,11 @@ def get_raw_HRD_data():
 
     # Save a copy in the data/raw/collection/collected_<collection_time> folder
     ## Make folder
-    desired_path = os.path.join(abs_dir, raw_data_path,f'ending-{enddate}_gathered-{datetime.today().strftime('%Y-%m-%d')}')
+    desired_path = os.path.join(abs_dir, raw_data_path,f'ending-{enddate}_gathered-{collection_datetime_str}')
     if not os.path.exists(desired_path):
         os.makedirs(desired_path)
     ## Dump a copy of the raw data
-    data.to_parquet(os.path.join(desired_path,f'HRD_ending-{enddate}_gathered-{datetime.today().strftime('%Y-%m-%d')}.parquet.gzip'), compression='gzip', index=False)
+    data.to_parquet(os.path.join(desired_path,f'HRD_ending-{enddate}_gathered-{collection_datetime_str}.parquet.gzip'), compression='gzip', index=False)
 
     return data
 
@@ -127,15 +128,9 @@ def visualise_HRD_data(interim_HRD_data, visualisation_length=365):
     ax[1].set_ylabel('Hospital admissions')
 
     plt.tight_layout()
-    plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{datetime.today().strftime('%Y-%m-%d')}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{datetime.today().strftime('%Y-%m-%d')}.pdf')
+    plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
     plt.close()
 
-    pass
-
-def convert_to_flepimop_input():
-    """
-    Convert the interim HRD dataset to input for FlepiMoP
-    """
     pass
 
 def slack_bot():
