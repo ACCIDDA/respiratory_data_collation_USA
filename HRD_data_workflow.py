@@ -163,7 +163,7 @@ def respibot_post(fig, interim_HRD_data):
             channels=CHANNEL_ID,
             file=image_stream,
             title=f'NHSN Hospital Respiratory Dataset as of {enddate}',
-            initial_comment='Hello this is government approved respiratory hospital admissions dataset thank you'
+            initial_comment='Hello comrades enjoy a government approved respiratory hospital admissions dataset visualistioin thank you'
         )
         print("File uploaded successfully:", response["file"]["permalink"])
     except SlackApiError as e:
