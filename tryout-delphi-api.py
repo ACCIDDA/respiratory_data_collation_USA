@@ -27,7 +27,6 @@ if not os.path.exists(desired_path):
 ## Dump a copy of the raw data
 data.to_parquet(os.path.join(desired_path,f'test.parquet.gzip'), compression='gzip', index=False)
 
-
 fig,ax=plt.subplots()
 data.plot(ax=ax)
 #plt.show()

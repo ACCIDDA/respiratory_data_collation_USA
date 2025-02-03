@@ -2,7 +2,7 @@ name: Automatically collect and archive NHSN HRD dataset
 
 on:
   schedule:
-    - cron: '0 23 * * 5'  # Runs every Friday at 11:00 PM UTC
+    - cron: '0 17 * * 1'  # Runs every Friday at 11:00 PM UTC
   workflow_dispatch:      # Allows manual triggering
 
 permissions:
@@ -34,7 +34,7 @@ jobs:
           pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"
 
           # collect the data
-          python tryout-delphi-api.py
+          python HRD_data_workflow.py # alternative: tryout-delphi-api.py
 
           # remove epidatpy
           rm -rf src/epidatpy
@@ -66,7 +66,7 @@ jobs:
         shell: bash -l {0}
         run: |
           echo "${{ secrets.GITHUB_TOKEN }}" | gh auth login --with-token
-          gh pr create --base main --head ${{ env.BRANCH_NAME }} --title "Automated Data Update" --body "This PR includes the latest data update."
+          gh pr create --base main --head ${{ env.BRANCH_NAME }} --title "Automated NHSN HRD Update" --body "This PR includes the latest update of the NHSN HRD data."
       
       - name: Merge pull request
         shell: bash -l {0}
