@@ -72,5 +72,5 @@ jobs:
       - name: Merge pull request
         shell: bash -l {0}
         run: |
-          gh pr merge --auto --delete-branch
+          gh pr --merge --delete-branch
 
