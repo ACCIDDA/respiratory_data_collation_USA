@@ -1,4 +1,5 @@
 import os
+import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from datetime import datetime, timedelta
@@ -106,6 +107,10 @@ def visualise_HRD_data(interim_HRD_data):
     Make a visualisation of the HRD data and save a copy along with the archived dataset
     """
 
+    # Colormap for shading historic datasets
+    cmap = plt.get_cmap('Blues')
+    norm = plt.Normalize(vmin=0, vmax=1)
+
     # Determine start- and enddate of the visualisation & slice the current season's data
     startdate, enddate = get_current_respiratory_season(date=datetime.today(), switch_month=9)
     data = interim_HRD_data[((startdate < interim_HRD_data['date']) & (interim_HRD_data['date'] <= enddate))]
@@ -115,33 +120,37 @@ def visualise_HRD_data(interim_HRD_data):
     flu = data[['date', 'influenza_incidence']].groupby(by='date').sum()
     RSV = data[['date', 'RSV_incidence']].groupby(by='date').sum()
 
-    # Convert date to days since Sep 1
-    covid.index = (covid.index - datetime(startdate.year, 9, 1))/timedelta(days=1)
-    #flu.index = (flu.index - datetime(startdate.year, 9, 1))/timedelta(days=1)
-    RSV.index = (RSV.index - datetime(startdate.year, 9, 1))/timedelta(days=1)
-
     # Get the historic dataset for influenza
     historic_flu = pd.read_csv('data/interim/historic_data/hosp-admissions_FluSurvNet_USA_09-24.csv', parse_dates=True)
     historic_flu['date'] = pd.to_datetime(historic_flu['date'])
     historic_flu = historic_flu.groupby(['season_start', 'date'])['H_inc'].sum().reset_index()
 
+    # Get the historic dataset for RSV
+    historic_RSV = pd.read_csv('data/raw/historic_data/2025-01-28_rsvnet_hospitalization.csv', parse_dates=True)
+    historic_RSV['date'] = pd.to_datetime(historic_RSV['date'])
+    historic_RSV = historic_RSV[((historic_RSV['location'] == 'US') & (historic_RSV['target'] == 'inc hosp') & (historic_RSV['age_group'] == '0-130'))][['date', 'value']].dropna().set_index('date').sort_index()
+
     # Needed to generate plot
     months = ["Sep", "Nov", "Jan", "Mar", "May", "Jul", "Sep"]
     month_ticks = [0, 61, 123, 184, 245, 306, 365]  # Approx days since Sept 1
 
+    # Visualise
     fig,ax=plt.subplots(nrows=2, ncols=3, figsize=(11.7, 8.3))
     fig.suptitle('NHSN Hospital Respiratory Dataset')
+
     # Influenza
     ## Whole-season
+    ### Historic
+    n_years = 9
+    for season_start, alpha in zip(get_past_years(n_years, startdate.year, exclude=[2020, 2021, 2022]), np.linspace(0.2, 1, n_years)):
+        df = historic_flu[((historic_flu['season_start'] == season_start) & (datetime(season_start, 9, 1) < historic_flu['date']) & (historic_flu['date'] <= datetime(season_start+1, 9, 1)))]
+        color = cmap(norm(alpha))
+        ax[0,0].plot((df['date'] - datetime(season_start, 9, 1))/timedelta(days=1), df['H_inc'], color=color, alpha=0.5)
     ### Current 
     ax[0,0].plot((flu.index - datetime(startdate.year, 9, 1))/timedelta(days=1), flu.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[0,0].set_ylabel('Hospital admissions')
     ax[0,0].set_title('Influenza')
-    ax[0,0].xaxis.set_major_formatter(mdates.DateFormatter('%b'))
-    ### Historic
-    for season_start in get_past_years(10, startdate.year, exclude=[2020, 2021, 2022]):
-        df = historic_flu[((historic_flu['season_start'] == season_start) & (datetime(season_start, 9, 1) < historic_flu['date']) & (historic_flu['date'] <= datetime(season_start+1, 9, 1)))]
-        ax[0,0].plot((df['date'] - datetime(season_start, 9, 1))/timedelta(days=1), df['H_inc'], color='black', alpha=0.2)
+
     ax[0,0].set_xticks(month_ticks)  # Set tick positions
     ax[0,0].set_xticklabels(months)  # Set month labels
     ## Close-up
@@ -149,6 +158,45 @@ def visualise_HRD_data(interim_HRD_data):
     ax[1,0].set_ylabel('Hospital admissions')
     ax[1,0].xaxis.set_major_locator(plt.MaxNLocator(5))
     ax[1,0].set_xticklabels(ax[1,0].get_xticklabels(), rotation=30, ha='center')
+
+    # COVID-19
+    ## Whole-season
+    ### Historic
+    historic_covid = interim_HRD_data[['date', 'covid_incidence']].groupby(by='date').sum()
+    n_years=2
+    for season_start, alpha in zip(get_past_years(n_years, startdate.year, exclude=[2020, 2021]), np.linspace(0.2, 1, n_years)):
+        df = historic_covid.loc[slice(datetime(season_start, 9, 1), datetime(season_start+1, 9, 1))]
+        df.index = (df.index - datetime(season_start, 9, 1))/timedelta(days=1)
+        color = cmap(norm(alpha))
+        ax[0,1].plot(df, color=color, alpha=0.5)
+    ### Current 
+    ax[0,1].plot((covid.index - datetime(startdate.year, 9, 1))/timedelta(days=1), covid.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[0,1].set_title('COVID-19')    
+    ax[0,1].set_xticks(month_ticks)  # Set tick positions
+    ax[0,1].set_xticklabels(months)  # Set month labels    
+    ## Close-up
+    ax[1,1].plot(covid.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[1,1].xaxis.set_major_locator(plt.MaxNLocator(5))
+    ax[1,1].set_xticklabels(ax[1,0].get_xticklabels(), rotation=30, ha='center')
+
+    # RSV
+    ## Whole-season
+    ### Historic
+    n_years=4
+    for season_start, alpha in zip(get_past_years(n_years, startdate.year, exclude=[2020, 2021, 2022]), np.linspace(0.2, 1, n_years)):
+        df = historic_RSV.loc[slice(datetime(season_start, 9, 1), datetime(season_start+1, 9, 1))]
+        df.index = (df.index - datetime(season_start, 9, 1))/timedelta(days=1)
+        color = cmap(norm(alpha))
+        ax[0,2].plot(df, color=color, alpha=0.5)
+    ### Current 
+    ax[0,2].plot((RSV.index - datetime(startdate.year, 9, 1))/timedelta(days=1), RSV.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[0,2].set_title('RSV')        
+    ax[0,2].set_xticks(month_ticks)  # Set tick positions
+    ax[0,2].set_xticklabels(months)  # Set month labels
+    ## Close-up
+    ax[1,2].plot(RSV.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[1,2].xaxis.set_major_locator(plt.MaxNLocator(5))
+    ax[1,2].set_xticklabels(ax[1,0].get_xticklabels(), rotation=30, ha='center')
 
     plt.tight_layout()
     #plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
