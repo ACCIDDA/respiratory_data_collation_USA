@@ -1,8 +1,9 @@
 import os
 import pandas as pd
-from datetime import datetime
-from datetime import timedelta    
 import matplotlib.pyplot as plt
+from datetime import datetime, timedelta
+from typing import Tuple
+import matplotlib.dates as mdates
 
 abs_dir = os.path.dirname(__file__)
 collection_datetime_str = datetime.today().strftime('%Y-%m-%d-%H-%M-%S')
@@ -81,30 +82,32 @@ def format_raw_HRD_data(raw_HRD_data):
     mapping_dict = dict(zip(region_fips_mapping["fips_state"], region_fips_mapping["region_name"]))         # build map
     data["name_region"] = data["fips_state"].map(mapping_dict)                                              # append region name
 
+    # Add CDC year and epiweek
+    data[['year', 'MMWR']] = data['Week Ending Date'].apply(lambda x: pd.Series(get_epiweek(x)))
+
     # Retain only continental US, Alaska, Hawaii and Puerto Rico
     data = data[data['abbreviation_state'].isin(state_fips_mapping['abbreviation_state'])]
 
     # Give columns more "code-friendly" names
     data = data.rename(columns={'Week Ending Date': 'date', 'Total COVID-19 Admissions': 'covid_incidence',
                                 'Total Influenza Admissions': 'influenza_incidence', 'Total RSV Admissions': 'RSV_incidence'})
-    
+
     # Sort by date and fips code 
     data = data.sort_values(by=['date', 'fips_state'])
 
     # Re-arrange columns in a logical order
-    interim_HRD_data = data[['date', 'fips_state', 'abbreviation_state', 'name_region', 'covid_incidence', 'influenza_incidence', 'RSV_incidence']]
+    interim_HRD_data = data[['date', 'year', 'MMWR', 'fips_state', 'abbreviation_state', 'name_region', 'covid_incidence', 'influenza_incidence', 'RSV_incidence']]
 
     return interim_HRD_data
 
 
-def visualise_HRD_data(interim_HRD_data, visualisation_length=1.5*365):
+def visualise_HRD_data(interim_HRD_data):
     """
     Make a visualisation of the HRD data and save a copy along with the archived dataset
     """
 
-    # Find current enddate and compute startdate, slice data
-    enddate = interim_HRD_data.date.unique().max()
-    startdate = enddate - timedelta(days=visualisation_length)
+    # Determine start- and enddate of the visualisation & slice the current season's data
+    startdate, enddate = get_current_respiratory_season(date=datetime.today(), switch_month=9)
     data = interim_HRD_data[((startdate < interim_HRD_data['date']) & (interim_HRD_data['date'] <= enddate))]
 
     # Compute US-level COVID-19, Influenza and RSV timeseries
@@ -112,23 +115,44 @@ def visualise_HRD_data(interim_HRD_data, visualisation_length=1.5*365):
     flu = data[['date', 'influenza_incidence']].groupby(by='date').sum()
     RSV = data[['date', 'RSV_incidence']].groupby(by='date').sum()
 
-    fig,ax=plt.subplots(nrows=2, ncols=1, figsize=(8.3, 11.7/5*2))
-    fig.suptitle('Hospital Respiratory Dataset')
-    # Long view
-    ax[0].plot(covid, linewidth=2, color='black', label='COVID-19')
-    ax[0].plot(flu, color='red', linewidth=2, label='Influenza')
-    ax[0].plot(RSV, color='green', linewidth=2, label='RSV')
-    ax[0].set_ylabel('Hospital admissions')
-    ax[0].legend()
+    # Convert date to days since Sep 1
+    covid.index = (covid.index - datetime(startdate.year, 9, 1))/timedelta(days=1)
+    #flu.index = (flu.index - datetime(startdate.year, 9, 1))/timedelta(days=1)
+    RSV.index = (RSV.index - datetime(startdate.year, 9, 1))/timedelta(days=1)
 
-    # Close-up view
-    ax[1].plot(covid.loc[slice(enddate-timedelta(days=120), None)], linewidth=2, color='black')
-    ax[1].plot(flu.loc[slice(enddate-timedelta(days=120), None)], linewidth=2, color='red')
-    ax[1].plot(RSV.loc[slice(enddate-timedelta(days=120), None)], linewidth=2, color='green')
-    ax[1].set_ylabel('Hospital admissions')
+    # Get the historic dataset for influenza
+    historic_flu = pd.read_csv('data/interim/historic_data/hosp-admissions_FluSurvNet_USA_09-24.csv', parse_dates=True)
+    historic_flu['date'] = pd.to_datetime(historic_flu['date'])
+    historic_flu = historic_flu.groupby(['season_start', 'date'])['H_inc'].sum().reset_index()
+
+    # Needed to generate plot
+    months = ["Sep", "Nov", "Jan", "Mar", "May", "Jul", "Sep"]
+    month_ticks = [0, 61, 123, 184, 245, 306, 365]  # Approx days since Sept 1
+
+    fig,ax=plt.subplots(nrows=2, ncols=3, figsize=(11.7, 8.3))
+    fig.suptitle('NHSN Hospital Respiratory Dataset')
+    # Influenza
+    ## Whole-season
+    ### Current 
+    ax[0,0].plot((flu.index - datetime(startdate.year, 9, 1))/timedelta(days=1), flu.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[0,0].set_ylabel('Hospital admissions')
+    ax[0,0].set_title('Influenza')
+    ax[0,0].xaxis.set_major_formatter(mdates.DateFormatter('%b'))
+    ### Historic
+    for season_start in get_past_years(10, startdate.year, exclude=[2020, 2021, 2022]):
+        df = historic_flu[((historic_flu['season_start'] == season_start) & (datetime(season_start, 9, 1) < historic_flu['date']) & (historic_flu['date'] <= datetime(season_start+1, 9, 1)))]
+        ax[0,0].plot((df['date'] - datetime(season_start, 9, 1))/timedelta(days=1), df['H_inc'], color='black', alpha=0.2)
+    ax[0,0].set_xticks(month_ticks)  # Set tick positions
+    ax[0,0].set_xticklabels(months)  # Set month labels
+    ## Close-up
+    ax[1,0].plot(flu.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[1,0].set_ylabel('Hospital admissions')
+    ax[1,0].xaxis.set_major_locator(plt.MaxNLocator(5))
+    ax[1,0].set_xticklabels(ax[1,0].get_xticklabels(), rotation=30, ha='center')
 
     plt.tight_layout()
-    plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
+    #plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
+    plt.show()
     plt.close()
 
     return fig
@@ -171,8 +195,57 @@ def respibot_post(fig, interim_HRD_data):
 
     pass
 
+
+def get_epiweek(date: datetime) -> Tuple[str, str]:
+    """Convert a date string ("YYYY-MM-DD") to CDC epiweek year and week.
+    """
+
+    # Compute Thursday of the same week
+    days_to_thursday = (3 - date.weekday()) % 7
+    thursday = date + timedelta(days=days_to_thursday)
+
+    # Get the epidemiological year (based on Thursday's year)
+    epi_year = thursday.year
+
+    # Compute the first Thursday of the epidemiological year
+    first_thursday = datetime(epi_year, 1, 4) + timedelta(days=(3 - datetime(epi_year, 1, 4).weekday()) % 7)
+
+    # Compute the MMWR week number (difference in weeks from the first Thursday)
+    epi_week = ((thursday - first_thursday).days // 7) + 1
+
+    return epi_year, epi_week
+
+
+def get_current_respiratory_season(date: datetime, switch_month: int) -> Tuple[datetime, datetime]:
+    """
+    Determines the start and end dates for the respiratory season visualisation based on the current date.
+    """
+    year = date.year
+    if date < datetime(year, switch_month, 1):
+        start = datetime(year - 1, switch_month, 1)  # Last year's September 1
+        end = datetime(year, switch_month, 1)        # This year's September 1
+    else:
+        start = datetime(year, switch_month, 1)      # This year's September 1
+        end = datetime(year + 1, switch_month, 1)    # Next year's September 1
+    return start, end
+
+def get_past_years(n, year, exclude=[]):
+    """
+    Returns a list of n past years from (year-1), skipping excluded years.
+    """
+    past_years = []
+    current_year = year - 1  # Start from the previous year
+    while len(past_years) < n:
+        if current_year not in exclude:
+            past_years.append(current_year)
+        current_year -= 1  # Move to the next past year
+    
+    return past_years
+
 # call functions to test them
-df = get_raw_HRD_data()
+# df = get_raw_HRD_data() --> server down
+
+df = pd.read_parquet('data/raw/HRD_archive/ending-2025-01-25_gathered-2025-02-03-21-05-11/HRD_ending-2025-01-25_gathered-2025-02-03-21-05-11.parquet.gzip')
 df = format_raw_HRD_data(df)
 fig = visualise_HRD_data(df)
 respibot_post(fig, df)
