@@ -115,6 +115,9 @@ def visualise_HRD_data(interim_HRD_data):
     startdate, enddate = get_current_respiratory_season(date=datetime.today(), switch_month=9)
     data = interim_HRD_data[((startdate < interim_HRD_data['date']) & (interim_HRD_data['date'] <= enddate))]
 
+    # Update enddate
+    enddate = max(data['date'])
+
     # Compute US-level COVID-19, Influenza and RSV timeseries
     covid = data[['date', 'covid_incidence']].groupby(by='date').sum()
     flu = data[['date', 'influenza_incidence']].groupby(by='date').sum()
@@ -199,8 +202,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[1,2].set_xticklabels(ax[1,0].get_xticklabels(), rotation=30, ha='center')
 
     plt.tight_layout()
-    #plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
-    plt.show()
+    plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
     plt.close()
 
     return fig
@@ -211,12 +213,12 @@ from slack_sdk.errors import SlackApiError
 
 def respibot_post(fig, interim_HRD_data):
     """"
-    Post the visualisation in the JHU #csp-production Slack channel
+    Post the visualisation in the JHU #flepimop-production Slack channel
     """
 
     # Your Slack Bot Token (Keep this secret)
     RESPIBOT_TOKEN = "xoxb-14205825973-8393140127250-0gunwM7AsL5X8n6fRim3zJYi"
-    CHANNEL_ID = "C011YTUBJ7R" #"csp-production"
+    CHANNEL_ID = "C08BGC204B1" #"flepimop-production"
 
     # Derive enddate data
     enddate = interim_HRD_data.date.unique().max()
@@ -291,9 +293,7 @@ def get_past_years(n, year, exclude=[]):
     return past_years
 
 # call functions to test them
-# df = get_raw_HRD_data() --> server down
-
-df = pd.read_parquet('data/raw/HRD_archive/ending-2025-01-25_gathered-2025-02-03-21-05-11/HRD_ending-2025-01-25_gathered-2025-02-03-21-05-11.parquet.gzip')
+df = get_raw_HRD_data()
 df = format_raw_HRD_data(df)
 fig = visualise_HRD_data(df)
 respibot_post(fig, df)
