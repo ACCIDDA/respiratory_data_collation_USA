@@ -20,6 +20,8 @@ Contains an overview of the raw data sources, and the conversion scripts used to
 
 + `hosp-admissions_FluSurvNet_USA_09-24_raw.csv`: Weekly hospital admissions for Influenza in the USA, from 2009-2010 until 2023-2024, based on FluSurvNet. Obtained from Shaun Truelove.
 
++ `2025-01-28_rsvnet_hospitalization.csv`: rsvNet historical data, obtained from Scenario modeling hub's Github. https://github.com/midas-network/rsv-scenario-modeling-hub/blob/main/target-data/2025-02-03_rsvnet_hospitalization.csv 
+
 ## Interim
 
 ### Historic datasets
