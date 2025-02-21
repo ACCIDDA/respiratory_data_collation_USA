@@ -1,27 +1,69 @@
 # Respiratory data collation USA
 
-The aim of this repository is the routine (weekly), automated collection of RSV, Influenza and COVID-19 respiratory incidence data and its transformation into a format compatible with FlepiMoP for forecasting. A secondary aim of this repository is to perform nowcasting or outlier detection on the raw data and making visualisations to enhance the JHU-UNC team's situational awareness during the respiratory season. A third aim is to archive the new data when it comes in, as data is often retrospectively altered by the source, this will allow for more faithfull retrospective analyses. The repository is set up in Python, similar to FlepiMoP. 
+The aim of this repository is the automated weekly collection of RSV, Influenza and COVID-19 respiratory incidence data, their transformation into a format compatible with FlepiMoP for forecasting, as well as their visualisation in the relevant JHU Slack channel to enhance the team's awareness during the respiratory season. The repository is set up in Python, similar to FlepiMoP. 
 
 ## Data sources
 
-+ Influenza & COVID-19 weekly hospitalisation data are provided by NHSN. See: https://healthdata.gov/dataset/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/n3kj-exp9/about_data 
-+ FluSight provides the weekly Influenza data directly on the following repository: https://github.com/cdcepi/FluSight-forecast-hub/blob/main/target-data/target-hospital-admissions.csv
-+ The weekly RSV hospitalisation data is automatically pulled from RSVNet by using `extract_rsv.py` using a GitHub action (live in the .github/workflows folder) on the `HopkinsIDD/rsv-forecast-hub_data` repository. Link to the Github action script: https://github.com/HopkinsIDD/rsv-forecast-hub_data/blob/main/.github/workflows/update-rsv-data.yaml; Link to the data collation script: https://github.com/HopkinsIDD/rsv-forecast-hub_data/blob/main/auxiliary-data/rsv/extract_rsv.py 
++ RSV, Influenza, COVID-19 weekly hospitalisation data are provided by NHSN. See: https://healthdata.gov/dataset/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/n3kj-exp9/about_data 
+
++ These data can be accessed through Delphi API: https://cmu-delphi.github.io/delphi-epidata/api/covidcast-signals/nhsn.html#estimation
+
 + National wastewater surveillance data can be found here: https://www.cdc.gov/nwss/wastewater-surveillance.html. Influenza: https://www.cdc.gov/371ace40-06dd-4b6b-969f-fdf5d7298c1f, COVID-19: https://www.cdc.gov/68b3766d-a829-46ae-be81-c7661ce47080, RSV: https://www.cdc.gov/afc29ed7-349c-4be3-a505-076209f4c3b4 
 
 ## Targets
 
-+ FlepiMoP-compatible data. See `us_data_Flu_2024_R1_allflu_projection.csv` in the `HopkinsIDD/Flu_USA/model_input/<model_name>/` Github repository for an example output fed to FlepiMoP for Influenza in the USA.
-+ Automatic visualisation of all three respiratory diseases, in every state as well as in the USA. Potentially with a Slack plugin.
-+ Outlier detection or nowcasting (see https://package.epinowcast.org/)
++ Automatic visualisation of all three respiratory diseases, along with with a Slack plugin to post to the relevant JHU-IDD channels.
 
-## Installation instructions Delphi API
++ Outlier detection or nowcasting (see https://package.epinowcast.org/ or potentially through Delphi API).
+
++ FlepiMoP-compatible data. See `us_data_Flu_2024_R1_allflu_projection.csv` in the `HopkinsIDD/Flu_USA/model_input/<model_name>/` Github repository for an example output fed to FlepiMoP for Influenza in the USA.
+
+
+## Getting started
+
+1. All dependencies needed are located in the conda environment, defined in `RESP-DATA-COLLATION-ENV.yml`. To install the environment for the first time,
+
+```bash
+conda env create -f RESP-DATA-COLLATION-ENV.yml
+conda activate RESP-DATA-COLLATION
+```
+
+or to update it after adding or removing dependencies,
+
+```bash
+conda activate RESP-DATA-COLLATION
+conda env update -f RESP-DATA-COLLATION-ENV.yml --prune
+```
+
+2. The magic in this repository is automated through a GitHub action, which is located in `~/.github/workflows/automated_data_collection.yml`. It is triggered automatically every Monday morning at 8:30 AM EST but can also be triggered manually through the GitHub website. The workflow steps through the following steps:
+
+a. Activate the conda environment to set up the dependencies accessible through Anaconda
+b. Installs `epidatpy` -- needed to pull data through Delphi API -- using `pip`.
+d. Installs `slack-sdk` -- needed to post into the JHU-IDD Slack channel -- using `pip`
+d. Executes `HRD_data_workflow.py`, which is this repo's most important script. In this script, the raw data is pulled, archived, formatted, visualised and posted in the JHU-IDD Slack channel. Currently, the data is pulled from CDC's website, but this will be swapped to Delphi API.
+e. Makes an appropriately named GitHub branch, commits the new datasets to it and merges it into the repository's main branch.
+
+3. To run `HRD_data_workflow.py` locally, use,
+
+```bash
+conda activate RESP-DATA-COLLATION
+python HRD_data_workflow.py
+```
+
+Note this will trigger Respibot, to prevent this from happening, comment out the call to `respibot_post` or add a breakpoint using,
+
+```python
+import sys
+sys.exit()
+```
+
+## Using Delphi API
 
 1. Install the anaconda environment by running `conda env create -f RESP-DATA-COLLATION-ENV.yml`. Activate the environment using the command `conda activate `RESP-DATA-COLLATION`. Activating the conda environment automatically sets the environment variable `DELPHI_EPIDATA_KEY`, which is needed to pull the data.
 2. Install `epidatpy` by Delphi Group per the [installation instructions](https://cmu-delphi.github.io/epidatpy/). For now, run the command `pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"` inside the `RESP-DATA-COLLATION` conda environment (installs `epidatpy` in the folder `src/epidatpy` in the working directory); installation through pyPI will be made available soon. 
 3. An example pull of the NHSN dataset through the Delphi API is provided in `trout-delphi-api.py`.
 
-## Instructions on the use of RespiBot
+## Using RespiBot
 
 1. Install Slack SDK: `pip install slack-sdk`
 2. Open Slack API to access the apps installed in HopkinsIDD: https://app.slack.com/apps-manage/T0E61Q9UM/integrations/installed 
