@@ -1,13 +1,29 @@
-import os
+"""
+This script contains the calibration of an influenza model to the 2017-2018 surveillance data
+"""
+
+__author__      = "Tijs Alleman, ..."
+
+##################
+## Dependencies ##
+##################
+
+import os, io
 import numpy as np
 import pandas as pd
+from typing import Tuple
+from slack_sdk import WebClient
 import matplotlib.pyplot as plt
 from datetime import datetime, timedelta
-from typing import Tuple
-import matplotlib.dates as mdates
+from slack_sdk.errors import SlackApiError
 
+# Define relevant global  variables
 abs_dir = os.path.dirname(__file__)
 collection_datetime_str = datetime.today().strftime('%Y-%m-%d-%H-%M-%S')
+
+####################
+## Main Functions ##
+####################
 
 def get_raw_HRD_data():
     """
@@ -207,10 +223,6 @@ def visualise_HRD_data(interim_HRD_data):
 
     return fig
 
-import io
-from slack_sdk import WebClient
-from slack_sdk.errors import SlackApiError
-
 def respibot_post(fig, interim_HRD_data):
     """"
     Post the visualisation in the JHU #flepimop-production Slack channel
@@ -245,6 +257,9 @@ def respibot_post(fig, interim_HRD_data):
 
     pass
 
+######################
+## Helper Functions ##
+######################
 
 def get_epiweek(date: datetime) -> Tuple[str, str]:
     """Convert a date string ("YYYY-MM-DD") to CDC epiweek year and week.
@@ -292,7 +307,10 @@ def get_past_years(n, year, exclude=[]):
     
     return past_years
 
-# call functions to test them
+######################
+## Trigger workflow ##
+######################
+
 df = get_raw_HRD_data()
 df = format_raw_HRD_data(df)
 fig = visualise_HRD_data(df)
