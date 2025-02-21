@@ -2,6 +2,16 @@
 
 The aim of this repository is the automated weekly collection of RSV, Influenza and COVID-19 respiratory incidence data, their transformation into a format compatible with FlepiMoP for forecasting, as well as their visualisation in the relevant JHU Slack channel to enhance the team's awareness during the respiratory season. The repository is set up in Python, similar to FlepiMoP. 
 
+
+## Aims
+
++ Automatic visualisation of all three respiratory diseases, along with with a Slack plugin to post to the relevant JHU-IDD channels.
+
++ Outlier detection or nowcasting (see https://package.epinowcast.org/ or potentially through Delphi API).
+
++ FlepiMoP-compatible data. See `us_data_Flu_2024_R1_allflu_projection.csv` in the `HopkinsIDD/Flu_USA/model_input/<model_name>/` Github repository for an example output fed to FlepiMoP for Influenza in the USA.
+
+
 ## Data sources
 
 + RSV, Influenza, COVID-19 weekly hospitalisation data are provided by NHSN. See: https://healthdata.gov/dataset/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/n3kj-exp9/about_data 
@@ -9,14 +19,6 @@ The aim of this repository is the automated weekly collection of RSV, Influenza 
 + These data can be accessed through Delphi API: https://cmu-delphi.github.io/delphi-epidata/api/covidcast-signals/nhsn.html#estimation
 
 + National wastewater surveillance data can be found here: https://www.cdc.gov/nwss/wastewater-surveillance.html. Influenza: https://www.cdc.gov/371ace40-06dd-4b6b-969f-fdf5d7298c1f, COVID-19: https://www.cdc.gov/68b3766d-a829-46ae-be81-c7661ce47080, RSV: https://www.cdc.gov/afc29ed7-349c-4be3-a505-076209f4c3b4 
-
-## Targets
-
-+ Automatic visualisation of all three respiratory diseases, along with with a Slack plugin to post to the relevant JHU-IDD channels.
-
-+ Outlier detection or nowcasting (see https://package.epinowcast.org/ or potentially through Delphi API).
-
-+ FlepiMoP-compatible data. See `us_data_Flu_2024_R1_allflu_projection.csv` in the `HopkinsIDD/Flu_USA/model_input/<model_name>/` Github repository for an example output fed to FlepiMoP for Influenza in the USA.
 
 
 ## Getting started
@@ -37,11 +39,16 @@ conda env update -f RESP-DATA-COLLATION-ENV.yml --prune
 
 2. The magic in this repository is automated through a GitHub action, which is located in `~/.github/workflows/automated_data_collection.yml`. It is triggered automatically every Monday morning at 8:30 AM EST but can also be triggered manually through the GitHub website. The workflow steps through the following steps:
 
-a. Activate the conda environment to set up the dependencies accessible through Anaconda
-b. Installs `epidatpy` -- needed to pull data through Delphi API -- using `pip`.
-d. Installs `slack-sdk` -- needed to post into the JHU-IDD Slack channel -- using `pip`
-d. Executes `HRD_data_workflow.py`, which is this repo's most important script. In this script, the raw data is pulled, archived, formatted, visualised and posted in the JHU-IDD Slack channel. Currently, the data is pulled from CDC's website, but this will be swapped to Delphi API.
-e. Makes an appropriately named GitHub branch, commits the new datasets to it and merges it into the repository's main branch.
+- Activate the conda environment to set up the dependencies accessible through Anaconda
+
+- Installs `epidatpy` -- needed to pull data through Delphi API -- using `pip`.
+
+- Installs `slack-sdk` -- needed to post into the JHU-IDD Slack channel -- using `pip`
+
+- Executes `HRD_data_workflow.py`, which is this repo's most important script. In this script, the raw data is pulled, archived, formatted, visualised and posted in the JHU-IDD Slack channel. Currently, the data is pulled from CDC's website, but this will be swapped to Delphi API.
+
+- Makes an appropriately named GitHub branch, commits the new datasets to it and merges it into the repository's main branch.
+
 
 3. To run `HRD_data_workflow.py` locally, use,
 
@@ -50,7 +57,7 @@ conda activate RESP-DATA-COLLATION
 python HRD_data_workflow.py
 ```
 
-Note this will trigger Respibot, to prevent this from happening, comment out the call to `respibot_post` or add a breakpoint using,
+Note this will trigger Respibot, to prevent this from happening, comment out the call to `respibot_post` or add a breakpoint to the code using,
 
 ```python
 import sys
