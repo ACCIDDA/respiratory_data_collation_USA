@@ -2,7 +2,7 @@
 This script contains the calibration of an influenza model to the 2017-2018 surveillance data
 """
 
-__author__      = "Tijs Alleman, ..."
+__author__      = "Tijs Alleman, Clif McKee"
 
 ##################
 ## Dependencies ##
@@ -61,7 +61,6 @@ def get_raw_HRD_data():
 
     return data
 
-
 def format_raw_HRD_data(raw_HRD_data):
     """
     A function converting the raw Hospital Respiratory Data (HRD) into a more enjoyable intermediate for visualisation and conversion into FlepiMoP input
@@ -117,6 +116,31 @@ def format_raw_HRD_data(raw_HRD_data):
 
     return interim_HRD_data
 
+def get_current_respiratory_season(date: datetime, switch_month: int) -> Tuple[datetime, datetime]:
+    """
+    Determines the start and end dates for the respiratory season visualisation based on the current date.
+    """
+    year = date.year
+    if date < datetime(year, switch_month, 1):
+        start = datetime(year - 1, switch_month, 1)  # Last year's September 1
+        end = datetime(year, switch_month, 1)        # This year's September 1
+    else:
+        start = datetime(year, switch_month, 1)      # This year's September 1
+        end = datetime(year + 1, switch_month, 1)    # Next year's September 1
+    return start, end
+
+def get_past_years(n, year, exclude=[]):
+    """
+    Returns a list of n past years from (year-1), skipping excluded years.
+    """
+    past_years = []
+    current_year = year - 1  # Start from the previous year
+    while len(past_years) < n:
+        if current_year not in exclude:
+            past_years.append(current_year)
+        current_year -= 1  # Move to the next past year
+    
+    return past_years
 
 def visualise_HRD_data(interim_HRD_data):
     """
@@ -154,7 +178,7 @@ def visualise_HRD_data(interim_HRD_data):
     month_ticks = [0, 61, 123, 184, 245, 306, 365]  # Approx days since Sept 1
 
     # Visualise
-    fig,ax=plt.subplots(nrows=2, ncols=3, figsize=(11.7, 8.3))
+    fig,ax=plt.subplots(nrows=3, ncols=3, figsize=(11.7, 11.7))
     fig.suptitle('NHSN Hospital Respiratory Dataset')
 
     # Influenza
@@ -169,14 +193,19 @@ def visualise_HRD_data(interim_HRD_data):
     ax[0,0].plot((flu.index - datetime(startdate.year, 9, 1))/timedelta(days=1), flu.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[0,0].set_ylabel('Hospital admissions')
     ax[0,0].set_title('Influenza')
-
     ax[0,0].set_xticks(month_ticks)  # Set tick positions
     ax[0,0].set_xticklabels(months)  # Set month labels
+    ### Current (log10 scale)
+    ax[1,0].plot((flu.index - datetime(startdate.year, 9, 1))/timedelta(days=1), flu.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[1,0].set_yscale('log', base=10)
+    ax[1,0].set_ylabel('Log10 hospital admissions')
+    ax[1,0].set_xticks(month_ticks)  # Set tick positions
+    ax[1,0].set_xticklabels(months)  # Set month labels
     ## Close-up
-    ax[1,0].plot(flu.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
-    ax[1,0].set_ylabel('Hospital admissions')
-    ax[1,0].xaxis.set_major_locator(plt.MaxNLocator(5))
-    ax[1,0].set_xticklabels(ax[1,0].get_xticklabels(), rotation=30, ha='center')
+    ax[2,0].plot(flu.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,0].set_ylabel('Hospital admissions')
+    ax[2,0].xaxis.set_major_locator(plt.MaxNLocator(5))
+    ax[2,0].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
 
     # COVID-19
     ## Whole-season
@@ -190,13 +219,18 @@ def visualise_HRD_data(interim_HRD_data):
         ax[0,1].plot(df, color=color, alpha=0.5)
     ### Current 
     ax[0,1].plot((covid.index - datetime(startdate.year, 9, 1))/timedelta(days=1), covid.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
-    ax[0,1].set_title('COVID-19')    
+    ax[0,1].set_title('COVID-19')
     ax[0,1].set_xticks(month_ticks)  # Set tick positions
     ax[0,1].set_xticklabels(months)  # Set month labels    
+    ### Current (log10 scale)
+    ax[1,1].plot((covid.index - datetime(startdate.year, 9, 1))/timedelta(days=1), covid.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[1,1].set_yscale('log', base=10)
+    ax[1,1].set_xticks(month_ticks)  # Set tick positions
+    ax[1,1].set_xticklabels(months)  # Set month labels   
     ## Close-up
-    ax[1,1].plot(covid.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
-    ax[1,1].xaxis.set_major_locator(plt.MaxNLocator(5))
-    ax[1,1].set_xticklabels(ax[1,0].get_xticklabels(), rotation=30, ha='center')
+    ax[2,1].plot(covid.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,1].xaxis.set_major_locator(plt.MaxNLocator(5))
+    ax[2,1].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
 
     # RSV
     ## Whole-season
@@ -209,13 +243,18 @@ def visualise_HRD_data(interim_HRD_data):
         ax[0,2].plot(df, color=color, alpha=0.5)
     ### Current 
     ax[0,2].plot((RSV.index - datetime(startdate.year, 9, 1))/timedelta(days=1), RSV.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
-    ax[0,2].set_title('RSV')        
+    ax[0,2].set_title('RSV')
     ax[0,2].set_xticks(month_ticks)  # Set tick positions
     ax[0,2].set_xticklabels(months)  # Set month labels
+    ### Current (log10 scale)
+    ax[1,2].plot((RSV.index - datetime(startdate.year, 9, 1))/timedelta(days=1), RSV.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[1,2].set_yscale('log', base=10)
+    ax[1,2].set_xticks(month_ticks)  # Set tick positions
+    ax[1,2].set_xticklabels(months)  # Set month labels
     ## Close-up
-    ax[1,2].plot(RSV.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
-    ax[1,2].xaxis.set_major_locator(plt.MaxNLocator(5))
-    ax[1,2].set_xticklabels(ax[1,0].get_xticklabels(), rotation=30, ha='center')
+    ax[2,2].plot(RSV.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,2].xaxis.set_major_locator(plt.MaxNLocator(5))
+    ax[2,2].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
 
     plt.tight_layout()
     plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
@@ -253,7 +292,7 @@ def respibot_post(fig, interim_HRD_data):
         )
         print("File uploaded successfully:", response["file"]["permalink"])
     except SlackApiError as e:
-        print(f"Error uploading file: {e.response['error']}")
+        print("Error uploading file: {e.response['error']}")
 
     pass
 
@@ -279,33 +318,6 @@ def get_epiweek(date: datetime) -> Tuple[str, str]:
     epi_week = ((thursday - first_thursday).days // 7) + 1
 
     return epi_year, epi_week
-
-
-def get_current_respiratory_season(date: datetime, switch_month: int) -> Tuple[datetime, datetime]:
-    """
-    Determines the start and end dates for the respiratory season visualisation based on the current date.
-    """
-    year = date.year
-    if date < datetime(year, switch_month, 1):
-        start = datetime(year - 1, switch_month, 1)  # Last year's September 1
-        end = datetime(year, switch_month, 1)        # This year's September 1
-    else:
-        start = datetime(year, switch_month, 1)      # This year's September 1
-        end = datetime(year + 1, switch_month, 1)    # Next year's September 1
-    return start, end
-
-def get_past_years(n, year, exclude=[]):
-    """
-    Returns a list of n past years from (year-1), skipping excluded years.
-    """
-    past_years = []
-    current_year = year - 1  # Start from the previous year
-    while len(past_years) < n:
-        if current_year not in exclude:
-            past_years.append(current_year)
-        current_year -= 1  # Move to the next past year
-    
-    return past_years
 
 ######################
 ## Trigger workflow ##
