@@ -9,7 +9,7 @@ on:
 # |  |  |  |  |
 # *  *  *  *  *  command to be executed
   schedule:
-    - cron: '30 14 * * *' # Runs every Monday at 8:30 AM EST
+    - cron: '30 12 * * 1' # Runs every Monday at 8:30 AM EDT (12:30 PM UTC)
   workflow_dispatch:      # Allows manual triggering
 
 permissions:
