@@ -1,8 +1,15 @@
 name: Automatically collect and archive NHSN HRD dataset
 
 on:
+# +---------------- minute (0 - 59)
+# |  +------------- hour (0 - 23)
+# |  |  +---------- day of month (1 - 31)
+# |  |  |  +------- month (1 - 12)
+# |  |  |  |  +---- day of week (0 - 6) (Sunday=0 or 7)
+# |  |  |  |  |
+# *  *  *  *  *  command to be executed
   schedule:
-    - cron: '30 13 * * 1' # Runs every Monday at 8:30 AM EST
+    - cron: '5 * * * *' # Runs every Monday at 8:30 AM EST
   workflow_dispatch:      # Allows manual triggering
 
 permissions:
