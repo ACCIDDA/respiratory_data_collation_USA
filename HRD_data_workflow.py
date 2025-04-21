@@ -9,6 +9,7 @@ __author__      = "Tijs Alleman, Clif McKee"
 ##################
 
 import os, io
+import math
 import numpy as np
 import pandas as pd
 from typing import Tuple
@@ -147,6 +148,10 @@ def visualise_HRD_data(interim_HRD_data):
     Make a visualisation of the HRD data and save a copy along with the archived dataset
     """
 
+    # All years of data
+    data_years = {2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023}
+    len_years = len(data_years)
+
     # Colormap for shading historic datasets
     cmap = plt.get_cmap('turbo')
     norm = plt.Normalize(vmin=0, vmax=1)
@@ -185,11 +190,11 @@ def visualise_HRD_data(interim_HRD_data):
     # Influenza
     ## Whole-season
     ### Historic
-    n_years = 9
-    for season_start, alpha in zip(get_past_years(n_years, startdate.year, exclude=[2020, 2021]), np.linspace(0.2, 1, n_years)):
+    n_years_i = 9
+    for season_start, alpha, ls in zip(get_past_years(n_years_i, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_i], (['solid', 'dashed'] * math.ceil(n_years_i/2))[:n_years_i]):
         df = historic_flu[((historic_flu['season_start'] == season_start) & (datetime(season_start, 9, 1) < historic_flu['date']) & (historic_flu['date'] <= datetime(season_start+1, 9, 1)))]
         color = cmap(norm(alpha))
-        ax[0,0].plot((df['date'] - datetime(season_start, 9, 1))/timedelta(days=1), df['H_inc'], color=color, alpha=0.6, label=season_start)
+        ax[0,0].plot((df['date'] - datetime(season_start, 9, 1))/timedelta(days=1), df['H_inc'], color=color, linestyle=ls, alpha=0.6, label=season_start)
     ### Current 
     ax[0,0].plot((flu.index - datetime(startdate.year, 9, 1))/timedelta(days=1), flu.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[0,0].set_ylabel('Hospital admissions')
@@ -213,12 +218,12 @@ def visualise_HRD_data(interim_HRD_data):
     ## Whole-season
     ### Historic
     historic_covid = interim_HRD_data[['date', 'covid_incidence']].groupby(by='date').sum()
-    n_years=2
-    for season_start, alpha in zip(get_past_years(n_years, startdate.year, exclude=[2020, 2021]), np.linspace(0.2, 1, n_years)):
+    n_years_c=2
+    for season_start, alpha, ls in zip(get_past_years(n_years_c, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_c], (['solid', 'dashed'] * math.ceil(n_years_c/2))[:n_years_c]):
         df = historic_covid.loc[slice(datetime(season_start, 9, 1), datetime(season_start+1, 9, 1))]
         df.index = (df.index - datetime(season_start, 9, 1))/timedelta(days=1)
         color = cmap(norm(alpha))
-        ax[0,1].plot(df, color=color, alpha=0.6, label=season_start)
+        ax[0,1].plot(df, color=color, linestyle=ls, alpha=0.6, label=season_start)
     ### Current 
     ax[0,1].plot((covid.index - datetime(startdate.year, 9, 1))/timedelta(days=1), covid.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[0,1].set_title('COVID-19')
@@ -238,12 +243,12 @@ def visualise_HRD_data(interim_HRD_data):
     # RSV
     ## Whole-season
     ### Historic
-    n_years=4
-    for season_start, alpha in zip(get_past_years(n_years, startdate.year, exclude=[2020, 2021]), np.linspace(0.2, 1, n_years)):
+    n_years_r=4
+    for season_start, alpha, ls in zip(get_past_years(n_years_r, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_r], (['solid', 'dashed'] * math.ceil(n_years_r/2))[:n_years_r]):
         df = historic_RSV.loc[slice(datetime(season_start, 9, 1), datetime(season_start+1, 9, 1))]
         df.index = (df.index - datetime(season_start, 9, 1))/timedelta(days=1)
         color = cmap(norm(alpha))
-        ax[0,2].plot(df, color=color, alpha=0.6, label=season_start)
+        ax[0,2].plot(df, color=color, linestyle=ls, alpha=0.6, label=season_start)
     ### Current 
     ax[0,2].plot((RSV.index - datetime(startdate.year, 9, 1))/timedelta(days=1), RSV.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[0,2].set_title('RSV')
