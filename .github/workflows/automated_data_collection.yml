@@ -9,7 +9,7 @@ on:
 # |  |  |  |  |
 # *  *  *  *  *  command to be executed
   schedule:
-    - cron: '5 * * * *' # Runs every Monday at 8:30 AM EST
+    - cron: '30 12 * * 1' # Runs every Monday at 8:30 AM EDT (12:30 PM UTC)
   workflow_dispatch:      # Allows manual triggering
 
 permissions:
@@ -39,9 +39,6 @@ jobs:
 
           # install epidatpy
           pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"
-
-          # install the Slack SDK
-          pip install slack-sdk==3.34.0
 
           # collect the data
           python HRD_data_workflow.py
