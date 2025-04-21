@@ -40,9 +40,6 @@ jobs:
           # install epidatpy
           pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"
 
-          # install the Slack SDK
-          pip install slack-sdk==3.34.0
-
           # collect the data
           python HRD_data_workflow.py
           
