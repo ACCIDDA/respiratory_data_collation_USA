@@ -193,8 +193,10 @@ def visualise_HRD_data(interim_HRD_data):
     n_years_i = 9
     for season_start, alpha, ls in zip(get_past_years(n_years_i, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_i], (['solid', 'dashed'] * math.ceil(n_years_i/2))[:n_years_i]):
         df = historic_flu[((historic_flu['season_start'] == season_start) & (datetime(season_start, 9, 1) < historic_flu['date']) & (historic_flu['date'] <= datetime(season_start+1, 9, 1)))]
+        df_log = df.query('H_inc > 0')
         color = cmap(norm(alpha))
         ax[0,0].plot((df['date'] - datetime(season_start, 9, 1))/timedelta(days=1), df['H_inc'], color=color, linestyle=ls, alpha=0.6, label=season_start)
+        ax[1,0].plot((df_log['date'] - datetime(season_start, 9, 1))/timedelta(days=1), df_log['H_inc'], color=color, linestyle=ls, alpha=0.6, label=season_start)
     ### Current 
     ax[0,0].plot((flu.index - datetime(startdate.year, 9, 1))/timedelta(days=1), flu.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[0,0].set_ylabel('Hospital admissions')
@@ -208,6 +210,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[1,0].set_ylabel('Log10 hospital admissions')
     ax[1,0].set_xticks(month_ticks)  # Set tick positions
     ax[1,0].set_xticklabels(months)  # Set month labels
+    ax[1,0].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
     ## Close-up
     ax[2,0].plot(flu.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,0].set_ylabel('Hospital admissions')
@@ -222,8 +225,10 @@ def visualise_HRD_data(interim_HRD_data):
     for season_start, alpha, ls in zip(get_past_years(n_years_c, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_c], (['solid', 'dashed'] * math.ceil(n_years_c/2))[:n_years_c]):
         df = historic_covid.loc[slice(datetime(season_start, 9, 1), datetime(season_start+1, 9, 1))]
         df.index = (df.index - datetime(season_start, 9, 1))/timedelta(days=1)
+        df_log = df.query('covid_incidence > 0')
         color = cmap(norm(alpha))
         ax[0,1].plot(df, color=color, linestyle=ls, alpha=0.6, label=season_start)
+        ax[1,1].plot(df_log, color=color, linestyle=ls, alpha=0.6, label=season_start)
     ### Current 
     ax[0,1].plot((covid.index - datetime(startdate.year, 9, 1))/timedelta(days=1), covid.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[0,1].set_title('COVID-19')
@@ -234,7 +239,8 @@ def visualise_HRD_data(interim_HRD_data):
     ax[1,1].plot((covid.index - datetime(startdate.year, 9, 1))/timedelta(days=1), covid.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[1,1].set_yscale('log', base=10)
     ax[1,1].set_xticks(month_ticks)  # Set tick positions
-    ax[1,1].set_xticklabels(months)  # Set month labels   
+    ax[1,1].set_xticklabels(months)  # Set month labels
+    ax[1,1].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
     ## Close-up
     ax[2,1].plot(covid.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,1].xaxis.set_major_locator(plt.MaxNLocator(5))
@@ -247,8 +253,10 @@ def visualise_HRD_data(interim_HRD_data):
     for season_start, alpha, ls in zip(get_past_years(n_years_r, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_r], (['solid', 'dashed'] * math.ceil(n_years_r/2))[:n_years_r]):
         df = historic_RSV.loc[slice(datetime(season_start, 9, 1), datetime(season_start+1, 9, 1))]
         df.index = (df.index - datetime(season_start, 9, 1))/timedelta(days=1)
+        df_log = df.query('value > 0')
         color = cmap(norm(alpha))
         ax[0,2].plot(df, color=color, linestyle=ls, alpha=0.6, label=season_start)
+        ax[1,2].plot(df_log, color=color, linestyle=ls, alpha=0.6, label=season_start)
     ### Current 
     ax[0,2].plot((RSV.index - datetime(startdate.year, 9, 1))/timedelta(days=1), RSV.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[0,2].set_title('RSV')
@@ -260,6 +268,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[1,2].set_yscale('log', base=10)
     ax[1,2].set_xticks(month_ticks)  # Set tick positions
     ax[1,2].set_xticklabels(months)  # Set month labels
+    ax[1,2].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
     ## Close-up
     ax[2,2].plot(RSV.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,2].xaxis.set_major_locator(plt.MaxNLocator(5))
