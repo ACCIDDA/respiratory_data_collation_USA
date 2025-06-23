@@ -2,10 +2,14 @@ import os
 from datetime import datetime
 import matplotlib.pyplot as plt
 from epidatpy import EpiDataContext, EpiRange
+from dotenv import load_dotenv
 
 # Before running: Install `epidatpy` by Delphi Group per the [installation instructions](https://cmu-delphi.github.io/epidatpy/).
 # For now, run the command `pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"` inside the `RESP-DATA-COLLATION` conda environment
 # (installs `epidatpy` in the folder `src/epidatpy` in the working 
+
+# load API key
+load_dotenv()
 
 # get epidata through the Delphi API
 epidata = EpiDataContext()

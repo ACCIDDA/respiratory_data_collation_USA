@@ -8,5 +8,3 @@ dependencies:
   - matplotlib
   - fastparquet
   - slack-sdk=3.34.0
-variables:
-  DELPHI_EPIDATA_KEY: e4cd912a31fb4 # get one here: https://cmu-delphi.github.io/epidatpy/
