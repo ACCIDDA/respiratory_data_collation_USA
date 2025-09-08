@@ -158,6 +158,8 @@ def visualise_HRD_data(interim_HRD_data):
 
     # Determine start- and enddate of the visualisation & slice the current season's data
     startdate, enddate = get_current_respiratory_season(date=datetime.today(), switch_month=9)
+    # startdate, enddate = get_current_respiratory_season(date=datetime(2025, 8, 31, 0, 0, 0, 0), switch_month=9)
+    
     data = interim_HRD_data[((startdate < interim_HRD_data['date']) & (interim_HRD_data['date'] <= enddate))]
 
     # Update enddate
