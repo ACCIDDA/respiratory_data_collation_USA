@@ -149,7 +149,7 @@ def visualise_HRD_data(interim_HRD_data):
     """
 
     # All years of data
-    data_years = {2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023}
+    data_years = {2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024}
     len_years = len(data_years)
 
     # Colormap for shading historic datasets
@@ -158,8 +158,6 @@ def visualise_HRD_data(interim_HRD_data):
 
     # Determine start- and enddate of the visualisation & slice the current season's data
     startdate, enddate = get_current_respiratory_season(date=datetime.today(), switch_month=9)
-    # startdate, enddate = get_current_respiratory_season(date=datetime(2025, 8, 31, 0, 0, 0, 0), switch_month=9)
-    
     data = interim_HRD_data[((startdate < interim_HRD_data['date']) & (interim_HRD_data['date'] <= enddate))]
 
     # Update enddate
@@ -170,15 +168,43 @@ def visualise_HRD_data(interim_HRD_data):
     flu = data[['date', 'influenza_incidence']].groupby(by='date').sum()
     RSV = data[['date', 'RSV_incidence']].groupby(by='date').sum()
 
+    # # Pull previous season data from NHSN
+    # data_archive = interim_HRD_data[(('2022-09-01' < interim_HRD_data['date']) & (interim_HRD_data['date'] <= '2025-08-31'))]
+    # data_archive.to_csv("data/raw/historic_data/data_archive_22_25.csv")
+    # covid_archive = data_archive[['date', 'covid_incidence']].groupby(by='date').sum()
+    # covid_archive.to_csv("data/raw/historic_data/covid_archive_22_25.csv")
+    # flu_archive = data_archive[['date', 'influenza_incidence']].groupby(by='date').sum()
+    # flu_archive.to_csv("data/raw/historic_data/flu_archive_22_25.csv")
+    # rsv_archive = data_archive[['date', 'RSV_incidence']].groupby(by='date').sum()
+    # rsv_archive.to_csv("data/raw/historic_data/rsv_archive_22_25.csv")
+
+    # Pull last 60 days from NHSN
+    last60 = interim_HRD_data[((datetime.today()-timedelta(days=60) < interim_HRD_data['date']) & (interim_HRD_data['date'] <= datetime.today()))]
+    # last60.to_csv("last60.csv")
+    covid_last60 = last60[['date', 'covid_incidence']].groupby(by='date').sum()
+    # covid_last60.to_csv("covid_last60.csv")
+    flu_last60 = last60[['date', 'influenza_incidence']].groupby(by='date').sum()
+    # flu_last60.to_csv("flu_last60.csv")
+    rsv_last60 = last60[['date', 'RSV_incidence']].groupby(by='date').sum()
+    # rsv_last60.to_csv("rsv_last60.csv")
+
     # Get the historic dataset for influenza
-    historic_flu = pd.read_csv('data/interim/historic_data/hosp-admissions_FluSurvNet_USA_09-24.csv', parse_dates=True)
+    historic_flu = pd.read_csv('data/raw/historic_data/2025-09-15_updated_historic_flu.csv', parse_dates=True)
     historic_flu['date'] = pd.to_datetime(historic_flu['date'])
     historic_flu = historic_flu.groupby(['season_start', 'date'])['H_inc'].sum().reset_index()
+    # historic_flu.to_csv("historic_flu.csv")
 
     # Get the historic dataset for RSV
-    historic_RSV = pd.read_csv('data/raw/historic_data/2025-01-28_rsvnet_hospitalization.csv', parse_dates=True)
-    historic_RSV['date'] = pd.to_datetime(historic_RSV['date'])
-    historic_RSV = historic_RSV[((historic_RSV['location'] == 'US') & (historic_RSV['target'] == 'inc hosp') & (historic_RSV['age_group'] == '0-130'))][['date', 'value']].dropna().set_index('date').sort_index()
+    historic_RSV1 = pd.read_csv('data/raw/historic_data/2025-09-15_updated_historic_rsv_RSV-NET.csv', parse_dates=True)
+    historic_RSV1['date'] = pd.to_datetime(historic_RSV1['date'])
+    historic_RSV1 = historic_RSV1[((historic_RSV1['location'] == 'US') & (historic_RSV1['target'] == 'inc hosp') & (historic_RSV1['age_group'] == '0-130'))][['date', 'value']].dropna().set_index('date').sort_index()
+
+    historic_RSV2 = pd.DataFrame(pd.read_csv('data/raw/historic_data/2025-09-15_updated_historic_rsv_NHSN.csv', parse_dates=True))
+    historic_RSV2['date'] = pd.to_datetime(historic_RSV2['date'])
+    historic_RSV2 = historic_RSV2.groupby(['date'])['value'].sum().reset_index().set_index('date').sort_index()
+    
+    historic_RSV = pd.concat([historic_RSV1, historic_RSV2]).sort_index()
+    # historic_RSV.to_csv("historic_rsv.csv")
 
     # Needed to generate plot
     months = ["Sep", "Nov", "Jan", "Mar", "May", "Jul", "Sep"]
@@ -192,7 +218,7 @@ def visualise_HRD_data(interim_HRD_data):
     # Influenza
     ## Whole-season
     ### Historic
-    n_years_i = 9
+    n_years_i = 10
     for season_start, alpha, ls in zip(get_past_years(n_years_i, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_i], (['solid', 'dashed'] * math.ceil(n_years_i/2))[:n_years_i]):
         df = historic_flu[((historic_flu['season_start'] == season_start) & (datetime(season_start, 9, 1) < historic_flu['date']) & (historic_flu['date'] <= datetime(season_start+1, 9, 1)))]
         df_log = df.query('H_inc > 0')
@@ -214,7 +240,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[1,0].set_xticklabels(months)  # Set month labels
     ax[1,0].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
     ## Close-up
-    ax[2,0].plot(flu.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,0].plot(flu_last60, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,0].set_ylabel('Hospital admissions')
     ax[2,0].xaxis.set_major_locator(plt.MaxNLocator(5))
     ax[2,0].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
@@ -223,7 +249,8 @@ def visualise_HRD_data(interim_HRD_data):
     ## Whole-season
     ### Historic
     historic_covid = interim_HRD_data[['date', 'covid_incidence']].groupby(by='date').sum()
-    n_years_c=2
+    # historic_covid.to_csv("historic_covid.csv")
+    n_years_c = 3
     for season_start, alpha, ls in zip(get_past_years(n_years_c, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_c], (['solid', 'dashed'] * math.ceil(n_years_c/2))[:n_years_c]):
         df = historic_covid.loc[slice(datetime(season_start, 9, 1), datetime(season_start+1, 9, 1))]
         df.index = (df.index - datetime(season_start, 9, 1))/timedelta(days=1)
@@ -244,14 +271,14 @@ def visualise_HRD_data(interim_HRD_data):
     ax[1,1].set_xticklabels(months)  # Set month labels
     ax[1,1].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
     ## Close-up
-    ax[2,1].plot(covid.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,1].plot(covid_last60, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,1].xaxis.set_major_locator(plt.MaxNLocator(5))
     ax[2,1].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
 
     # RSV
     ## Whole-season
     ### Historic
-    n_years_r=4
+    n_years_r = 5
     for season_start, alpha, ls in zip(get_past_years(n_years_r, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_r], (['solid', 'dashed'] * math.ceil(n_years_r/2))[:n_years_r]):
         df = historic_RSV.loc[slice(datetime(season_start, 9, 1), datetime(season_start+1, 9, 1))]
         df.index = (df.index - datetime(season_start, 9, 1))/timedelta(days=1)
@@ -272,7 +299,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[1,2].set_xticklabels(months)  # Set month labels
     ax[1,2].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
     ## Close-up
-    ax[2,2].plot(RSV.loc[slice(datetime.today()-timedelta(days=60),None)], color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,2].plot(rsv_last60, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,2].xaxis.set_major_locator(plt.MaxNLocator(5))
     ax[2,2].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
 
