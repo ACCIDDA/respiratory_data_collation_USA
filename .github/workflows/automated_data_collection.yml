@@ -9,6 +9,7 @@ name: Automatically collect and archive NHSN HRD dataset
 # |  |  |  |  |
 # *  *  *  *  *  command to be executed
 #   schedule:
+#     - cron: '30 12 * * 1' # Runs every Monday at 8:30 AM Eastern time (12:30 PM UTC)
 #     - cron: '30 12 31 2 1' # Turn off workflow (sets to run on nonexistent date, February 31)
 #   workflow_dispatch:      # Allows manual triggering
 
