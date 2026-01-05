@@ -310,6 +310,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[2,0].plot(lag2_flu_last60, color='lightgray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,0].plot(lag1_flu_last60, color='gray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,0].plot(flu_last60, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,0].axvline(x=datetime.today(), color='orange', linestyle='dashed')
     ax[2,0].annotate(f'{lag2_flu_adj['flu_ratio'].iloc[-1]*100:.1f}%',
             xy=(lag2_flu_last60.index[-1], lag2_flu_last60.iloc[-1]),
             xytext=(lag2_flu_last60.index[-1] + timedelta(days=2), lag2_flu_last60.iloc[-1]),
@@ -353,6 +354,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[2,1].plot(lag2_covid_last60, color='lightgray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,1].plot(lag1_covid_last60, color='gray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,1].plot(covid_last60, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,1].axvline(x=datetime.today(), color='orange', linestyle='dashed')
     ax[2,1].annotate(f'{lag2_covid_adj['covid_ratio'].iloc[-1]*100:.1f}%',
             xy=(lag2_covid_last60.index[-1], lag2_covid_last60.iloc[-1]),
             xytext=(lag2_covid_last60.index[-1] + timedelta(days=2), lag2_covid_last60.iloc[-1]),
@@ -393,6 +395,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[2,2].plot(lag2_rsv_last60, color='lightgray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,2].plot(lag1_rsv_last60, color='gray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,2].plot(rsv_last60, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
+    ax[2,2].axvline(x=datetime.today(), color='orange', linestyle='dashed')
     ax[2,2].annotate(f'{lag2_rsv_adj['rsv_ratio'].iloc[-1]*100:.1f}%',
             xy=(lag2_rsv_last60.index[-1], lag2_rsv_last60.iloc[-1]),
             xytext=(lag2_rsv_last60.index[-1] + timedelta(days=2), lag2_rsv_last60.iloc[-1]),
