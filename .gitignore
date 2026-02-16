@@ -3,3 +3,6 @@
 
 # R Studio
 .Rhistory
+
+# Local conda environment
+venv/
