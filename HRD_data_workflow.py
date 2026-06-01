@@ -479,4 +479,4 @@ def get_epiweek(date: datetime) -> Tuple[str, str]:
 df = get_raw_HRD_data()
 df = format_raw_HRD_data(df)
 fig = visualise_HRD_data(df)
-respibot_post(fig, df)
+# respibot_post(fig, df)
