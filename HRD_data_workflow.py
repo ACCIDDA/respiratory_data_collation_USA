@@ -409,7 +409,7 @@ def visualise_HRD_data(interim_HRD_data):
     ax[2,2].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
 
-    plt.tight_layout()
+   # plt.tight_layout()
     plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
     plt.close()
 
@@ -479,4 +479,4 @@ def get_epiweek(date: datetime) -> Tuple[str, str]:
 df = get_raw_HRD_data()
 df = format_raw_HRD_data(df)
 fig = visualise_HRD_data(df)
-respibot_post(fig, df)
+# respibot_post(fig, df)
