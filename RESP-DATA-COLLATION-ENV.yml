@@ -9,3 +9,4 @@ dependencies:
   - 'matplotlib'
   - 'fastparquet'
   - 'slack-sdk=3.34.0'
+  - 'plotly'

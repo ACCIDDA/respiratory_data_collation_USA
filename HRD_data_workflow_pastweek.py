@@ -16,6 +16,8 @@ import pandas as pd
 from typing import Tuple
 from slack_sdk import WebClient
 import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
+from matplotlib.ticker import FixedLocator
 from matplotlib.lines import Line2D
 from datetime import datetime, timedelta
 from slack_sdk.errors import SlackApiError
@@ -161,9 +163,12 @@ def list_subdirectories(base_dir):
     sort_subdir = sorted(subdirectories)
     return sort_subdir
 
-def visualise_HRD_data(interim_HRD_data):
+def visualise_HRD_data(interim_HRD_data, cumulative=False):
     """
     Make a visualisation of the HRD data and save a copy along with the archived dataset
+
+    cumulative: bool
+        If True, plot season-to-date (cumulative since Aug 1) admissions instead of weekly admissions.
     """
 
     # All years of data
@@ -185,6 +190,8 @@ def visualise_HRD_data(interim_HRD_data):
     covid = data[['date', 'covid_incidence']].groupby(by='date').sum()
     flu = data[['date', 'influenza_incidence']].groupby(by='date').sum()
     RSV = data[['date', 'RSV_incidence']].groupby(by='date').sum()
+    if cumulative:
+        covid, flu, RSV = covid.cumsum(), flu.cumsum(), RSV.cumsum()
 
     # # Pull previous season data from NHSN
     # data_archive = interim_HRD_data[(('2022-09-01' < interim_HRD_data['date']) & (interim_HRD_data['date'] <= '2026-08-31'))]
@@ -224,6 +231,21 @@ def visualise_HRD_data(interim_HRD_data):
     lag2_covid_last60 = lag2_last60[['date', 'covid_incidence']].groupby(by='date').sum()
     lag2_flu_last60 = lag2_last60[['date', 'influenza_incidence']].groupby(by='date').sum()
     lag2_rsv_last60 = lag2_last60[['date', 'RSV_incidence']].groupby(by='date').sum()
+
+    # Cumulative figure: replace the weekly values of the last 60 days by each data version's season-to-date total
+    if cumulative:
+        def season_to_date(df, col, window):
+            sel = df[(startdate < df['date']) & (df['date'] <= date_minus7)]
+            return sel[['date', col]].groupby(by='date').sum().cumsum().reindex(window.index).dropna()
+        flu_last60, covid_last60, rsv_last60 = (season_to_date(interim_HRD_data, 'influenza_incidence', flu_last60),
+                                                season_to_date(interim_HRD_data, 'covid_incidence', covid_last60),
+                                                season_to_date(interim_HRD_data, 'RSV_incidence', rsv_last60))
+        lag1_flu_last60, lag1_covid_last60, lag1_rsv_last60 = (season_to_date(lag1_df, 'influenza_incidence', lag1_flu_last60),
+                                                               season_to_date(lag1_df, 'covid_incidence', lag1_covid_last60),
+                                                               season_to_date(lag1_df, 'RSV_incidence', lag1_rsv_last60))
+        lag2_flu_last60, lag2_covid_last60, lag2_rsv_last60 = (season_to_date(lag2_df, 'influenza_incidence', lag2_flu_last60),
+                                                               season_to_date(lag2_df, 'covid_incidence', lag2_covid_last60),
+                                                               season_to_date(lag2_df, 'RSV_incidence', lag2_rsv_last60))
 
     # Calculate percent adjustments from previous weeks (flu)
     lag1_flu_adj = pd.merge(flu_last60, lag1_flu_last60, on='date', how='left')
@@ -276,12 +298,18 @@ def visualise_HRD_data(interim_HRD_data):
     # historic_RSV.to_csv("historic_rsv.csv")
 
     # Needed to generate plot
-    months = ["Sep", "Nov", "Jan", "Mar", "May", "Jul", "Sep"]
-    month_ticks = [0, 61, 123, 184, 245, 306, 365]  # Approx days since Sept 1
+    # x-axis = days since Aug 1 of the season's start year; put each label on the 1st of its month
+    season_origin = datetime(startdate.year, 8, 1)
+    tick_dates = [datetime(startdate.year, m, 1) for m in (9, 11)] + [datetime(startdate.year + 1, m, 1) for m in (1, 3, 5, 7)]
+    months = [d.strftime('%b') for d in tick_dates]
+    month_ticks = [(d - season_origin).days for d in tick_dates]
 
     # Visualise
     fig,ax=plt.subplots(nrows=3, ncols=3, figsize=(11.7, 11.7))
-    fig.suptitle('NHSN Hospital Respiratory Dataset', fontsize=14, y=0.995)
+    ylabel = 'Cumulative hospital admissions' if cumulative else 'Hospital admissions'
+    # Legend position per row (linear, log); cumulative curves fill the upper right
+    season_legend_loc = ('upper left', 'lower right') if cumulative else ('upper right', 'upper right')
+    fig.suptitle('NHSN Hospital Respiratory Dataset' + (' (cumulative admissions since Aug 1)' if cumulative else ''), fontsize=14, y=0.995)
     fig.text(0.5, 0.965, '2020 and 2021 influenza and RSV hospitalizations excluded', ha='center', fontsize=9)
 
     # Influenza
@@ -290,24 +318,26 @@ def visualise_HRD_data(interim_HRD_data):
     n_years_i = 10
     for season_start, alpha, ls in zip(get_past_years(n_years_i, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_i], (['solid', 'dashed'] * math.ceil(n_years_i/2))[:n_years_i]):
         df = historic_flu[((historic_flu['season_start'] == season_start) & (datetime(season_start, 8, 1) < historic_flu['date']) & (historic_flu['date'] <= datetime(season_start+1, 8, 1)))]
+        if cumulative:
+            df = df.assign(H_inc=df['H_inc'].cumsum())
         df_log = df.query('H_inc > 0')
         color = cmap(norm(alpha))
         ax[0,0].plot((df['date'] - datetime(season_start, 8, 1))/timedelta(days=1), df['H_inc'], color=color, linestyle=ls, alpha=0.6, label=season_start)
         ax[1,0].plot((df_log['date'] - datetime(season_start, 8, 1))/timedelta(days=1), df_log['H_inc'], color=color, linestyle=ls, alpha=0.6, label=season_start)
     ### Current 
     ax[0,0].plot((flu.index - datetime(startdate.year, 8, 1))/timedelta(days=1), flu.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
-    ax[0,0].set_ylabel('Hospital admissions')
+    ax[0,0].set_ylabel(ylabel)
     ax[0,0].set_title('Influenza')
     ax[0,0].set_xticks(month_ticks)  # Set tick positions
     ax[0,0].set_xticklabels(months)  # Set month labels
-    ax[0,0].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
+    ax[0,0].legend(title='Start year', title_fontsize='small', loc=season_legend_loc[0], fontsize='x-small', frameon=False, alignment='right')
     ### Current (log10 scale)
     ax[1,0].plot((flu.index - datetime(startdate.year, 8, 1))/timedelta(days=1), flu.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[1,0].set_yscale('log', base=10)
-    ax[1,0].set_ylabel('Log10 hospital admissions')
+    ax[1,0].set_ylabel('Log10 ' + ylabel.lower())
     ax[1,0].set_xticks(month_ticks)  # Set tick positions
     ax[1,0].set_xticklabels(months)  # Set month labels
-    ax[1,0].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
+    ax[1,0].legend(title='Start year', title_fontsize='small', loc=season_legend_loc[1], fontsize='x-small', frameon=False, alignment='right')
     ## Close-up (with lagged updates)
     ax[2,0].plot(lag2_flu_last60, color='lightgray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,0].plot(lag1_flu_last60, color='gray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
@@ -321,9 +351,9 @@ def visualise_HRD_data(interim_HRD_data):
             xy=(lag1_flu_last60.index[-1], lag1_flu_last60.iloc[-1]),
             xytext=(lag1_flu_last60.index[-1] + timedelta(days=2), lag1_flu_last60.iloc[-1]),
             fontsize=6)
-    ax[2,0].set_ylabel('Hospital admissions')
-    ax[2,0].xaxis.set_major_locator(plt.MaxNLocator(6))
-    ax[2,0].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
+    ax[2,0].set_ylabel(ylabel)
+    ax[2,0].xaxis.set_major_locator(two_week_locator())
+    ax[2,0].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,0].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
 
@@ -335,6 +365,8 @@ def visualise_HRD_data(interim_HRD_data):
     n_years_c = 3
     for season_start, alpha, ls in zip(get_past_years(n_years_c, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_c], (['solid', 'dashed'] * math.ceil(n_years_c/2))[:n_years_c]):
         df = historic_covid.loc[slice(datetime(season_start, 8, 1), datetime(season_start+1, 8, 1))]
+        if cumulative:
+            df = df.cumsum()
         df.index = (df.index - datetime(season_start, 8, 1))/timedelta(days=1)
         df_log = df.query('covid_incidence > 0')
         color = cmap(norm(alpha))
@@ -345,13 +377,13 @@ def visualise_HRD_data(interim_HRD_data):
     ax[0,1].set_title('COVID-19')
     ax[0,1].set_xticks(month_ticks)  # Set tick positions
     ax[0,1].set_xticklabels(months)  # Set month labels
-    ax[0,1].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
+    ax[0,1].legend(title='Start year', title_fontsize='small', loc=season_legend_loc[0], fontsize='x-small', frameon=False, alignment='right')
     ### Current (log10 scale)
     ax[1,1].plot((covid.index - datetime(startdate.year, 8, 1))/timedelta(days=1), covid.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[1,1].set_yscale('log', base=10)
     ax[1,1].set_xticks(month_ticks)  # Set tick positions
     ax[1,1].set_xticklabels(months)  # Set month labels
-    ax[1,1].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
+    ax[1,1].legend(title='Start year', title_fontsize='small', loc=season_legend_loc[1], fontsize='x-small', frameon=False, alignment='right')
     ## Close-up (with lagged updates)
     ax[2,1].plot(lag2_covid_last60, color='lightgray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,1].plot(lag1_covid_last60, color='gray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
@@ -365,8 +397,8 @@ def visualise_HRD_data(interim_HRD_data):
             xy=(lag1_covid_last60.index[-1], lag1_covid_last60.iloc[-1]),
             xytext=(lag1_covid_last60.index[-1] + timedelta(days=2), lag1_covid_last60.iloc[-1]),
             fontsize=6)
-    ax[2,1].xaxis.set_major_locator(plt.MaxNLocator(5))
-    ax[2,1].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
+    ax[2,1].xaxis.set_major_locator(two_week_locator())
+    ax[2,1].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,1].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
 
@@ -376,6 +408,8 @@ def visualise_HRD_data(interim_HRD_data):
     n_years_r = 5
     for season_start, alpha, ls in zip(get_past_years(n_years_r, startdate.year, exclude=[2020, 2021]), (np.linspace(0, 1, len_years))[:n_years_r], (['solid', 'dashed'] * math.ceil(n_years_r/2))[:n_years_r]):
         df = historic_RSV.loc[slice(datetime(season_start, 8, 1), datetime(season_start+1, 8, 1))]
+        if cumulative:
+            df = df.cumsum()
         df.index = (df.index - datetime(season_start, 8, 1))/timedelta(days=1)
         df_log = df.query('value > 0')
         color = cmap(norm(alpha))
@@ -386,13 +420,13 @@ def visualise_HRD_data(interim_HRD_data):
     ax[0,2].set_title('RSV')
     ax[0,2].set_xticks(month_ticks)  # Set tick positions
     ax[0,2].set_xticklabels(months)  # Set month labels
-    ax[0,2].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
+    ax[0,2].legend(title='Start year', title_fontsize='small', loc=season_legend_loc[0], fontsize='x-small', frameon=False, alignment='right')
     ### Current (log10 scale)
     ax[1,2].plot((RSV.index - datetime(startdate.year, 8, 1))/timedelta(days=1), RSV.values, color='black', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[1,2].set_yscale('log', base=10)
     ax[1,2].set_xticks(month_ticks)  # Set tick positions
     ax[1,2].set_xticklabels(months)  # Set month labels
-    ax[1,2].legend(title='Start year', title_fontsize='small', loc='upper right', fontsize='x-small', frameon=False, alignment='right')
+    ax[1,2].legend(title='Start year', title_fontsize='small', loc=season_legend_loc[1], fontsize='x-small', frameon=False, alignment='right')
     ## Close-up (with lagged updates)
     ax[2,2].plot(lag2_rsv_last60, color='lightgray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
     ax[2,2].plot(lag1_rsv_last60, color='gray', alpha=1, marker = 'o', markersize=5, linewidth=1.5)
@@ -406,25 +440,29 @@ def visualise_HRD_data(interim_HRD_data):
             xy=(lag1_rsv_last60.index[-1], lag1_rsv_last60.iloc[-1]),
             xytext=(lag1_rsv_last60.index[-1] + timedelta(days=2), lag1_rsv_last60.iloc[-1]),
             fontsize=6)
-    ax[2,2].xaxis.set_major_locator(plt.MaxNLocator(5))
-    ax[2,2].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
+    ax[2,2].xaxis.set_major_locator(two_week_locator())
+    ax[2,2].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,2].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
 
     plt.tight_layout()
-    plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}.pdf')
+    plt.savefig(f'data/raw/HRD_archive/ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}/HRD_ending-{enddate.strftime('%Y-%m-%d')}_gathered-{collection_datetime_str}{'_cumulative' if cumulative else ''}.pdf')
     plt.close()
 
     return fig
 
-def respibot_post(fig, interim_HRD_data):
+def respibot_post(fig, interim_HRD_data, fig_cumulative=None):
     """"
     Post the visualisation in the JHU #flepimop-production Slack channel
     """
 
-    # Your Slack Bot Token (Keep this secret)
-    RESPIBOT_TOKEN = "xoxb-14205825973-8393140127250-0gunwM7AsL5X8n6fRim3zJYi"
+    # Slack bot token: read from the RESPIBOT_TOKEN environment variable (a GitHub Actions secret), never hardcode it
+    RESPIBOT_TOKEN = os.environ.get("RESPIBOT_TOKEN")
     CHANNEL_ID = "C08BGC204B1" #"flepimop-production"
+    if not RESPIBOT_TOKEN:
+        # "::warning::" makes the message show up on the GitHub Actions run page
+        print("::warning::RESPIBOT_TOKEN is not set, skipping the Slack post")
+        return
 
     # Derive enddate data
     enddate = interim_HRD_data.date.unique().max()
@@ -447,13 +485,39 @@ def respibot_post(fig, interim_HRD_data):
         )
         print("File uploaded successfully:", response["file"]["permalink"])
     except SlackApiError as e:
-        print("Error uploading file: {e.response['error']}")
+        print(f"::warning::Slack upload of the PNG failed: {e.response['error']}")
+
+    # Upload the cumulative (season-to-date) version of the figure
+    if fig_cumulative is not None:
+        image_stream = io.BytesIO()
+        fig_cumulative.savefig(image_stream, format="png", dpi=200)
+        image_stream.seek(0)
+        try:
+            response = client.files_upload_v2(
+                channels=CHANNEL_ID,
+                file=image_stream,
+                filename=f'HRD_ending-{enddate.strftime('%Y-%m-%d')}_cumulative.png',
+                title=f'NHSN Hospital Respiratory Dataset, cumulative (ends {enddate.strftime('%Y-%m-%d')})',
+                initial_comment="Same view as cumulative admissions since Aug 1 (season to date)."
+            )
+            print("Cumulative PNG uploaded successfully:", response["file"]["permalink"])
+        except SlackApiError as e:
+            print(f"::warning::Slack upload of the cumulative PNG failed: {e.response['error']}")
 
     pass
 
 ######################
 ## Helper Functions ##
 ######################
+
+def two_week_locator():
+    """
+    Ticks every 2 weeks on Sundays, anchored to Sunday 2000-01-02 so the dates match those of the interactive HTML
+    (plotly's default anchor for 2-week ticks).
+    """
+    anchor = datetime(2000, 1, 2)
+    first = anchor + timedelta(days=14 * ((datetime.today() - timedelta(days=200) - anchor).days // 14))
+    return FixedLocator(mdates.date2num([first + timedelta(days=14 * k) for k in range(30)]))
 
 def get_epiweek(date: datetime) -> Tuple[str, str]:
     """Convert a date string ("YYYY-MM-DD") to CDC epiweek year and week.
@@ -478,7 +542,9 @@ def get_epiweek(date: datetime) -> Tuple[str, str]:
 ## Trigger workflow ##
 ######################
 
-df = get_raw_HRD_data()
-df = format_raw_HRD_data(df)
-fig = visualise_HRD_data(df)
-respibot_post(fig, df)
+if __name__ == "__main__":
+    df = get_raw_HRD_data()
+    df = format_raw_HRD_data(df)
+    fig = visualise_HRD_data(df)
+    fig_cumulative = visualise_HRD_data(df, cumulative=True)
+    respibot_post(fig, df, fig_cumulative=fig_cumulative)

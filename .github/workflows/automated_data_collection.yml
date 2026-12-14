@@ -36,6 +36,9 @@ jobs:
 
       - name: Run data collection script
         shell: bash -l {0}
+        env:
+          RESPIBOT_TOKEN: ${{ secrets.RESPIBOT_TOKEN }}   # Slack bot token, set under Settings > Secrets and variables > Actions
+          DELPHI_EPIDATA_KEY: ${{ secrets.DELPHI_EPIDATA_KEY }}   # Delphi Epidata API key, same place
         run: |
 
           # install epidatpy

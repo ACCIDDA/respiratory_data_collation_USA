@@ -50,6 +50,8 @@ conda env update -f RESP-DATA-COLLATION-ENV.yml --prune
 - Makes an appropriately named GitHub branch, commits the new datasets to it and merges it into the repository's main branch.
 
 
+- Besides the static PNG/PDF figure, the workflow saves an interactive HTML version (`HRD_ending-<date>_gathered-<timestamp>.html`, next to the PDF in `data/raw/HRD_archive/`) with the same panels, a dropdown to switch between the US total and each state, DC and PR, and a toggle between weekly and cumulative (season-to-date, since Aug 1) admissions. The workflow also makes a cumulative version of the static figure (`..._cumulative.pdf` in the archive). RespiBot posts the weekly PNG, the cumulative PNG and the HTML to Slack. The code lives in `HRD_interactive_html.py`. To rebuild the page from the archived data without downloading anything or posting to Slack, run `python HRD_interactive_html.py [output.html] [--inline]` (`--inline` embeds plotly.js so the file also works offline).
+
 3. To run `HRD_data_workflow.py` locally, use,
 
 ```bash
@@ -66,12 +68,14 @@ sys.exit()
 
 ## Using Delphi API
 
-1. Install the anaconda environment by running `conda env create -f RESP-DATA-COLLATION-ENV.yml`. Activate the environment using the command `conda activate `RESP-DATA-COLLATION`. Activating the conda environment automatically sets the environment variable `DELPHI_EPIDATA_KEY`, which is needed to pull the data.
+1. Install the anaconda environment by running `conda env create -f RESP-DATA-COLLATION-ENV.yml` and activate it with `conda activate RESP-DATA-COLLATION`. Pulling data needs a Delphi API key in the environment variable `DELPHI_EPIDATA_KEY`:
+   - Locally: copy `.env.example` to `.env` and put your key in it (`.env` is git-ignored, never commit it), or `export DELPHI_EPIDATA_KEY=...` in your shell.
+   - In the GitHub Action: the key is stored as the repository secret `DELPHI_EPIDATA_KEY` (Settings > Secrets and variables > Actions) and passed to the scripts as an environment variable.
 2. Install `epidatpy` by Delphi Group per the [installation instructions](https://cmu-delphi.github.io/epidatpy/). For now, run the command `pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"` inside the `RESP-DATA-COLLATION` conda environment (installs `epidatpy` in the folder `src/epidatpy` in the working directory); installation through pyPI will be made available soon. 
 3. An example pull of the NHSN dataset through the Delphi API is provided in `trout-delphi-api.py`.
 
 ## Using RespiBot
 
 1. Install Slack SDK: `pip install slack-sdk`
-2. Open Slack API to access the apps installed in HopkinsIDD: https://app.slack.com/apps-manage/T0E61Q9UM/integrations/installed 
-3. Bot User OAuth Token: xoxb-14205825973-8393140127250-0gunwM7AsL5X8n6fRim3zJYi
+2. RespiBot is a Slack app in the HopkinsIDD workspace (https://api.slack.com/apps) with the bot scopes `files:write` and `chat:write`, invited to the `#flepimop-production` channel.
+3. The bot's token (`xoxb-...`) is stored as the GitHub Actions secret `RESPIBOT_TOKEN` (Settings > Secrets and variables > Actions) and passed to the script as an environment variable. Never commit the token. To post from a local run, set it in your shell first: `export RESPIBOT_TOKEN=...`. Without it, the script skips the Slack post.
