@@ -17,6 +17,7 @@ from typing import Tuple
 from slack_sdk import WebClient
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
+from matplotlib.ticker import FixedLocator
 from matplotlib.lines import Line2D
 from datetime import datetime, timedelta
 from slack_sdk.errors import SlackApiError
@@ -326,7 +327,7 @@ def visualise_HRD_data(interim_HRD_data):
             xytext=(lag1_flu_last60.index[-1] + timedelta(days=2), lag1_flu_last60.iloc[-1]),
             fontsize=6)
     ax[2,0].set_ylabel('Hospital admissions')
-    ax[2,0].xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.SU, interval=2))  # every 2 weeks
+    ax[2,0].xaxis.set_major_locator(two_week_locator())
     ax[2,0].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,0].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
@@ -369,7 +370,7 @@ def visualise_HRD_data(interim_HRD_data):
             xy=(lag1_covid_last60.index[-1], lag1_covid_last60.iloc[-1]),
             xytext=(lag1_covid_last60.index[-1] + timedelta(days=2), lag1_covid_last60.iloc[-1]),
             fontsize=6)
-    ax[2,1].xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.SU, interval=2))  # every 2 weeks
+    ax[2,1].xaxis.set_major_locator(two_week_locator())
     ax[2,1].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,1].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
@@ -410,7 +411,7 @@ def visualise_HRD_data(interim_HRD_data):
             xy=(lag1_rsv_last60.index[-1], lag1_rsv_last60.iloc[-1]),
             xytext=(lag1_rsv_last60.index[-1] + timedelta(days=2), lag1_rsv_last60.iloc[-1]),
             fontsize=6)
-    ax[2,2].xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.SU, interval=2))  # every 2 weeks
+    ax[2,2].xaxis.set_major_locator(two_week_locator())
     ax[2,2].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,2].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
@@ -458,6 +459,15 @@ def respibot_post(fig, interim_HRD_data):
 ######################
 ## Helper Functions ##
 ######################
+
+def two_week_locator():
+    """
+    Ticks every 2 weeks on Sundays, anchored to Sunday 2000-01-02 so the dates match those of the interactive HTML
+    (plotly's default anchor for 2-week ticks).
+    """
+    anchor = datetime(2000, 1, 2)
+    first = anchor + timedelta(days=14 * ((datetime.today() - timedelta(days=200) - anchor).days // 14))
+    return FixedLocator(mdates.date2num([first + timedelta(days=14 * k) for k in range(30)]))
 
 def get_epiweek(date: datetime) -> Tuple[str, str]:
     """Convert a date string ("YYYY-MM-DD") to CDC epiweek year and week.

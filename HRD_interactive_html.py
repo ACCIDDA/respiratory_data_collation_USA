@@ -225,7 +225,8 @@ def _base_layout(today):
         if row < 2:
             xa.update(range=season_range, dtick='M2', tickformat='%b')
         else:
-            xa.update(tickformat='%b %d', nticks=6)
+            # every 2 weeks on Sundays, anchored to 2000-01-02 (same dates as the static figure)
+            xa.update(tickformat='%b %d', dtick=14 * 86400000, tick0='2000-01-02')
         if row == 1:
             ya.update(type='log', rangemode='normal', dtick=1, tickformat=',d')
     layout['yaxis']['title'] = {'text': 'Hospital admissions'}
