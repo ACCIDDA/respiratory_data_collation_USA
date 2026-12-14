@@ -415,7 +415,30 @@ def visualise_HRD_data(interim_HRD_data):
 
     return fig
 
-def respibot_post(fig, interim_HRD_data):
+def make_interactive_HRD_html(interim_HRD_data):
+    """
+    Save an interactive HTML version of the visualisation (with a dropdown to toggle between the US and each state)
+    next to the archived dataset. Returns the path to the HTML file, or None if it could not be made.
+    """
+    from HRD_interactive_html import build_interactive_html
+
+    try:
+        # Same data vintages as the close-up panels: current run (last folder) and the two before it
+        listdir = list_subdirectories('data/raw/HRD_archive')
+        lag1_df = format_raw_HRD_data(pd.read_parquet(glob.glob(os.path.join(''.join(listdir[-2]), '*.parquet.gzip'))))
+        lag2_df = format_raw_HRD_data(pd.read_parquet(glob.glob(os.path.join(''.join(listdir[-3]), '*.parquet.gzip'))))
+
+        enddate = interim_HRD_data['date'].max().strftime('%Y-%m-%d')
+        folder = f'data/raw/HRD_archive/ending-{enddate}_gathered-{collection_datetime_str}'
+        html_path = os.path.join(abs_dir, folder, f'HRD_ending-{enddate}_gathered-{collection_datetime_str}.html')
+        return build_interactive_html(interim_HRD_data, lag1_df, lag2_df, html_path,
+                                      collected=datetime.today().strftime('%Y-%m-%d'))
+    except Exception as e:
+        # Never let the interactive figure break the weekly data collection / static post
+        print(f"Could not build interactive HTML: {e}")
+        return None
+
+def respibot_post(fig, interim_HRD_data, html_path=None):
     """"
     Post the visualisation in the JHU #flepimop-production Slack channel
     """
@@ -445,9 +468,21 @@ def respibot_post(fig, interim_HRD_data):
         )
         print("File uploaded successfully:", response["file"]["permalink"])
     except SlackApiError as e:
-        print("Error uploading file: {e.response['error']}")
+        print(f"Error uploading file: {e.response['error']}")
 
-    pass
+    # Upload the interactive (state-toggle) HTML version
+    if html_path is not None and os.path.exists(html_path):
+        try:
+            response = client.files_upload_v2(
+                channels=CHANNEL_ID,
+                file=html_path,
+                filename=os.path.basename(html_path),
+                title=f'NHSN HRD interactive, US & states (ends {enddate.strftime('%Y-%m-%d')})',
+                initial_comment="Interactive version: download and open in a browser, then use the dropdown (or arrow keys) to switch between the US and individual states."
+            )
+            print("HTML uploaded successfully:", response["file"]["permalink"])
+        except SlackApiError as e:
+            print(f"Error uploading HTML: {e.response['error']}")
 
 ######################
 ## Helper Functions ##
@@ -476,7 +511,9 @@ def get_epiweek(date: datetime) -> Tuple[str, str]:
 ## Trigger workflow ##
 ######################
 
-df = get_raw_HRD_data()
-df = format_raw_HRD_data(df)
-fig = visualise_HRD_data(df)
-respibot_post(fig, df)
+if __name__ == "__main__":
+    df = get_raw_HRD_data()
+    df = format_raw_HRD_data(df)
+    fig = visualise_HRD_data(df)
+    html_path = make_interactive_HRD_html(df)
+    respibot_post(fig, df, html_path=html_path)

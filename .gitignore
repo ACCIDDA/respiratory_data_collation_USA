@@ -6,3 +6,9 @@
 
 # Local conda environment
 venv/
+
+# Python cache
+__pycache__/
+
+# Local preview
+HRD_interactive_preview.html
