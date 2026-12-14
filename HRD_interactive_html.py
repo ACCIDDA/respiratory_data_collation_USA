@@ -133,6 +133,12 @@ def _last60(df, col, today):
     return sel.groupby('date')[col].sum(min_count=1).sort_index()
 
 
+def _season_to_date(df, col, season_start, today):
+    """Cumulative admissions since the start of the season (missing weeks count as 0)."""
+    sel = df[(df['date'] > season_start) & (df['date'] <= today)]
+    return sel.groupby('date')[col].sum(min_count=1).sort_index().fillna(0).cumsum()
+
+
 def build_location_payload(interim, lag1, lag2, loc_fips, today, historic):
     """
     Build everything needed to draw the 3x3 figure for one location.
@@ -158,10 +164,13 @@ def build_location_payload(interim, lag1, lag2, loc_fips, today, historic):
             seasons.append({'year': yr, 'x': x, 'date': d, 'y': y, 'colour': colours[i], 'dash': dashes[i]})
 
         # Last 60 days, current data and the two previous vintages
-        vintages = {}
+        vintages, cumulative = {}, {}
         for name, df in (('current', interim), ('lag1', lag1), ('lag2', lag2)):
             s = _last60(df, col, today)
-            vintages[name] = {'x': [d.strftime('%Y-%m-%d') for d in s.index], 'y': _clean(s.values)}
+            cumulative[name] = _season_to_date(df, col, season_start, today)
+            ycum = cumulative[name].reindex(s.index)   # weeks before the season starts have no cumulative value
+            vintages[name] = {'x': [d.strftime('%Y-%m-%d') for d in s.index], 'y': _clean(s.values),
+                              'ycum': _clean(ycum.values)}
 
         # Ratio (previous vintage / current data) at the last date of each previous vintage
         cur60 = _last60(interim, col, today)
@@ -172,11 +181,21 @@ def build_location_payload(interim, lag1, lag2, loc_fips, today, historic):
                 ratios[name] = {'x': s.index[-1].strftime('%Y-%m-%d'), 'y': float(s.iloc[-1]),
                                 'pct': float(s.iloc[-1] / cur60[s.index[-1]] * 100)}
 
+        # Same ratio on the season-to-date (cumulative) values
+        ratios_cum = {}
+        for name in ('lag1', 'lag2'):
+            s = cumulative[name].reindex(pd.DatetimeIndex(vintages[name]['x'])).dropna()
+            cur_cum = cumulative['current']
+            if len(s) and s.index[-1] in cur_cum.index and cur_cum[s.index[-1]] > 0:
+                ratios_cum[name] = {'x': s.index[-1].strftime('%Y-%m-%d'), 'y': float(s.iloc[-1]),
+                                    'pct': float(s.iloc[-1] / cur_cum[s.index[-1]] * 100)}
+
         payload[key] = {
             'current': {'x': [d.strftime('%Y-%m-%d') for d in cur.index], 'y': _clean(cur.values)},
             'seasons': seasons,
             'recent': vintages,
             'ratios': ratios,
+            'ratios_cum': ratios_cum,
         }
     return payload
 
@@ -259,6 +278,10 @@ __PLOTLYJS__
   .controls { display: flex; align-items: center; gap: 8px; }
   select { font-size: 15px; padding: 4px 8px; min-width: 240px; }
   button { font-size: 14px; padding: 4px 10px; cursor: pointer; }
+  .toggle { display: inline-flex; border: 1px solid #888; border-radius: 6px; overflow: hidden; }
+  .toggle button { border: 0; border-radius: 0; background: #fff; color: #222; }
+  .toggle button + button { border-left: 1px solid #888; }
+  .toggle button[aria-pressed="true"] { background: #222; color: #fff; }
   .sub { font-size: 12px; color: #555; margin: 4px 0 0 0; }
   #chart { width: 100%; max-width: 1400px; }
 </style>
@@ -272,10 +295,18 @@ __PLOTLYJS__
     <select id="loc"></select>
     <button id="next" title="Next location (&rarr;)">&rarr;</button>
   </div>
+  <div class="controls" role="group" aria-label="Measure">
+    <span style="font-size:14px">Show</span>
+    <div class="toggle">
+      <button id="mode-incident" data-mode="incident" title="Weekly admissions (I)">Weekly incident</button>
+      <button id="mode-cumulative" data-mode="cumulative" title="Season-to-date admissions since Aug 1 (C)">Cumulative</button>
+    </div>
+  </div>
 </header>
 <p class="sub">Data through week ending __ENDDATE__ (collected __COLLECTED__). Black = current season (Aug&ndash;Jul);
 coloured lines = previous seasons (start year), 2020 and 2021 influenza and RSV excluded. Bottom row: last 60 days in the
 current data vs. the data as published 1 and 2 weeks ago; labels give the earlier value as a % of the current value.
+Cumulative = season-to-date admissions since Aug 1 (weeks with missing data count as 0).
 Historic RSV seasons before 2024 are RSV-NET (only available for the US and the RSV-NET catchment states).
 Click legend entries to hide/show seasons; drag to zoom, double-click to reset.</p>
 <div id="chart"></div>
@@ -286,7 +317,11 @@ const BASE_LAYOUT = __LAYOUT__;
 const DISEASES = ['flu', 'covid', 'rsv'];
 const VINTAGES = [['lag2', 'Data 2 weeks prior', 'lightgray', 3], ['lag1', 'Data 1 week prior', 'gray', 2], ['current', 'Current data', 'black', 1]];
 
+let MODE = 'incident', UNIT = 'admissions';
 function ax(i) { return i === 1 ? '' : String(i); }
+// Running total; leading missing weeks stay empty, later missing weeks count as 0
+function cumsum(arr) { let t = null; return arr.map(v => { if (v !== null) t = (t || 0) + v; return t; }); }
+function measure(y) { return MODE === 'cumulative' ? cumsum(y) : y; }
 
 function buildTraces(loc) {
   const d = DATA[loc], traces = [], annotations = [];
@@ -296,33 +331,35 @@ function buildTraces(loc) {
     [0, 1].forEach(row => {          // row 0: linear, row 1: log
       const i = row * 3 + c + 1;
       p.seasons.forEach(s => {
-        const y = row === 1 ? s.y.map(v => (v !== null && v > 0) ? v : null) : s.y;
+        const ys = measure(s.y);
+        const y = row === 1 ? ys.map(v => (v !== null && v > 0) ? v : null) : ys;
         const key = String(s.year);
         traces.push({x: s.x, y: y, customdata: s.date, type: 'scatter', mode: 'lines', name: key,
           legendgroup: key, legendgrouptitle: shownSeason.size === 0 ? {text: 'Start year'} : undefined,
           showlegend: !shownSeason.has(key), opacity: 0.6, connectgaps: true,
           line: {color: s.colour, dash: s.dash, width: 1.5}, xaxis: 'x' + ax(i), yaxis: 'y' + ax(i),
-          hovertemplate: '%{customdata|%b %d, %Y}<br>%{y:,.0f} admissions<extra>' + key + '/' + String(s.year + 1).slice(2) + '</extra>'});
+          hovertemplate: '%{customdata|%b %d, %Y}<br>%{y:,.0f} ' + UNIT + '<extra>' + key + '/' + String(s.year + 1).slice(2) + '</extra>'});
         shownSeason.add(key);
       });
-      const y = row === 1 ? p.current.y.map(v => (v !== null && v > 0) ? v : null) : p.current.y;
+      const yc = measure(p.current.y);
+      const y = row === 1 ? yc.map(v => (v !== null && v > 0) ? v : null) : yc;
       traces.push({x: p.current.x, y: y, type: 'scatter', mode: 'lines+markers', name: 'Current season',
         legendgroup: 'current', showlegend: c === 0 && row === 0, line: {color: 'black', width: 1.5},
         marker: {size: 6, color: 'black'}, xaxis: 'x' + ax(i), yaxis: 'y' + ax(i),
-        hovertemplate: 'Week ending %{x|%b %d, %Y}<br>%{y:,.0f} admissions<extra>current</extra>'});
+        hovertemplate: 'Week ending %{x|%b %d, %Y}<br>%{y:,.0f} ' + UNIT + '<extra>current</extra>'});
     });
     // Row 2: last 60 days with previous data vintages
     const i = 6 + c + 1;
     VINTAGES.forEach(([k, label, colour, rank]) => {
       const v = p.recent[k];
-      traces.push({x: v.x, y: v.y, type: 'scatter', mode: 'lines+markers', name: label,
+      traces.push({x: v.x, y: MODE === 'cumulative' ? v.ycum : v.y, type: 'scatter', mode: 'lines+markers', name: label,
         legend: 'legend2', legendgroup: 'vintage-' + k, legendrank: rank,
         showlegend: c === 0, line: {color: colour, width: 1.5}, marker: {size: 6, color: colour},
         xaxis: 'x' + ax(i), yaxis: 'y' + ax(i),
-        hovertemplate: 'Week ending %{x|%b %d, %Y}<br>%{y:,.0f} admissions<extra>' + label + '</extra>'});
+        hovertemplate: 'Week ending %{x|%b %d, %Y}<br>%{y:,.0f} ' + UNIT + '<extra>' + label + '</extra>'});
     });
     ['lag2', 'lag1'].forEach(k => {
-      const r = p.ratios[k];
+      const r = (MODE === 'cumulative' ? p.ratios_cum : p.ratios)[k];
       if (!r) return;
       annotations.push({x: r.x, y: r.y, xref: 'x' + ax(i), yref: 'y' + ax(i), text: r.pct.toFixed(1) + '%',
         showarrow: false, xanchor: 'left', xshift: 6, font: {size: 10, color: '#444'}});
@@ -334,25 +371,47 @@ function buildTraces(loc) {
 const sel = document.getElementById('loc');
 LOCATIONS.forEach(l => { const o = document.createElement('option'); o.value = l.id; o.textContent = l.name; sel.appendChild(o); });
 
+function parseHash() {
+  const [loc, mode] = decodeURIComponent(location.hash.slice(1)).split('/');
+  return {loc: (loc || 'US').toUpperCase(), mode: mode === 'cumulative' ? 'cumulative' : 'incident'};
+}
+function setMode(mode) { MODE = mode; draw(sel.value); }
+
 function draw(loc) {
   if (!DATA[loc]) loc = 'US';
   sel.value = loc;
+  UNIT = MODE === 'cumulative' ? 'admissions since Aug 1' : 'admissions';
+  document.querySelectorAll('.toggle button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === MODE)));
   document.getElementById('locname').textContent = LOCATIONS.find(l => l.id === loc).name;
   const {traces, annotations} = buildTraces(loc);
   const layout = JSON.parse(JSON.stringify(BASE_LAYOUT));
   layout.annotations = (layout.annotations || []).concat(annotations);
-  layout.uirevision = loc;
+  if (MODE === 'cumulative') {
+    layout.yaxis.title.text = 'Cumulative hospital admissions';
+    layout.yaxis4.title.text = 'Log10 cumulative hospital admissions';
+    layout.yaxis7.title.text = 'Cumulative hospital admissions';
+  }
+  layout.uirevision = loc + '/' + MODE;
   Plotly.react('chart', traces, layout, {responsive: true, displaylogo: false,
-    toImageButtonOptions: {filename: 'NHSN_HRD___ENDDATE___' + loc, scale: 2}});
-  if (location.hash.slice(1) !== loc) history.replaceState(null, '', '#' + loc);
+    toImageButtonOptions: {filename: 'NHSN_HRD___ENDDATE___' + loc + (MODE === 'cumulative' ? '_cumulative' : ''), scale: 2}});
+  const hash = '#' + loc + (MODE === 'cumulative' ? '/cumulative' : '');
+  if (location.hash !== hash) history.replaceState(null, '', hash);
 }
 function step(n) { const idx = LOCATIONS.findIndex(l => l.id === sel.value); draw(LOCATIONS[(idx + n + LOCATIONS.length) % LOCATIONS.length].id); }
 sel.addEventListener('change', () => draw(sel.value));
 document.getElementById('prev').addEventListener('click', () => step(-1));
 document.getElementById('next').addEventListener('click', () => step(1));
-document.addEventListener('keydown', e => { if (e.target === sel) return; if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
-window.addEventListener('hashchange', () => draw(decodeURIComponent(location.hash.slice(1)).toUpperCase()));
-draw(decodeURIComponent(location.hash.slice(1)).toUpperCase() || 'US');
+document.querySelectorAll('.toggle button').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+document.addEventListener('keydown', e => {
+  if (e.target === sel) return;
+  if (e.key === 'ArrowLeft') step(-1);
+  if (e.key === 'ArrowRight') step(1);
+  if (e.key === 'i' || e.key === 'I') setMode('incident');
+  if (e.key === 'c' || e.key === 'C') setMode('cumulative');
+});
+function fromHash() { const h = parseHash(); MODE = h.mode; draw(h.loc); }
+window.addEventListener('hashchange', fromHash);
+fromHash();
 </script>
 </body>
 </html>

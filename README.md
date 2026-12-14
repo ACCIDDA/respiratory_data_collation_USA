@@ -50,7 +50,7 @@ conda env update -f RESP-DATA-COLLATION-ENV.yml --prune
 - Makes an appropriately named GitHub branch, commits the new datasets to it and merges it into the repository's main branch.
 
 
-- Besides the static PNG/PDF figure, the workflow saves an interactive HTML version (`HRD_ending-<date>_gathered-<timestamp>.html`, next to the PDF in `data/raw/HRD_archive/`) with the same panels and a dropdown to switch between the US total and each state, DC and PR. RespiBot posts it to Slack together with the PNG. The code lives in `HRD_interactive_html.py`. To rebuild the page from the archived data without downloading anything or posting to Slack, run `python HRD_interactive_html.py [output.html] [--inline]` (`--inline` embeds plotly.js so the file also works offline).
+- Besides the static PNG/PDF figure, the workflow saves an interactive HTML version (`HRD_ending-<date>_gathered-<timestamp>.html`, next to the PDF in `data/raw/HRD_archive/`) with the same panels, a dropdown to switch between the US total and each state, DC and PR, and a toggle between weekly and cumulative (season-to-date, since Aug 1) admissions. The workflow also makes a cumulative version of the static figure (`..._cumulative.pdf` in the archive). RespiBot posts the weekly PNG, the cumulative PNG and the HTML to Slack. The code lives in `HRD_interactive_html.py`. To rebuild the page from the archived data without downloading anything or posting to Slack, run `python HRD_interactive_html.py [output.html] [--inline]` (`--inline` embeds plotly.js so the file also works offline).
 
 3. To run `HRD_data_workflow.py` locally, use,
 
