@@ -16,6 +16,7 @@ import pandas as pd
 from typing import Tuple
 from slack_sdk import WebClient
 import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
 from matplotlib.lines import Line2D
 from datetime import datetime, timedelta
 from slack_sdk.errors import SlackApiError
@@ -325,8 +326,8 @@ def visualise_HRD_data(interim_HRD_data):
             xytext=(lag1_flu_last60.index[-1] + timedelta(days=2), lag1_flu_last60.iloc[-1]),
             fontsize=6)
     ax[2,0].set_ylabel('Hospital admissions')
-    ax[2,0].xaxis.set_major_locator(plt.MaxNLocator(6))
-    ax[2,0].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
+    ax[2,0].xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.SU, interval=2))  # every 2 weeks
+    ax[2,0].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,0].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
 
@@ -368,8 +369,8 @@ def visualise_HRD_data(interim_HRD_data):
             xy=(lag1_covid_last60.index[-1], lag1_covid_last60.iloc[-1]),
             xytext=(lag1_covid_last60.index[-1] + timedelta(days=2), lag1_covid_last60.iloc[-1]),
             fontsize=6)
-    ax[2,1].xaxis.set_major_locator(plt.MaxNLocator(5))
-    ax[2,1].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
+    ax[2,1].xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.SU, interval=2))  # every 2 weeks
+    ax[2,1].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,1].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
 
@@ -409,8 +410,8 @@ def visualise_HRD_data(interim_HRD_data):
             xy=(lag1_rsv_last60.index[-1], lag1_rsv_last60.iloc[-1]),
             xytext=(lag1_rsv_last60.index[-1] + timedelta(days=2), lag1_rsv_last60.iloc[-1]),
             fontsize=6)
-    ax[2,2].xaxis.set_major_locator(plt.MaxNLocator(5))
-    ax[2,2].set_xticklabels(ax[2,0].get_xticklabels(), rotation=30, ha='right')
+    ax[2,2].xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.SU, interval=2))  # every 2 weeks
+    ax[2,2].xaxis.set_major_formatter(mdates.DateFormatter('%b %d'))
     ax[2,2].legend(custom_lines, ['Current data', 'Data 1 week prior', 'Data 2 weeks prior'],
                 title='Updates', title_fontsize='small', loc='upper left', fontsize='x-small', frameon=False, alignment='left')
 
