@@ -36,6 +36,8 @@ jobs:
 
       - name: Run data collection script
         shell: bash -l {0}
+        env:
+          RESPIBOT_TOKEN: ${{ secrets.RESPIBOT_TOKEN }}   # Slack bot token, set under Settings > Secrets and variables > Actions
         run: |
 
           # install epidatpy

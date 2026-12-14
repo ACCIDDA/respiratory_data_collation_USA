@@ -75,5 +75,5 @@ sys.exit()
 ## Using RespiBot
 
 1. Install Slack SDK: `pip install slack-sdk`
-2. Open Slack API to access the apps installed in HopkinsIDD: https://app.slack.com/apps-manage/T0E61Q9UM/integrations/installed 
-3. Bot User OAuth Token: xoxb-14205825973-8393140127250-0gunwM7AsL5X8n6fRim3zJYi
+2. RespiBot is a Slack app in the HopkinsIDD workspace (https://api.slack.com/apps) with the bot scopes `files:write` and `chat:write`, invited to the `#flepimop-production` channel.
+3. The bot's token (`xoxb-...`) is stored as the GitHub Actions secret `RESPIBOT_TOKEN` (Settings > Secrets and variables > Actions) and passed to the script as an environment variable. Never commit the token. To post from a local run, set it in your shell first: `export RESPIBOT_TOKEN=...`. Without it, the script skips the Slack post.

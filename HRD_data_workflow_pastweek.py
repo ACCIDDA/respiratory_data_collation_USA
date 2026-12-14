@@ -427,9 +427,13 @@ def respibot_post(fig, interim_HRD_data):
     Post the visualisation in the JHU #flepimop-production Slack channel
     """
 
-    # Your Slack Bot Token (Keep this secret)
-    RESPIBOT_TOKEN = "xoxb-14205825973-8393140127250-0gunwM7AsL5X8n6fRim3zJYi"
+    # Slack bot token: read from the RESPIBOT_TOKEN environment variable (a GitHub Actions secret), never hardcode it
+    RESPIBOT_TOKEN = os.environ.get("RESPIBOT_TOKEN")
     CHANNEL_ID = "C08BGC204B1" #"flepimop-production"
+    if not RESPIBOT_TOKEN:
+        # "::warning::" makes the message show up on the GitHub Actions run page
+        print("::warning::RESPIBOT_TOKEN is not set, skipping the Slack post")
+        return
 
     # Derive enddate data
     enddate = interim_HRD_data.date.unique().max()
@@ -452,7 +456,7 @@ def respibot_post(fig, interim_HRD_data):
         )
         print("File uploaded successfully:", response["file"]["permalink"])
     except SlackApiError as e:
-        print("Error uploading file: {e.response['error']}")
+        print(f"::warning::Slack upload of the PNG failed: {e.response['error']}")
 
     pass
 
