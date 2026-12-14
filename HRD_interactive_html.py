@@ -235,6 +235,9 @@ def _base_layout(today):
         template='plotly_white', height=1000, margin={'l': 70, 'r': 30, 't': 40, 'b': 40},
         hovermode='closest', font={'family': 'Helvetica, Arial, sans-serif', 'size': 12},
         legend={'orientation': 'v', 'x': 1.01, 'y': 1, 'groupclick': 'togglegroup', 'font': {'size': 11}},
+        # Separate legend for the bottom row, aligned with the top of that row
+        legend2={'orientation': 'v', 'x': 1.01, 'y': layout['yaxis7']['domain'][1], 'yanchor': 'top',
+                 'title': {'text': 'Updates'}, 'font': {'size': 11}},
         shapes=[{'type': 'line', 'xref': f'x{i}', 'yref': f'y{i} domain', 'x0': today.strftime('%Y-%m-%d'),
                  'x1': today.strftime('%Y-%m-%d'), 'y0': 0, 'y1': 1,
                  'line': {'color': 'orange', 'dash': 'dash', 'width': 1.5}} for i in (7, 8, 9)],
@@ -280,7 +283,7 @@ const LOCATIONS = __LOCATIONS__;
 const DATA = __DATA__;
 const BASE_LAYOUT = __LAYOUT__;
 const DISEASES = ['flu', 'covid', 'rsv'];
-const VINTAGES = [['lag2', 'Data 2 weeks prior', 'lightgray'], ['lag1', 'Data 1 week prior', 'gray'], ['current', 'Current data', 'black']];
+const VINTAGES = [['lag2', 'Data 2 weeks prior', 'lightgray', 3], ['lag1', 'Data 1 week prior', 'gray', 2], ['current', 'Current data', 'black', 1]];
 
 function ax(i) { return i === 1 ? '' : String(i); }
 
@@ -309,10 +312,10 @@ function buildTraces(loc) {
     });
     // Row 2: last 60 days with previous data vintages
     const i = 6 + c + 1;
-    VINTAGES.forEach(([k, label, colour]) => {
+    VINTAGES.forEach(([k, label, colour, rank]) => {
       const v = p.recent[k];
       traces.push({x: v.x, y: v.y, type: 'scatter', mode: 'lines+markers', name: label,
-        legendgroup: 'vintage-' + k, legendgrouptitle: (c === 0 && k === 'lag2') ? {text: 'Updates (bottom row)'} : undefined,
+        legend: 'legend2', legendgroup: 'vintage-' + k, legendrank: rank,
         showlegend: c === 0, line: {color: colour, width: 1.5}, marker: {size: 6, color: colour},
         xaxis: 'x' + ax(i), yaxis: 'y' + ax(i),
         hovertemplate: 'Week ending %{x|%b %d, %Y}<br>%{y:,.0f} admissions<extra>' + label + '</extra>'});
