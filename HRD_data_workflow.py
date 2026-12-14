@@ -274,8 +274,11 @@ def visualise_HRD_data(interim_HRD_data):
     # historic_RSV.to_csv("historic_rsv.csv")
 
     # Needed to generate plot
-    months = ["Sep", "Nov", "Jan", "Mar", "May", "Jul", "Sep"]
-    month_ticks = [0, 61, 123, 184, 245, 306, 365]  # Approx days since Sept 1
+    # x-axis = days since Aug 1 of the season's start year; put each label on the 1st of its month
+    season_origin = datetime(startdate.year, 8, 1)
+    tick_dates = [datetime(startdate.year, m, 1) for m in (9, 11)] + [datetime(startdate.year + 1, m, 1) for m in (1, 3, 5, 7)]
+    months = [d.strftime('%b') for d in tick_dates]
+    month_ticks = [(d - season_origin).days for d in tick_dates]
 
     # Visualise
     fig,ax=plt.subplots(nrows=3, ncols=3, figsize=(11.7, 11.7))
