@@ -12,3 +12,6 @@ __pycache__/
 
 # Local preview
 HRD_interactive_preview.html
+
+# Local secrets (API keys); see .env.example
+.env

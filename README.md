@@ -68,7 +68,9 @@ sys.exit()
 
 ## Using Delphi API
 
-1. Install the anaconda environment by running `conda env create -f RESP-DATA-COLLATION-ENV.yml`. Activate the environment using the command `conda activate `RESP-DATA-COLLATION`. Activating the conda environment automatically sets the environment variable `DELPHI_EPIDATA_KEY`, which is needed to pull the data.
+1. Install the anaconda environment by running `conda env create -f RESP-DATA-COLLATION-ENV.yml` and activate it with `conda activate RESP-DATA-COLLATION`. Pulling data needs a Delphi API key in the environment variable `DELPHI_EPIDATA_KEY`:
+   - Locally: copy `.env.example` to `.env` and put your key in it (`.env` is git-ignored, never commit it), or `export DELPHI_EPIDATA_KEY=...` in your shell.
+   - In the GitHub Action: the key is stored as the repository secret `DELPHI_EPIDATA_KEY` (Settings > Secrets and variables > Actions) and passed to the scripts as an environment variable.
 2. Install `epidatpy` by Delphi Group per the [installation instructions](https://cmu-delphi.github.io/epidatpy/). For now, run the command `pip install -e "git+https://github.com/cmu-delphi/epidatpy.git#egg=epidatpy"` inside the `RESP-DATA-COLLATION` conda environment (installs `epidatpy` in the folder `src/epidatpy` in the working directory); installation through pyPI will be made available soon. 
 3. An example pull of the NHSN dataset through the Delphi API is provided in `trout-delphi-api.py`.
 
